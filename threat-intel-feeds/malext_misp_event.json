@@ -5,7 +5,7 @@
     "analysis": "2",
     "distribution": "3",
     "date": "2026-11-29",
-    "timestamp": "1795947948",
+    "timestamp": "1795989348",
     "published": false,
     "uuid": "9e2a5419-1124-5382-a39f-fd4332780413",
     "Orgc": {
@@ -27,6 +27,972 @@
       }
     ],
     "Attribute": [
+      {
+        "uuid": "8e272d68-e422-54be-b253-7a8d3a526cc1",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "hakkhebkddkijiknafdiadijimjekohe",
+        "comment": "turtle fishtank | Source: Store Monitoring | Store: Google Chrome | Added: 2026-11-29 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "d3b4ce8e-1daf-5b87-8300-177a3fbfc21e",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/hakkhebkddkijiknafdiadijimjekohe",
+        "comment": "Chrome Web Store entry for turtle fishtank (hakkhebkddkijiknafdiadijimjekohe)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "9e2bf368-3ef7-5b4d-b987-94911f27a731",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "be5d9b4cecac5f8c00a15eb6ba5313e7ee9a113b103d6a93f0cf7271f159a04c",
+        "comment": "SHA-256 of extension package for turtle fishtank (hakkhebkddkijiknafdiadijimjekohe)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "67572dac-cf57-5f2f-84b0-899b9d6a9dac",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "galodogikhmacnkhidfkhcpgnckhfceh",
+        "comment": "Full Page Capture | Source: Store Monitoring | Store: Google Chrome | Added: 2026-11-29 | Version: 2.1.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"2.1.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "4fc837c5-74bc-5286-a503-18ba3695437d",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/galodogikhmacnkhidfkhcpgnckhfceh",
+        "comment": "Chrome Web Store entry for Full Page Capture (galodogikhmacnkhidfkhcpgnckhfceh)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "68ccf63e-5476-5cf3-be71-33615bdd70c3",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "7932d466cb68e6c61508a0f80685449f5ae638d3cf858ff9b8ef30735ad64f93",
+        "comment": "SHA-256 of extension package for Full Page Capture (galodogikhmacnkhidfkhcpgnckhfceh)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "93b1b299-1456-50f0-b3bd-5af89a55b35d",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "pkaijecneopbidaembkipknepdmajcba",
+        "comment": "Carrier OS (Staging) | Source: Store Monitoring | Store: Google Chrome | Added: 2026-11-29 | Version: 0.0.4",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.0.4\""
+          }
+        ]
+      },
+      {
+        "uuid": "aafc7b57-da82-5144-aa38-3c735ef0acde",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/pkaijecneopbidaembkipknepdmajcba",
+        "comment": "Chrome Web Store entry for Carrier OS (Staging) (pkaijecneopbidaembkipknepdmajcba)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "ec2ff19b-322f-5a23-a2a7-b45cca7b065c",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "6e160ed9e42d72648b2b4b5a0341ec47c5059c0c7382e85a9323c84ec2b9c37f",
+        "comment": "SHA-256 of extension package for Carrier OS (Staging) (pkaijecneopbidaembkipknepdmajcba)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "d41ab9f5-dda0-56c8-88b9-05b6b80e07dc",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ahdnandlfaaioojcpcgcjjbcmbnicbec",
+        "comment": "Colorful Stopwatch | Source: Store Monitoring | Store: Google Chrome | Added: 2026-11-29 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "38d64457-91c3-5f98-b7c8-68e7bc45f68a",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ahdnandlfaaioojcpcgcjjbcmbnicbec",
+        "comment": "Chrome Web Store entry for Colorful Stopwatch (ahdnandlfaaioojcpcgcjjbcmbnicbec)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "7c6d1963-8a64-5747-bdbb-29ccc6e475b8",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "4eb5910063e369872a36f22fc75b6e63341a7663e74106f1728b3cac03fb4503",
+        "comment": "SHA-256 of extension package for Colorful Stopwatch (ahdnandlfaaioojcpcgcjjbcmbnicbec)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "3472e890-87a6-577b-9deb-fc460c0326e9",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "kecpjicpepochhlajfjhccmcacnkjcfj",
+        "comment": "Turnitin Class Helper | Source: Store Monitoring | Store: Google Chrome | Added: 2026-11-29 | Version: 1.0.2",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.2\""
+          }
+        ]
+      },
+      {
+        "uuid": "50d6ec78-90f8-50bb-b34c-9551ac402fb1",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/kecpjicpepochhlajfjhccmcacnkjcfj",
+        "comment": "Chrome Web Store entry for Turnitin Class Helper (kecpjicpepochhlajfjhccmcacnkjcfj)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "43dd7e01-c4e7-53ef-867d-5925dce9f201",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "2b0aa04eb23df7db426bf6fb0ee606c23937ffd21e59bf6355617b2e7f8709e3",
+        "comment": "SHA-256 of extension package for Turnitin Class Helper (kecpjicpepochhlajfjhccmcacnkjcfj)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "a6e247b7-48eb-513e-9158-89b171dd6d49",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "gdebolgjccfbemlhbafimokjbiiapejm",
+        "comment": "Zoho Books Recycle Bin Pro | Source: Store Monitoring | Store: Google Chrome | Added: 2026-11-29 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "271b5350-cef4-57b2-bb43-3eb0b0c78a57",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/gdebolgjccfbemlhbafimokjbiiapejm",
+        "comment": "Chrome Web Store entry for Zoho Books Recycle Bin Pro (gdebolgjccfbemlhbafimokjbiiapejm)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "74de5e1b-9923-5f43-949a-016f32d866c3",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "8658bb6cedd9ed14e7af877387023cedda2d5b1dfd5ca77a0b1ffe39a3297258",
+        "comment": "SHA-256 of extension package for Zoho Books Recycle Bin Pro (gdebolgjccfbemlhbafimokjbiiapejm)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "36eadfed-9073-552f-b23b-5e298f7b63b4",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "hbjfkpmmomlaghbembkhhaaegbnlaicf",
+        "comment": "Scroll to Top - Back to Top Button | Source: https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d | Store: Google Chrome | Added: 2026-11-29 | Version: 0.5.2",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.5.2\""
+          }
+        ]
+      },
+      {
+        "uuid": "edf3b4e6-2171-5ab2-ae64-d22bfd256552",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/hbjfkpmmomlaghbembkhhaaegbnlaicf",
+        "comment": "Chrome Web Store entry for Scroll to Top - Back to Top Button (hbjfkpmmomlaghbembkhhaaegbnlaicf)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "8d44913b-6783-59f9-bf2e-0e87d66d657f",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "c385b62dfc4e113b4b8340cf93c1d395064dcc700434faa4a2ef97dd01ae1329",
+        "comment": "SHA-256 of extension package for Scroll to Top - Back to Top Button (hbjfkpmmomlaghbembkhhaaegbnlaicf)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "b04c70c3-50d2-50c6-a100-290689bcc850",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "pncbphagfmgfopmhlbkifoonnbfdihbm",
+        "comment": "Tab Manager - Organize & Search Tabs | Source: https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d | Store: Google Chrome | Added: 2026-11-29 | Version: 0.5.2",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.5.2\""
+          }
+        ]
+      },
+      {
+        "uuid": "d08c4a28-2c81-54a4-9782-8da8f0f882ee",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/pncbphagfmgfopmhlbkifoonnbfdihbm",
+        "comment": "Chrome Web Store entry for Tab Manager - Organize & Search Tabs (pncbphagfmgfopmhlbkifoonnbfdihbm)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "e6334f17-6f51-5da7-8db5-0b8f9ae912a3",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "6d98b316a5a820d2cb525aede8c3d713041da1dc1b3a03d21ff62b954d83f132",
+        "comment": "SHA-256 of extension package for Tab Manager - Organize & Search Tabs (pncbphagfmgfopmhlbkifoonnbfdihbm)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "face8059-cf59-5d2b-a522-80cb33dc0611",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "bahnaggfidlcllmceahngpllpaahkbkd",
+        "comment": "Video Speed Controller - Playback Speed | Source: https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d | Store: Google Chrome | Added: 2026-11-29 | Version: 1.0.4",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.4\""
+          }
+        ]
+      },
+      {
+        "uuid": "0891552f-ae71-5db0-8904-0b2645af292d",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/bahnaggfidlcllmceahngpllpaahkbkd",
+        "comment": "Chrome Web Store entry for Video Speed Controller - Playback Speed (bahnaggfidlcllmceahngpllpaahkbkd)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "41847ea9-2108-592b-95bf-7a496f040891",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "816223b7ff55bd8d7900e41cce9f589e6ca63c4dfcdeb96eb6378b52397d3649",
+        "comment": "SHA-256 of extension package for Video Speed Controller - Playback Speed (bahnaggfidlcllmceahngpllpaahkbkd)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "b1c4b4ec-bf2c-5c68-97a4-e81da4ece551",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ieigeddfggngchfecpibaikoebaenpgm",
+        "comment": "Page Ruler - Measure Pixels on Screen | Source: https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d | Store: Google Chrome | Added: 2026-11-29 | Version: 1.0.4",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.4\""
+          }
+        ]
+      },
+      {
+        "uuid": "eb2607d4-0f01-5892-bfe1-6c22547a745e",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ieigeddfggngchfecpibaikoebaenpgm",
+        "comment": "Chrome Web Store entry for Page Ruler - Measure Pixels on Screen (ieigeddfggngchfecpibaikoebaenpgm)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "5147253b-d009-56c4-a2e9-569c64ba4097",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "fef00c0f99b0d35c29ecf92bc3a250a9f9fb9cb947a29f71a08df7a68a2fd675",
+        "comment": "SHA-256 of extension package for Page Ruler - Measure Pixels on Screen (ieigeddfggngchfecpibaikoebaenpgm)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "34e9cab6-704b-5916-865d-dd685704ea2b",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ahemlacbncnpikgfoegfjfendahcahdl",
+        "comment": "Web Highlighter - Highlight Text on Pages | Source: https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d | Store: Google Chrome | Added: 2026-11-29 | Version: 0.5.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.5.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "9a8515c1-97e5-5c0d-8b45-1eca637eca81",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ahemlacbncnpikgfoegfjfendahcahdl",
+        "comment": "Chrome Web Store entry for Web Highlighter - Highlight Text on Pages (ahemlacbncnpikgfoegfjfendahcahdl)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "97e28b3e-0940-5677-b5b0-552d8d754f28",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "bce79c1b87266613724af1272bd2fa02a5be8a8ce6a8b284aa99cc3e6a410866",
+        "comment": "SHA-256 of extension package for Web Highlighter - Highlight Text on Pages (ahemlacbncnpikgfoegfjfendahcahdl)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "b3e9cc6c-1787-5a7b-beb5-6e5266fe9b9e",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ahagmkpannaempjmlijhejhaajoiibel",
+        "comment": "Text Counter - Word & Character Count | Source: https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d | Store: Google Chrome | Added: 2026-11-29 | Version: 0.5.2",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.5.2\""
+          }
+        ]
+      },
+      {
+        "uuid": "18ccb15b-f355-543e-90ee-3a71f3caeec6",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ahagmkpannaempjmlijhejhaajoiibel",
+        "comment": "Chrome Web Store entry for Text Counter - Word & Character Count (ahagmkpannaempjmlijhejhaajoiibel)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "9d3398c8-49ee-5e2f-bdad-f5d90243f763",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "563b7769ac55c63c7676632cc3e1d19d100eaa546fdb3e18d895dfdf816a4159",
+        "comment": "SHA-256 of extension package for Text Counter - Word & Character Count (ahagmkpannaempjmlijhejhaajoiibel)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "6ac5ecca-368d-5655-9c09-6994204f0d62",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "bodnffdkjnpeholiplcncfegnliheamk",
+        "comment": "SEO Toolkit | Source: https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d | Store: Google Chrome | Added: 2026-11-29 | Version: 1.0.2",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.2\""
+          }
+        ]
+      },
+      {
+        "uuid": "604e5a89-db12-598b-9d05-af2b34c2dacf",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/bodnffdkjnpeholiplcncfegnliheamk",
+        "comment": "Chrome Web Store entry for SEO Toolkit (bodnffdkjnpeholiplcncfegnliheamk)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "7ebb208f-8100-5805-921e-958170c2bcad",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "9a76a5b7e399423baa0930651cc8b467d171a597c276799588c4d915d3534044",
+        "comment": "SHA-256 of extension package for SEO Toolkit (bodnffdkjnpeholiplcncfegnliheamk)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "49a1f849-bacc-587b-8ab0-ac39145017fa",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "bjdlhcllmhaiigiaibaoihlmheomjjgo",
+        "comment": "YouTube Enhancer | Source: https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d | Store: Google Chrome | Added: 2026-11-29 | Version: 1.0.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "98d04eaf-965b-5472-89ae-494a9fa8f8fe",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/bjdlhcllmhaiigiaibaoihlmheomjjgo",
+        "comment": "Chrome Web Store entry for YouTube Enhancer (bjdlhcllmhaiigiaibaoihlmheomjjgo)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "a02052fb-79ef-5a7d-8fa3-36ddf1c5e4ef",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "201a2639c5ab72652e65793cdcaf9a6cf6c918fc814e64ba862999bafa79e40c",
+        "comment": "SHA-256 of extension package for YouTube Enhancer (bjdlhcllmhaiigiaibaoihlmheomjjgo)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "dcbdb9fe-8b42-505d-be26-3625424c6f0b",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ddbhcdcfllihhljfboihdbpfddibkjjg",
+        "comment": "Language Learning | Source: https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d | Store: Google Chrome | Added: 2026-11-29 | Version: 0.5.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.5.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "788c860d-98bb-5b7f-ac64-719e3b3ffb58",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ddbhcdcfllihhljfboihdbpfddibkjjg",
+        "comment": "Chrome Web Store entry for Language Learning (ddbhcdcfllihhljfboihdbpfddibkjjg)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "c9c5133b-c413-5257-91b0-4a5c039f7908",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "15e909fb7446607f818dfca5c918f67c3ed696cbf25dba0e40118fb5731c6959",
+        "comment": "SHA-256 of extension package for Language Learning (ddbhcdcfllihhljfboihdbpfddibkjjg)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "38fdecc5-f6a3-5aa1-bfe7-d4b1b369c96a",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "coohonllohmhpbklloifbjjibeggijol",
+        "comment": "Copy as Markdown | Source: https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d | Store: Google Chrome | Added: 2026-11-29 | Version: 0.5.2",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.5.2\""
+          }
+        ]
+      },
+      {
+        "uuid": "d787cbc9-02ba-5c0a-b705-15fdc1e7e534",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/coohonllohmhpbklloifbjjibeggijol",
+        "comment": "Chrome Web Store entry for Copy as Markdown (coohonllohmhpbklloifbjjibeggijol)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "9b76ff8c-842c-58c7-9366-28c335c8ff16",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "77aa693ab15721ed1729a95361fbc6ecc0b80e14bbc7ea008d194b1e75698102",
+        "comment": "SHA-256 of extension package for Copy as Markdown (coohonllohmhpbklloifbjjibeggijol)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "5082cb78-d3fa-5ca1-a87e-dcbd17fb8bc7",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "pppcpccgdjdniohmegcejgamdnhilkml",
+        "comment": "SnapShot | Source: https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d | Store: Google Chrome | Added: 2026-11-29 | Version: 1.0.6",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.6\""
+          }
+        ]
+      },
+      {
+        "uuid": "13db309e-5ae5-54c5-be19-e7548503b537",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/pppcpccgdjdniohmegcejgamdnhilkml",
+        "comment": "Chrome Web Store entry for SnapShot (pppcpccgdjdniohmegcejgamdnhilkml)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "b5dddee1-c9b9-50aa-830a-5782ed8a1131",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "30a166bae45dd3cc68bec8048817e820dc1868d9660d560d7ece23c0e0807138",
+        "comment": "SHA-256 of extension package for SnapShot (pppcpccgdjdniohmegcejgamdnhilkml)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "9a4f959e-dca3-50e4-b338-ff348c5dce87",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ekoglbhkaeljnakpledcdpfojbjdllmb",
+        "comment": "YouTube Summary | Source: https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d | Store: Google Chrome | Added: 2026-11-29 | Version: 1.0.4",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.4\""
+          }
+        ]
+      },
+      {
+        "uuid": "774efc58-93af-517d-b62a-94a57217283f",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ekoglbhkaeljnakpledcdpfojbjdllmb",
+        "comment": "Chrome Web Store entry for YouTube Summary (ekoglbhkaeljnakpledcdpfojbjdllmb)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "0ede3fd2-7264-5589-915e-b14b5f952973",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "3831590eaefe1ed983d46181dd21ca051f222cf7527b7aed228d7cda970ffaad",
+        "comment": "SHA-256 of extension package for YouTube Summary (ekoglbhkaeljnakpledcdpfojbjdllmb)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "6219586e-8a4b-50ee-a31b-ecdd8b0fa44b",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ffjagifkdpammmgijbglgkklomipinem",
+        "comment": "Quick Memo | Source: https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d | Store: Google Chrome | Added: 2026-11-29 | Version: 1.0.18",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.18\""
+          }
+        ]
+      },
+      {
+        "uuid": "159d809f-dacb-5298-b903-ecdefeb3dd2c",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ffjagifkdpammmgijbglgkklomipinem",
+        "comment": "Chrome Web Store entry for Quick Memo (ffjagifkdpammmgijbglgkklomipinem)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "80359d96-e010-5820-8faa-6c24737e8147",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "e1c7f3fb4698d75d704aaebd4e607a13d1c4ed166c0d412ac2170af0ec71bbb4",
+        "comment": "SHA-256 of extension package for Quick Memo (ffjagifkdpammmgijbglgkklomipinem)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "9dcabfff-2b23-5be8-8376-93a7bb16e3df",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "kdkfbahpggclmigankbnjgmhimfoijkk",
+        "comment": "Eye Rest Reminder | Source: https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d | Store: Google Chrome | Added: 2026-11-29 | Version: 1.0.16",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.16\""
+          }
+        ]
+      },
+      {
+        "uuid": "baae24fd-39f2-5ee8-9ec8-a9f8e565d905",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/kdkfbahpggclmigankbnjgmhimfoijkk",
+        "comment": "Chrome Web Store entry for Eye Rest Reminder (kdkfbahpggclmigankbnjgmhimfoijkk)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "d2cf7c0d-e79d-56fe-9d8b-920f70670893",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "55e2a801748952d4af6699d6f1959e46fafe5bc35641fb608cf7bdb8eb5934ef",
+        "comment": "SHA-256 of extension package for Eye Rest Reminder (kdkfbahpggclmigankbnjgmhimfoijkk)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "d63dd504-5632-5933-addb-01953d980ea2",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "nokclhllnnnahhfbpibpmnahpepahklo",
+        "comment": "Youtube Detox: Reclaim Your Time, Stay Focused! | Source: https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d | Store: Google Chrome | Added: 2026-11-29 | Version: 1.0.13",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.13\""
+          }
+        ]
+      },
+      {
+        "uuid": "8eaf3e84-7059-5261-95b8-3be86a9efeea",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/nokclhllnnnahhfbpibpmnahpepahklo",
+        "comment": "Chrome Web Store entry for Youtube Detox: Reclaim Your Time, Stay Focused! (nokclhllnnnahhfbpibpmnahpepahklo)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "b1dbddb9-74a2-500d-a6ea-fb1ea6f333c8",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "c726d1621e7b520daa6c915e482ace1678301d8781332a5c981ee0e240b43a89",
+        "comment": "SHA-256 of extension package for Youtube Detox: Reclaim Your Time, Stay Focused! (nokclhllnnnahhfbpibpmnahpepahklo)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
       {
         "uuid": "2a3fb6f0-df8c-5742-96b7-90d764c3998e",
         "type": "text",
