@@ -1,5 +1,26 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| hakkhebkddkijiknafdiadijimjekohe | turtle fishtank | Bundling Unwanted Software | Store Monitoring | 29/11/26 | No | Google Chrome
+| galodogikhmacnkhidfkhcpgnckhfceh | Full Page Capture | Policy Violation | Store Monitoring | 29/11/26 | No | Google Chrome
+| pkaijecneopbidaembkipknepdmajcba | Carrier OS (Staging) | Policy Violation | Store Monitoring | 29/11/26 | No | Google Chrome
+| ahdnandlfaaioojcpcgcjjbcmbnicbec | Colorful Stopwatch | Bundling Unwanted Software | Store Monitoring | 29/11/26 | No | Google Chrome
+| kecpjicpepochhlajfjhccmcacnkjcfj | Turnitin Class Helper | Policy Violation | Store Monitoring | 29/11/26 | No | Google Chrome
+| gdebolgjccfbemlhbafimokjbiiapejm | Zoho Books Recycle Bin Pro | Policy Violation | Store Monitoring | 29/11/26 | No | Google Chrome
+| hbjfkpmmomlaghbembkhhaaegbnlaicf | Scroll to Top - Back to Top Button | Malware | [www.akamai.com](https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d) | 29/11/26 | No | Google Chrome
+| pncbphagfmgfopmhlbkifoonnbfdihbm | Tab Manager - Organize & Search Tabs | Malware | [www.akamai.com](https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d) | 29/11/26 | No | Google Chrome
+| bahnaggfidlcllmceahngpllpaahkbkd | Video Speed Controller - Playback Speed | Malware | [www.akamai.com](https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d) | 29/11/26 | No | Google Chrome
+| ieigeddfggngchfecpibaikoebaenpgm | Page Ruler - Measure Pixels on Screen | Malware | [www.akamai.com](https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d) | 29/11/26 | No | Google Chrome
+| ahemlacbncnpikgfoegfjfendahcahdl | Web Highlighter - Highlight Text on Pages | Malware | [www.akamai.com](https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d) | 29/11/26 | No | Google Chrome
+| ahagmkpannaempjmlijhejhaajoiibel | Text Counter - Word & Character Count | Malware | [www.akamai.com](https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d) | 29/11/26 | No | Google Chrome
+| bodnffdkjnpeholiplcncfegnliheamk | SEO Toolkit | Malware | [www.akamai.com](https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d) | 29/11/26 | No | Google Chrome
+| bjdlhcllmhaiigiaibaoihlmheomjjgo | YouTube Enhancer | Malware | [www.akamai.com](https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d) | 29/11/26 | No | Google Chrome
+| ddbhcdcfllihhljfboihdbpfddibkjjg | Language Learning | Malware | [www.akamai.com](https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d) | 29/11/26 | No | Google Chrome
+| coohonllohmhpbklloifbjjibeggijol | Copy as Markdown | Malware | [www.akamai.com](https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d) | 29/11/26 | No | Google Chrome
+| pppcpccgdjdniohmegcejgamdnhilkml | SnapShot | Malware | [www.akamai.com](https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d) | 29/11/26 | No | Google Chrome
+| ekoglbhkaeljnakpledcdpfojbjdllmb | YouTube Summary | Malware | [www.akamai.com](https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d) | 29/11/26 | No | Google Chrome
+| ffjagifkdpammmgijbglgkklomipinem | Quick Memo | Malware | [www.akamai.com](https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d) | 29/11/26 | No | Google Chrome
+| kdkfbahpggclmigankbnjgmhimfoijkk | Eye Rest Reminder | Malware | [www.akamai.com](https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d) | 29/11/26 | No | Google Chrome
+| nokclhllnnnahhfbpibpmnahpepahklo | Youtube Detox: Reclaim Your Time, Stay Focused! | Malware | [www.akamai.com](https://www.akamai.com/blog/security-research/when-productivity-extensions-become-attack-platforms#title-f07a9ce38d) | 29/11/26 | No | Google Chrome
 | oijambbfciadjjjmkfgkilombjohfhkn | Dresslist — Ajouter à Ma | Policy Violation | Store Monitoring | 29/11/26 | No | Google Chrome
 | eeehacjdlohcgmhghnihgbgfmkbopcho | Unirate | Policy Violation | Store Monitoring | 29/11/26 | No | Google Chrome
 | nkhflbbipcgpmcdoaeiblhlgocnhodce | Real Volume Booster | Policy Violation | Store Monitoring | 29/11/26 | No | Google Chrome
