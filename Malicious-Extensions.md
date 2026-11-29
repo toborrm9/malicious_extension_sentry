@@ -1,5 +1,36 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| oijambbfciadjjjmkfgkilombjohfhkn | Dresslist — Ajouter à Ma | Policy Violation | Store Monitoring | 29/11/26 | No | Google Chrome
+| eeehacjdlohcgmhghnihgbgfmkbopcho | Unirate | Policy Violation | Store Monitoring | 29/11/26 | No | Google Chrome
+| nkhflbbipcgpmcdoaeiblhlgocnhodce | Real Volume Booster | Policy Violation | Store Monitoring | 29/11/26 | No | Google Chrome
+| mjbngdedhopkfkcoheopkcjeambhegbl | Retaildata Exporter Bulk | Policy Violation | Store Monitoring | 29/11/26 | No | Google Chrome
+| kfdphfcdgclkkgaapeofhahigehpolbl | Knowhow Capture Companion | Policy Violation | Store Monitoring | 29/11/26 | No | Google Chrome
+| fdfoojbphagjgbilcikmkbhbnllfgdbi | Base Spend Extension | Bundling Unwanted Software | Store Monitoring | 29/11/26 | No | Google Chrome
+| nbjobaefoghemhfofaibfdeneocnjnnk | 萃取 基于chatgpt的免费网页阅读翻译助手 | Policy Violation | Store Monitoring | 29/11/26 | No | Google Chrome
+| cclmobdmakfgnpnnibjfcgkinmejblej | Rooza | Policy Violation | Store Monitoring | 29/11/26 | No | Google Chrome
+| jhlcobpehhmdgagliiieifkkongdekjb | Codehub | Policy Violation | Store Monitoring | 29/11/26 | No | Google Chrome
+| fdhfelhlikpdilmjcoimmicnfghfmmkk | Pinsaver Pinterest Collec | Policy Violation | Store Monitoring | 29/11/26 | No | Google Chrome
+| kmilnphpamalmmmadicopjjknmpcfigd | NetVerify Suite | Malware | Store Monitoring | 28/11/26 | No | Google Chrome
+| dekdgfnkdfalihhhcpknmbfaklifjmij | Live Subtitle & Dubbing — زیرنویس و دوبله زنده | Policy Violation | Store Monitoring | 28/11/26 | No | Google Chrome
+| oihfecmijiepnkbphjibhlcebeodencf | Meetly | Policy Violation | Store Monitoring | 28/11/26 | No | Google Chrome
+| hchahoobnhpbpiaebhjidfjijfkmnflo | Relay | Policy Violation | Store Monitoring | 28/11/26 | No | Google Chrome
+| pniikmfhmmdjmodgoomjiaojipkncfep | Delete Tweets on X - Tweet Nuke | Policy Violation | Store Monitoring | 28/11/26 | No | Google Chrome
+| hipkdjjjghdehndcaogbgfghkilnjcpm | Roblox Cursors - Change Mouse Cursor - Compatible with BTRoblox & RoPro | Malware | Store Monitoring | 28/11/26 | No | Google Chrome
+| mhidfehlbhklpeialckkbenhoepodcfi | Web3 Copilot – AI Crypto Wallet Analyzer | Malware | Store Monitoring | 28/11/26 | No | Google Chrome
+| dcmloinmeegejkekphaflljeogiimjol | Harry Potter Cursors | Malware | Store Monitoring | 28/11/26 | No | Google Chrome
+| efeifkhohbkiieogoglleehgcjgmjfep | TabForest | Policy Violation | Store Monitoring | 28/11/26 | No | Google Chrome
+| fkhgiopdkdmnmcnijhgkbgndnicnmhik | 书签搜索助手 | Policy Violation | Store Monitoring | 28/11/26 | No | Google Chrome
+| anlnmmlgnmaaeidklgffdfiadcbfglbm | Buildora — Ajouter au devis | Policy Violation | Store Monitoring | 28/11/26 | No | Google Chrome
+| dkggfdfogdfffagkibafginmpogkmaod | BrowserGPT | Policy Violation | Store Monitoring | 28/11/26 | No | Google Chrome
+| pnlcjfpndobjhfaipfifjaabnepjnmia | ChartSkin | Policy Violation | Store Monitoring | 28/11/26 | No | Google Chrome
+| lkfenbemiijadblhlgikkdibckpjaacc | Cool Cursors - Custom Cursor for Chrome™ | Malware | Store Monitoring | 28/11/26 | No | Google Chrome
+| ikkcbacbmincmjnaehnfeenffpochdhk | Browser Stats | Malware | Store Monitoring | 28/11/26 | No | Google Chrome
+| alimallfekmnmehadppjmhidodlpldpj | Cropp Ninja OCR | Bundling Unwanted Software | Store Monitoring | 28/11/26 | No | Google Chrome
+| ebbanoihkbcijghjmhooenjihllcdblm | Custom Cursor for Chrome™ | Malware | Store Monitoring | 28/11/26 | No | Google Chrome
+| jmpikicbgehmmejnddogcbdjhekidgke | Next Pointer - Custom Cursor for Chrome™ | Malware | Store Monitoring | 28/11/26 | No | Google Chrome
+| aolhonnpfjpcnllnpfjahpemnlpdpadc | Swagify | Policy Violation | Store Monitoring | 28/11/26 | No | Google Chrome
+| dldihjegahalhgaoohpelagjichblcpg | Amazon個人情報非表示（2026年対応） | Policy Violation | Store Monitoring | 28/11/26 | No | Google Chrome
+| nfgnebbihbmeoaacahdaegnahahiibnl | Streak Recoverer for Snapchat | Policy Violation | Store Monitoring | 28/11/26 | No | Google Chrome
 | mgggekjcdcdaiagafcbdhcdapifehhmc | Google Sheets | Malware | [www.gendigital.com](https://www.gendigital.com/blog/insights/research/remus-stealer-email-interception-analysis#indicators-of-compromise-(iocs)) | 27/11/26 | No | Sideloaded
 | cfmepkojgnkahbmgablgdahdomjdppgf | Google Sheets | Malware | [www.gendigital.com](https://www.gendigital.com/blog/insights/research/remus-stealer-email-interception-analysis#indicators-of-compromise-(iocs)) | 27/11/26 | No | Sideloaded
 | ibadghfioadciiaghmjlmfkffhjhklce | SyncParty | Policy Violation | Store Monitoring | 27/11/26 | No | Google Chrome
