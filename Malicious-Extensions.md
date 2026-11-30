@@ -1,5 +1,12 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| heonechjlniccepejmajdmaokjocphoe | Scholarmode Beta | Policy Violation | Store Monitoring | 30/11/26 | No | Google Chrome
+| njdjelkipgmkjionedgablflndbahked | Signa Ai Generator | Policy Violation | Store Monitoring | 30/11/26 | No | Google Chrome
+| jjgkhgjlbphbheomepaicdncadmgglpi | Omtaleapp | Policy Violation | Store Monitoring | 30/11/26 | No | Google Chrome
+| ampamnemohhbncnaboefbgbnpfdgaood | MyStart Homepage & Search for Chrome | Search Hijacking | MalExt Analysis | 30/11/26 | No | Google Chrome
+| lnpjgfjgmgchgildhadadelcbilpkgad | Tundra Search | Search Hijacking | MalExt Analysis | 30/11/26 | No | Google Chrome
+| nigldofpcpfdplilfjapckkpapnmnloa | Weather Forecast | Search Hijacking | MalExt Analysis | 30/11/26 | No | Google Chrome
+| gljfnjanbnfjclhhpjlpbkghghboolam | Engine Switch | Search Hijacking | MalExt Analysis | 30/11/26 | No | Google Chrome
 | hakkhebkddkijiknafdiadijimjekohe | turtle fishtank | Bundling Unwanted Software | Store Monitoring | 29/11/26 | No | Google Chrome
 | galodogikhmacnkhidfkhcpgnckhfceh | Full Page Capture | Policy Violation | Store Monitoring | 29/11/26 | No | Google Chrome
 | pkaijecneopbidaembkipknepdmajcba | Carrier OS (Staging) | Policy Violation | Store Monitoring | 29/11/26 | No | Google Chrome
