@@ -1,11 +1,29 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| jmonaiomilpbbhllljomdamfakibhahg | Supermine: IndiaMART Lead Auto-Buy | Policy Violation | Store Monitoring | 01/12/26 | No | Google Chrome
+| nfhagpjkmgdgopdkllfjkgbfbkbjgjfp | Xenon Download Manager | Policy Violation | Store Monitoring | 01/12/26 | No | Google Chrome
+| cflnlcfbaodgkbgjjbnegkoiccabpcbp | Silent Glacier – Private Minimal Theme | Bundling Unwanted Software | Store Monitoring | 01/12/26 | No | Google Chrome
+| giabfkjipgldkmlmhjfjghphofcifhje | Alpine Fog – Private Minimal Theme | Bundling Unwanted Software | Store Monitoring | 01/12/26 | No | Google Chrome
+| lhagbnpblgpnkhcdlokilbnpfcegjekf | Private Shadow – Private Minimal Theme | Bundling Unwanted Software | Store Monitoring | 01/12/26 | No | Google Chrome
+| nagedngdoalbleggnkaoandlcponkook | Slalom Ski Simulator | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 01/12/26 | No | Google Chrome
+| dgjdakonnmdlgjkmicdmocbiaoihidjb | Loopwave — Auto Refresh Tabs | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 01/12/26 | No | Google Chrome
+| fghbmpgejocijdfolobbnkieokmjoeib | Ultimate Boxing | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 01/12/26 | No | Google Chrome
+| gpmmfifejmcomfgdpbejifefpiebenho | Fielder Challenge Cricket | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 01/12/26 | No | Google Chrome
+| dnjblfclndjdpdmeoaffbnjeglnhgopi | Hexagon Fall | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 01/12/26 | No | Google Chrome
+| ibdmognjhelgccbhpdmcbpkppengodak | Waypoint — Simple Proxy | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 01/12/26 | No | Google Chrome
+| ejoholibikiecfjpigdlniigncailglg | American Football Kicks | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 01/12/26 | No | Google Chrome
+| inkmcfmcbacjonjafkingkfjgaagmfij | Change My Geolocation | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 01/12/26 | No | Google Chrome
+| cabbfpiameeembmbhbnmlmaahjolgogn | Tetris — Side Panel | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 01/12/26 | No | Google Chrome
+| acdpmiidngojjgdnlincefeohhmhenfi | Tennis Game | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 01/12/26 | No | Google Chrome
+| dbdganpkpdbfhkcbnhbhjnpdeghmcimo | Hurdles | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 01/12/26 | No | Google Chrome
+| lhdpfgfodmphkijhkoeknldkbnigdopg | Galactic Maze — Space Shooter | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 01/12/26 | No | Google Chrome
+| kbdpbojibldihaedgjdnpgdkmfblnffe | Ultimate Swish | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 01/12/26 | No | Google Chrome
 | heonechjlniccepejmajdmaokjocphoe | Scholarmode Beta | Policy Violation | Store Monitoring | 30/11/26 | No | Google Chrome
 | njdjelkipgmkjionedgablflndbahked | Signa Ai Generator | Policy Violation | Store Monitoring | 30/11/26 | No | Google Chrome
 | jjgkhgjlbphbheomepaicdncadmgglpi | Omtaleapp | Policy Violation | Store Monitoring | 30/11/26 | No | Google Chrome
 | ampamnemohhbncnaboefbgbnpfdgaood | MyStart Homepage & Search for Chrome | Search Hijacking | MalExt Analysis | 30/11/26 | No | Google Chrome
 | lnpjgfjgmgchgildhadadelcbilpkgad | Tundra Search | Search Hijacking | MalExt Analysis | 30/11/26 | No | Google Chrome
-| nigldofpcpfdplilfjapckkpapnmnloa | Weather Forecast | Search Hijacking | MalExt Analysis | 30/11/26 | No | Google Chrome
+| nigldofpcpfdplilfjapckkpapnmnloa | Weather Forecast | Search Hijacking | MalExt Analysis | 30/11/26 | Yes | Google Chrome
 | gljfnjanbnfjclhhpjlpbkghghboolam | Engine Switch | Search Hijacking | MalExt Analysis | 30/11/26 | No | Google Chrome
 | hakkhebkddkijiknafdiadijimjekohe | turtle fishtank | Bundling Unwanted Software | Store Monitoring | 29/11/26 | No | Google Chrome
 | galodogikhmacnkhidfkhcpgnckhfceh | Full Page Capture | Policy Violation | Store Monitoring | 29/11/26 | No | Google Chrome
