@@ -4,8 +4,8 @@
     "threat_level_id": "2",
     "analysis": "2",
     "distribution": "3",
-    "date": "2026-11-30",
-    "timestamp": "1796081826",
+    "date": "2026-12-01",
+    "timestamp": "1796155764",
     "published": false,
     "uuid": "9e2a5419-1124-5382-a39f-fd4332780413",
     "Orgc": {
@@ -27,6 +27,1156 @@
       }
     ],
     "Attribute": [
+      {
+        "uuid": "bf0864e1-b6c7-59dc-8ff6-7cbbd4a5d301",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "jmonaiomilpbbhllljomdamfakibhahg",
+        "comment": "Supermine: IndiaMART Lead Auto-Buy | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-01 | Version: 1.0.48",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.48\""
+          }
+        ]
+      },
+      {
+        "uuid": "424fd18c-428c-56da-82e7-532e466810c8",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/jmonaiomilpbbhllljomdamfakibhahg",
+        "comment": "Chrome Web Store entry for Supermine: IndiaMART Lead Auto-Buy (jmonaiomilpbbhllljomdamfakibhahg)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "0b3f589a-a712-5349-a706-fb695515680d",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "46cfe19e845e6f9f2566723898410b99b7c2ab192a15b4951a0fb40e71503036",
+        "comment": "SHA-256 of extension package for Supermine: IndiaMART Lead Auto-Buy (jmonaiomilpbbhllljomdamfakibhahg)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "223bd1df-17c6-56f9-a66d-86f8c0794abb",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "nfhagpjkmgdgopdkllfjkgbfbkbjgjfp",
+        "comment": "Xenon Download Manager | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-01 | Version: 0.2.3",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.2.3\""
+          }
+        ]
+      },
+      {
+        "uuid": "3fae8e4f-0824-5c0f-93df-e0b43ed1a908",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/nfhagpjkmgdgopdkllfjkgbfbkbjgjfp",
+        "comment": "Chrome Web Store entry for Xenon Download Manager (nfhagpjkmgdgopdkllfjkgbfbkbjgjfp)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "be666ad3-fe36-5b10-8861-47d243596cef",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "ac1301296d30d42d3837e5e5bc8698e135210488fdede815d8396b6a7fee7b5d",
+        "comment": "SHA-256 of extension package for Xenon Download Manager (nfhagpjkmgdgopdkllfjkgbfbkbjgjfp)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "ecbc34dc-a309-5f4b-af9b-83560944b956",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "cflnlcfbaodgkbgjjbnegkoiccabpcbp",
+        "comment": "Silent Glacier \u2013 Private Minimal Theme | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-01 | Version: 1.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "d690a088-6760-5519-9477-70aef2853917",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/cflnlcfbaodgkbgjjbnegkoiccabpcbp",
+        "comment": "Chrome Web Store entry for Silent Glacier \u2013 Private Minimal Theme (cflnlcfbaodgkbgjjbnegkoiccabpcbp)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "c8e2fc14-35be-52e0-8d2b-78d139d2ffd1",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "6a352916bd8acd9ae38d0c13f09f0353ffccefb02816c45eb51440832defb993",
+        "comment": "SHA-256 of extension package for Silent Glacier \u2013 Private Minimal Theme (cflnlcfbaodgkbgjjbnegkoiccabpcbp)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "f9a56351-0c50-52f0-a98f-94a350494cbb",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "giabfkjipgldkmlmhjfjghphofcifhje",
+        "comment": "Alpine Fog \u2013 Private Minimal Theme | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-01 | Version: 1.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "7110bfe8-765b-5cea-b426-f83e991d29ad",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/giabfkjipgldkmlmhjfjghphofcifhje",
+        "comment": "Chrome Web Store entry for Alpine Fog \u2013 Private Minimal Theme (giabfkjipgldkmlmhjfjghphofcifhje)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "0ac9ccbb-f927-5aee-93e5-cf7530b68743",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "8362337b4f89941a2e8ae5b7dd93dbb5eb01173af87fe69945e7e2a990b220fa",
+        "comment": "SHA-256 of extension package for Alpine Fog \u2013 Private Minimal Theme (giabfkjipgldkmlmhjfjghphofcifhje)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "069f9d47-e675-54bc-ade9-3d169aca1ae3",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "lhagbnpblgpnkhcdlokilbnpfcegjekf",
+        "comment": "Private Shadow \u2013 Private Minimal Theme | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-01 | Version: 1.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "6c49f9b5-2c15-5665-8da1-58a00381c912",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/lhagbnpblgpnkhcdlokilbnpfcegjekf",
+        "comment": "Chrome Web Store entry for Private Shadow \u2013 Private Minimal Theme (lhagbnpblgpnkhcdlokilbnpfcegjekf)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "34d3725c-35a1-5db8-8235-6d7e0ce4590b",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "0ea88a5a6e84b5168b9dc4372c2b66a4923e96d490ca164a3c05fca11ab1963b",
+        "comment": "SHA-256 of extension package for Private Shadow \u2013 Private Minimal Theme (lhagbnpblgpnkhcdlokilbnpfcegjekf)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "179b3a7d-8b4b-56a0-8eb9-f0d5d6156f0d",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "nagedngdoalbleggnkaoandlcponkook",
+        "comment": "Slalom Ski Simulator | Source: https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2 | Store: Google Chrome | Added: 2026-12-01 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "645bf2c2-c5af-51ba-8aba-f14ce574fa13",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/nagedngdoalbleggnkaoandlcponkook",
+        "comment": "Chrome Web Store entry for Slalom Ski Simulator (nagedngdoalbleggnkaoandlcponkook)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "ee9ed52f-6330-5cf6-8f4e-8960cef7c573",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "c9cfcf94ac3524caa5789284b85a865e5ee39f1e573baee08070a7945c75d450",
+        "comment": "SHA-256 of extension package for Slalom Ski Simulator (nagedngdoalbleggnkaoandlcponkook)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "8ba10598-afeb-5b7e-95c0-6345f37d16a2",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "dgjdakonnmdlgjkmicdmocbiaoihidjb",
+        "comment": "Loopwave \u2014 Auto Refresh Tabs | Source: https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2 | Store: Google Chrome | Added: 2026-12-01 | Version: 2.1.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"2.1.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "c8e523f1-3ba5-5013-b3f5-a9766230421a",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/dgjdakonnmdlgjkmicdmocbiaoihidjb",
+        "comment": "Chrome Web Store entry for Loopwave \u2014 Auto Refresh Tabs (dgjdakonnmdlgjkmicdmocbiaoihidjb)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "9eee4238-6818-5a1b-ba40-c491582c4e18",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "d96617229cda1ff197eccac26f27ff83ff54473f316bc5696b137f69e7442b73",
+        "comment": "SHA-256 of extension package for Loopwave \u2014 Auto Refresh Tabs (dgjdakonnmdlgjkmicdmocbiaoihidjb)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "8a7433cb-643c-51d0-b6b8-744d653076e0",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "fghbmpgejocijdfolobbnkieokmjoeib",
+        "comment": "Ultimate Boxing | Source: https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2 | Store: Google Chrome | Added: 2026-12-01 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "5114c0a8-2a89-5e18-b16d-3bc7aebf916a",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/fghbmpgejocijdfolobbnkieokmjoeib",
+        "comment": "Chrome Web Store entry for Ultimate Boxing (fghbmpgejocijdfolobbnkieokmjoeib)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "25148775-19a0-5be3-92a3-ff4faeefc5cc",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "fb2041f67d8f09e6f44af0e11f32f2bdb00a4931deb83fcc29162876e8da8096",
+        "comment": "SHA-256 of extension package for Ultimate Boxing (fghbmpgejocijdfolobbnkieokmjoeib)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "fa13fe47-615b-5882-864d-028252f63625",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "gpmmfifejmcomfgdpbejifefpiebenho",
+        "comment": "Fielder Challenge Cricket | Source: https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2 | Store: Google Chrome | Added: 2026-12-01 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "0d49a981-fc94-5224-af5d-1301d416c970",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/gpmmfifejmcomfgdpbejifefpiebenho",
+        "comment": "Chrome Web Store entry for Fielder Challenge Cricket (gpmmfifejmcomfgdpbejifefpiebenho)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "ab48ba3d-6f77-527d-9dcd-52bc8f2cd598",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "8fa5e65b63977df70c4a3e09dd2e107635ebdda0f1c679b1dd556d27b80dfa52",
+        "comment": "SHA-256 of extension package for Fielder Challenge Cricket (gpmmfifejmcomfgdpbejifefpiebenho)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "0446d658-d32b-5f13-8d03-615211fdcd09",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "dnjblfclndjdpdmeoaffbnjeglnhgopi",
+        "comment": "Hexagon Fall | Source: https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2 | Store: Google Chrome | Added: 2026-12-01 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "8741db3c-d4ea-59b3-96fa-4cff37d1e583",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/dnjblfclndjdpdmeoaffbnjeglnhgopi",
+        "comment": "Chrome Web Store entry for Hexagon Fall (dnjblfclndjdpdmeoaffbnjeglnhgopi)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "6ef3de1f-b71c-5ad4-ba76-05c765bc1548",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "76538a4a77d35ab78473ba66496b6d3b84836566ed301cb54732b5967a3ea5bb",
+        "comment": "SHA-256 of extension package for Hexagon Fall (dnjblfclndjdpdmeoaffbnjeglnhgopi)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "3df723b1-8ba5-5077-8bce-3962adca130a",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ibdmognjhelgccbhpdmcbpkppengodak",
+        "comment": "Waypoint \u2014 Simple Proxy | Source: https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2 | Store: Google Chrome | Added: 2026-12-01 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "0fee5963-2559-58bc-8c9f-be35db129c62",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ibdmognjhelgccbhpdmcbpkppengodak",
+        "comment": "Chrome Web Store entry for Waypoint \u2014 Simple Proxy (ibdmognjhelgccbhpdmcbpkppengodak)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "24dd3cbe-33a0-5b5a-9a1c-8ca929682972",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "3a2983c90c9dd139bcf670b866c7ddf1a0b04df1cfe54144aa09a5ccb65591d3",
+        "comment": "SHA-256 of extension package for Waypoint \u2014 Simple Proxy (ibdmognjhelgccbhpdmcbpkppengodak)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "5efe17fd-5398-5dcb-bba8-3ec9286c6e15",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ejoholibikiecfjpigdlniigncailglg",
+        "comment": "American Football Kicks | Source: https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2 | Store: Google Chrome | Added: 2026-12-01 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "0f4b0d90-33f3-5283-8ee4-b5ac6bd1b8b2",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ejoholibikiecfjpigdlniigncailglg",
+        "comment": "Chrome Web Store entry for American Football Kicks (ejoholibikiecfjpigdlniigncailglg)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "9b3adb82-c965-5ade-931b-fb36c5e50cf2",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "e09771cc3d92b23cd974f7c380d3f29ca1cd1063b903f98b2261f87cf9fe8f32",
+        "comment": "SHA-256 of extension package for American Football Kicks (ejoholibikiecfjpigdlniigncailglg)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "d01c8508-7a62-5fbc-a42c-6209707898ff",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "inkmcfmcbacjonjafkingkfjgaagmfij",
+        "comment": "Change My Geolocation | Source: https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2 | Store: Google Chrome | Added: 2026-12-01 | Version: 2.1.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"2.1.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "030091b1-7104-5107-81a2-63147616db46",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/inkmcfmcbacjonjafkingkfjgaagmfij",
+        "comment": "Chrome Web Store entry for Change My Geolocation (inkmcfmcbacjonjafkingkfjgaagmfij)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "211c98d3-b800-5428-8da6-79752ebdf2f9",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "9c65611af5fa183c909ef0d71fab10fe3af35d98312f0edb15e8690f4b5e9fd5",
+        "comment": "SHA-256 of extension package for Change My Geolocation (inkmcfmcbacjonjafkingkfjgaagmfij)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "4d1f4a9f-8f8d-5f58-a196-4334b781813a",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "cabbfpiameeembmbhbnmlmaahjolgogn",
+        "comment": "Tetris \u2014 Side Panel | Source: https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2 | Store: Google Chrome | Added: 2026-12-01 | Version: 1.3.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.3.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "780a7c4d-5e78-513f-bcf7-bbe917fb925c",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/cabbfpiameeembmbhbnmlmaahjolgogn",
+        "comment": "Chrome Web Store entry for Tetris \u2014 Side Panel (cabbfpiameeembmbhbnmlmaahjolgogn)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "1c6df53c-f498-50ff-8a59-d29de1b900d8",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "b18acd22067d84dfec231e7627cfa07c4cc03d5b911813fe384d185a9abe020a",
+        "comment": "SHA-256 of extension package for Tetris \u2014 Side Panel (cabbfpiameeembmbhbnmlmaahjolgogn)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "77df9c6a-b782-5088-9891-109db637aded",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "acdpmiidngojjgdnlincefeohhmhenfi",
+        "comment": "Tennis Game | Source: https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2 | Store: Google Chrome | Added: 2026-12-01 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "6a2f94c4-cbfd-5a1b-9b4d-2af3bc1b1a98",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/acdpmiidngojjgdnlincefeohhmhenfi",
+        "comment": "Chrome Web Store entry for Tennis Game (acdpmiidngojjgdnlincefeohhmhenfi)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "4bf70825-0ea7-5fa5-9768-24a59318c914",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "91c735d23ed01890da182a7f2aaffafbfa4ebffd107a14e224e5e9814ec79328",
+        "comment": "SHA-256 of extension package for Tennis Game (acdpmiidngojjgdnlincefeohhmhenfi)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "5e353da3-57bc-5c69-9c32-f36e2acaf7c7",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "dbdganpkpdbfhkcbnhbhjnpdeghmcimo",
+        "comment": "Hurdles | Source: https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2 | Store: Google Chrome | Added: 2026-12-01 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "4e20b67c-1c77-55db-bf1e-5cb29461b5bf",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/dbdganpkpdbfhkcbnhbhjnpdeghmcimo",
+        "comment": "Chrome Web Store entry for Hurdles (dbdganpkpdbfhkcbnhbhjnpdeghmcimo)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "5d1b225c-5010-5e9d-bb7c-ed7b9a618f6e",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "ac2682b7cb3f69ab05cd27beb6de3197702a788a95ed1b67bcae5053ab5fa8d5",
+        "comment": "SHA-256 of extension package for Hurdles (dbdganpkpdbfhkcbnhbhjnpdeghmcimo)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "21202139-687d-5e97-87b0-688a2ee84cd2",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "lhdpfgfodmphkijhkoeknldkbnigdopg",
+        "comment": "Galactic Maze \u2014 Space Shooter | Source: https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2 | Store: Google Chrome | Added: 2026-12-01 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "b4d597bb-c084-5232-9dbd-99e34cf10287",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/lhdpfgfodmphkijhkoeknldkbnigdopg",
+        "comment": "Chrome Web Store entry for Galactic Maze \u2014 Space Shooter (lhdpfgfodmphkijhkoeknldkbnigdopg)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "be69f70a-3bd2-5b1c-b594-18ea3cac7769",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "9b887a06f067d426004489eb6d9bc774ade3b231460e23a48f1beb4ea6b11994",
+        "comment": "SHA-256 of extension package for Galactic Maze \u2014 Space Shooter (lhdpfgfodmphkijhkoeknldkbnigdopg)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "16901b71-0833-56fc-a32c-9ce3dec6f923",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "kbdpbojibldihaedgjdnpgdkmfblnffe",
+        "comment": "Ultimate Swish | Source: https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2 | Store: Google Chrome | Added: 2026-12-01 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "250dd602-9d11-5893-b8f8-d2dd42e0e990",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/kbdpbojibldihaedgjdnpgdkmfblnffe",
+        "comment": "Chrome Web Store entry for Ultimate Swish (kbdpbojibldihaedgjdnpgdkmfblnffe)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "01936d56-e06f-5691-9371-88f649f2b7e2",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "aaecf175ff931e5a84cdc650d1af47207d00ef0a81431555f5b3f0f4b00d66a5",
+        "comment": "SHA-256 of extension package for Ultimate Swish (kbdpbojibldihaedgjdnpgdkmfblnffe)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "4949bc8b-132e-5c9d-b67e-ef436d813757",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "heonechjlniccepejmajdmaokjocphoe",
+        "comment": "Scholarmode Beta | Source: Store Monitoring | Store: Google Chrome | Added: 2026-11-30 | Version: 0.1.2",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.1.2\""
+          }
+        ]
+      },
+      {
+        "uuid": "ac2fcc8c-dcab-51bf-bafd-011cd6ba0f7b",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/heonechjlniccepejmajdmaokjocphoe",
+        "comment": "Chrome Web Store entry for Scholarmode Beta (heonechjlniccepejmajdmaokjocphoe)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "6060a3aa-1ad4-5679-9419-b7d03064eff0",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "b8133225dd422d2bf30c3ad3a82313a0838a63e6822e2117d33cf63caea61d88",
+        "comment": "SHA-256 of extension package for Scholarmode Beta (heonechjlniccepejmajdmaokjocphoe)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "d3029ba9-7839-56c6-8d55-d4a481f06455",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "njdjelkipgmkjionedgablflndbahked",
+        "comment": "Signa Ai Generator | Source: Store Monitoring | Store: Google Chrome | Added: 2026-11-30 | Version: 2.3.2",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"2.3.2\""
+          }
+        ]
+      },
+      {
+        "uuid": "2962e7a4-5fa4-5226-83c7-349f5ee46e2d",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/njdjelkipgmkjionedgablflndbahked",
+        "comment": "Chrome Web Store entry for Signa Ai Generator (njdjelkipgmkjionedgablflndbahked)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "6a5c6cf3-23b2-50be-a343-19f3813d1ba0",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "6544b1f0fc3a7a1f303f35698b7e2f131e4ddaab5e085ced6cfc59d801885b04",
+        "comment": "SHA-256 of extension package for Signa Ai Generator (njdjelkipgmkjionedgablflndbahked)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "1f7923b5-03cf-5d38-a5eb-6b126f67687b",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "jjgkhgjlbphbheomepaicdncadmgglpi",
+        "comment": "Omtaleapp | Source: Store Monitoring | Store: Google Chrome | Added: 2026-11-30 | Version: 1.0.7",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.7\""
+          }
+        ]
+      },
+      {
+        "uuid": "fe4ff88b-eefc-51f8-915c-83054cd94c5c",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/jjgkhgjlbphbheomepaicdncadmgglpi",
+        "comment": "Chrome Web Store entry for Omtaleapp (jjgkhgjlbphbheomepaicdncadmgglpi)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "0fb12820-2424-5656-b48c-76944eb8618d",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "88fe9e07c731134ffce35d4bdd5b6b9ac17fd5841001185f1f8e2e9b002ac5dd",
+        "comment": "SHA-256 of extension package for Omtaleapp (jjgkhgjlbphbheomepaicdncadmgglpi)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "87edf135-9693-5286-a826-18cd622cb3ad",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ampamnemohhbncnaboefbgbnpfdgaood",
+        "comment": "MyStart Homepage & Search for Chrome | Source: MalExt Analysis | Store: Google Chrome | Added: 2026-11-30 | Version: 3.4.25",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"MalExt Analysis\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"3.4.25\""
+          }
+        ]
+      },
+      {
+        "uuid": "2a4ef47d-a156-53db-8511-39a46c32f193",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ampamnemohhbncnaboefbgbnpfdgaood",
+        "comment": "Chrome Web Store entry for MyStart Homepage & Search for Chrome (ampamnemohhbncnaboefbgbnpfdgaood)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "1ad4baba-abd8-5669-9829-cc134f67307a",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "d3315034d7cb22c24e063e03b28df8046e6748efa4f42d4e6045904424d4a9b7",
+        "comment": "SHA-256 of extension package for MyStart Homepage & Search for Chrome (ampamnemohhbncnaboefbgbnpfdgaood)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "ac1b9478-2cee-5f3f-8eae-79b0c973a24e",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "lnpjgfjgmgchgildhadadelcbilpkgad",
+        "comment": "Tundra Search | Source: MalExt Analysis | Store: Google Chrome | Added: 2026-11-30 | Version: 3.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"MalExt Analysis\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"3.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "45905f42-daea-59e9-89e0-754f676a46b8",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/lnpjgfjgmgchgildhadadelcbilpkgad",
+        "comment": "Chrome Web Store entry for Tundra Search (lnpjgfjgmgchgildhadadelcbilpkgad)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "709c2046-d6fd-573a-aeae-589e423b0406",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "d3a4e4c307e759f44b78fbf794f384b8e2d9578780a3e168055ce4c91c2d7dec",
+        "comment": "SHA-256 of extension package for Tundra Search (lnpjgfjgmgchgildhadadelcbilpkgad)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "e025d867-cf2e-5c44-ae9c-7fabfa51e9c7",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "nigldofpcpfdplilfjapckkpapnmnloa",
+        "comment": "Weather Forecast | Source: MalExt Analysis | Store: Google Chrome | Added: 2026-11-30 | Version: 1.2",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"MalExt Analysis\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.2\""
+          }
+        ]
+      },
+      {
+        "uuid": "adaeac0c-2eb7-5e7e-8f54-3c66ff336b26",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/nigldofpcpfdplilfjapckkpapnmnloa",
+        "comment": "Chrome Web Store entry for Weather Forecast (nigldofpcpfdplilfjapckkpapnmnloa)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "68ff8a6e-6ba7-518a-8298-35c1bb9f0639",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "3966c1f5f9bb6355f535282d450177eeebe17aaf943683190b79d2573c4be665",
+        "comment": "SHA-256 of extension package for Weather Forecast (nigldofpcpfdplilfjapckkpapnmnloa)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "11b9d753-4f48-5336-bcec-1129480495a6",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "gljfnjanbnfjclhhpjlpbkghghboolam",
+        "comment": "Engine Switch | Source: MalExt Analysis | Store: Google Chrome | Added: 2026-11-30 | Version: 1.2",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"MalExt Analysis\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.2\""
+          }
+        ]
+      },
+      {
+        "uuid": "8f2d0ae0-15cd-51ec-93be-56890298780a",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/gljfnjanbnfjclhhpjlpbkghghboolam",
+        "comment": "Chrome Web Store entry for Engine Switch (gljfnjanbnfjclhhpjlpbkghghboolam)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "2a559213-6cb4-5448-9674-eb15ea14838b",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "e6286b67b11c8d99e5c7f8f7e99f1c62715cb373eab049b72f8c1811481af681",
+        "comment": "SHA-256 of extension package for Engine Switch (gljfnjanbnfjclhhpjlpbkghghboolam)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
       {
         "uuid": "8e272d68-e422-54be-b253-7a8d3a526cc1",
         "type": "text",
