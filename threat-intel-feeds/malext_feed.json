@@ -1,12 +1,262 @@
 {
   "feed_name": "malext_ - Community & Automated browser Extensions sentry",
   "feed_version": "1.0",
-  "generated": "2026-11-30T23:37:05Z",
+  "generated": "2026-12-01T20:09:22Z",
   "source": "https://github.com/toborrm9/malicious_extension_sentry",
   "dashboard": "https://malext.toborrm.com",
   "license": "TLP:CLEAR",
-  "total_indicators": 8882,
+  "total_indicators": 8907,
   "indicators": [
+    {
+      "extension_id": "jmonaiomilpbbhllljomdamfakibhahg",
+      "name": "Supermine: IndiaMART Lead Auto-Buy",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-01",
+      "store_url": "https://chromewebstore.google.com/detail/jmonaiomilpbbhllljomdamfakibhahg",
+      "sha256": "46cfe19e845e6f9f2566723898410b99b7c2ab192a15b4951a0fb40e71503036",
+      "version": "1.0.48"
+    },
+    {
+      "extension_id": "nfhagpjkmgdgopdkllfjkgbfbkbjgjfp",
+      "name": "Xenon Download Manager",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-01",
+      "store_url": "https://chromewebstore.google.com/detail/nfhagpjkmgdgopdkllfjkgbfbkbjgjfp",
+      "sha256": "ac1301296d30d42d3837e5e5bc8698e135210488fdede815d8396b6a7fee7b5d",
+      "version": "0.2.3"
+    },
+    {
+      "extension_id": "cflnlcfbaodgkbgjjbnegkoiccabpcbp",
+      "name": "Silent Glacier \u2013 Private Minimal Theme",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-01",
+      "store_url": "https://chromewebstore.google.com/detail/cflnlcfbaodgkbgjjbnegkoiccabpcbp",
+      "sha256": "6a352916bd8acd9ae38d0c13f09f0353ffccefb02816c45eb51440832defb993",
+      "version": "1.0"
+    },
+    {
+      "extension_id": "giabfkjipgldkmlmhjfjghphofcifhje",
+      "name": "Alpine Fog \u2013 Private Minimal Theme",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-01",
+      "store_url": "https://chromewebstore.google.com/detail/giabfkjipgldkmlmhjfjghphofcifhje",
+      "sha256": "8362337b4f89941a2e8ae5b7dd93dbb5eb01173af87fe69945e7e2a990b220fa",
+      "version": "1.0"
+    },
+    {
+      "extension_id": "lhagbnpblgpnkhcdlokilbnpfcegjekf",
+      "name": "Private Shadow \u2013 Private Minimal Theme",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-01",
+      "store_url": "https://chromewebstore.google.com/detail/lhagbnpblgpnkhcdlokilbnpfcegjekf",
+      "sha256": "0ea88a5a6e84b5168b9dc4372c2b66a4923e96d490ca164a3c05fca11ab1963b",
+      "version": "1.0"
+    },
+    {
+      "extension_id": "nagedngdoalbleggnkaoandlcponkook",
+      "name": "Slalom Ski Simulator",
+      "source": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-01",
+      "store_url": "https://chromewebstore.google.com/detail/nagedngdoalbleggnkaoandlcponkook",
+      "sha256": "c9cfcf94ac3524caa5789284b85a865e5ee39f1e573baee08070a7945c75d450",
+      "version": "1.0.0"
+    },
+    {
+      "extension_id": "dgjdakonnmdlgjkmicdmocbiaoihidjb",
+      "name": "Loopwave \u2014 Auto Refresh Tabs",
+      "source": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-01",
+      "store_url": "https://chromewebstore.google.com/detail/dgjdakonnmdlgjkmicdmocbiaoihidjb",
+      "sha256": "d96617229cda1ff197eccac26f27ff83ff54473f316bc5696b137f69e7442b73",
+      "version": "2.1.0"
+    },
+    {
+      "extension_id": "fghbmpgejocijdfolobbnkieokmjoeib",
+      "name": "Ultimate Boxing",
+      "source": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-01",
+      "store_url": "https://chromewebstore.google.com/detail/fghbmpgejocijdfolobbnkieokmjoeib",
+      "sha256": "fb2041f67d8f09e6f44af0e11f32f2bdb00a4931deb83fcc29162876e8da8096",
+      "version": "1.0.0"
+    },
+    {
+      "extension_id": "gpmmfifejmcomfgdpbejifefpiebenho",
+      "name": "Fielder Challenge Cricket",
+      "source": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-01",
+      "store_url": "https://chromewebstore.google.com/detail/gpmmfifejmcomfgdpbejifefpiebenho",
+      "sha256": "8fa5e65b63977df70c4a3e09dd2e107635ebdda0f1c679b1dd556d27b80dfa52",
+      "version": "1.0.0"
+    },
+    {
+      "extension_id": "dnjblfclndjdpdmeoaffbnjeglnhgopi",
+      "name": "Hexagon Fall",
+      "source": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-01",
+      "store_url": "https://chromewebstore.google.com/detail/dnjblfclndjdpdmeoaffbnjeglnhgopi",
+      "sha256": "76538a4a77d35ab78473ba66496b6d3b84836566ed301cb54732b5967a3ea5bb",
+      "version": "1.0.0"
+    },
+    {
+      "extension_id": "ibdmognjhelgccbhpdmcbpkppengodak",
+      "name": "Waypoint \u2014 Simple Proxy",
+      "source": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-01",
+      "store_url": "https://chromewebstore.google.com/detail/ibdmognjhelgccbhpdmcbpkppengodak",
+      "sha256": "3a2983c90c9dd139bcf670b866c7ddf1a0b04df1cfe54144aa09a5ccb65591d3",
+      "version": "1.0.0"
+    },
+    {
+      "extension_id": "ejoholibikiecfjpigdlniigncailglg",
+      "name": "American Football Kicks",
+      "source": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-01",
+      "store_url": "https://chromewebstore.google.com/detail/ejoholibikiecfjpigdlniigncailglg",
+      "sha256": "e09771cc3d92b23cd974f7c380d3f29ca1cd1063b903f98b2261f87cf9fe8f32",
+      "version": "1.0.0"
+    },
+    {
+      "extension_id": "inkmcfmcbacjonjafkingkfjgaagmfij",
+      "name": "Change My Geolocation",
+      "source": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-01",
+      "store_url": "https://chromewebstore.google.com/detail/inkmcfmcbacjonjafkingkfjgaagmfij",
+      "sha256": "9c65611af5fa183c909ef0d71fab10fe3af35d98312f0edb15e8690f4b5e9fd5",
+      "version": "2.1.1"
+    },
+    {
+      "extension_id": "cabbfpiameeembmbhbnmlmaahjolgogn",
+      "name": "Tetris \u2014 Side Panel",
+      "source": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-01",
+      "store_url": "https://chromewebstore.google.com/detail/cabbfpiameeembmbhbnmlmaahjolgogn",
+      "sha256": "b18acd22067d84dfec231e7627cfa07c4cc03d5b911813fe384d185a9abe020a",
+      "version": "1.3.0"
+    },
+    {
+      "extension_id": "acdpmiidngojjgdnlincefeohhmhenfi",
+      "name": "Tennis Game",
+      "source": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-01",
+      "store_url": "https://chromewebstore.google.com/detail/acdpmiidngojjgdnlincefeohhmhenfi",
+      "sha256": "91c735d23ed01890da182a7f2aaffafbfa4ebffd107a14e224e5e9814ec79328",
+      "version": "1.0.0"
+    },
+    {
+      "extension_id": "dbdganpkpdbfhkcbnhbhjnpdeghmcimo",
+      "name": "Hurdles",
+      "source": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-01",
+      "store_url": "https://chromewebstore.google.com/detail/dbdganpkpdbfhkcbnhbhjnpdeghmcimo",
+      "sha256": "ac2682b7cb3f69ab05cd27beb6de3197702a788a95ed1b67bcae5053ab5fa8d5",
+      "version": "1.0.0"
+    },
+    {
+      "extension_id": "lhdpfgfodmphkijhkoeknldkbnigdopg",
+      "name": "Galactic Maze \u2014 Space Shooter",
+      "source": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-01",
+      "store_url": "https://chromewebstore.google.com/detail/lhdpfgfodmphkijhkoeknldkbnigdopg",
+      "sha256": "9b887a06f067d426004489eb6d9bc774ade3b231460e23a48f1beb4ea6b11994",
+      "version": "1.0.0"
+    },
+    {
+      "extension_id": "kbdpbojibldihaedgjdnpgdkmfblnffe",
+      "name": "Ultimate Swish",
+      "source": "https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-01",
+      "store_url": "https://chromewebstore.google.com/detail/kbdpbojibldihaedgjdnpgdkmfblnffe",
+      "sha256": "aaecf175ff931e5a84cdc650d1af47207d00ef0a81431555f5b3f0f4b00d66a5",
+      "version": "1.0.0"
+    },
+    {
+      "extension_id": "heonechjlniccepejmajdmaokjocphoe",
+      "name": "Scholarmode Beta",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-11-30",
+      "store_url": "https://chromewebstore.google.com/detail/heonechjlniccepejmajdmaokjocphoe",
+      "sha256": "b8133225dd422d2bf30c3ad3a82313a0838a63e6822e2117d33cf63caea61d88",
+      "version": "0.1.2"
+    },
+    {
+      "extension_id": "njdjelkipgmkjionedgablflndbahked",
+      "name": "Signa Ai Generator",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-11-30",
+      "store_url": "https://chromewebstore.google.com/detail/njdjelkipgmkjionedgablflndbahked",
+      "sha256": "6544b1f0fc3a7a1f303f35698b7e2f131e4ddaab5e085ced6cfc59d801885b04",
+      "version": "2.3.2"
+    },
+    {
+      "extension_id": "jjgkhgjlbphbheomepaicdncadmgglpi",
+      "name": "Omtaleapp",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-11-30",
+      "store_url": "https://chromewebstore.google.com/detail/jjgkhgjlbphbheomepaicdncadmgglpi",
+      "sha256": "88fe9e07c731134ffce35d4bdd5b6b9ac17fd5841001185f1f8e2e9b002ac5dd",
+      "version": "1.0.7"
+    },
+    {
+      "extension_id": "ampamnemohhbncnaboefbgbnpfdgaood",
+      "name": "MyStart Homepage & Search for Chrome",
+      "source": "MalExt Analysis",
+      "store": "Google Chrome",
+      "insert_date": "2026-11-30",
+      "store_url": "https://chromewebstore.google.com/detail/ampamnemohhbncnaboefbgbnpfdgaood",
+      "sha256": "d3315034d7cb22c24e063e03b28df8046e6748efa4f42d4e6045904424d4a9b7",
+      "version": "3.4.25"
+    },
+    {
+      "extension_id": "lnpjgfjgmgchgildhadadelcbilpkgad",
+      "name": "Tundra Search",
+      "source": "MalExt Analysis",
+      "store": "Google Chrome",
+      "insert_date": "2026-11-30",
+      "store_url": "https://chromewebstore.google.com/detail/lnpjgfjgmgchgildhadadelcbilpkgad",
+      "sha256": "d3a4e4c307e759f44b78fbf794f384b8e2d9578780a3e168055ce4c91c2d7dec",
+      "version": "3.0.0"
+    },
+    {
+      "extension_id": "nigldofpcpfdplilfjapckkpapnmnloa",
+      "name": "Weather Forecast",
+      "source": "MalExt Analysis",
+      "store": "Google Chrome",
+      "insert_date": "2026-11-30",
+      "store_url": "https://chromewebstore.google.com/detail/nigldofpcpfdplilfjapckkpapnmnloa",
+      "sha256": "3966c1f5f9bb6355f535282d450177eeebe17aaf943683190b79d2573c4be665",
+      "version": "1.2"
+    },
+    {
+      "extension_id": "gljfnjanbnfjclhhpjlpbkghghboolam",
+      "name": "Engine Switch",
+      "source": "MalExt Analysis",
+      "store": "Google Chrome",
+      "insert_date": "2026-11-30",
+      "store_url": "https://chromewebstore.google.com/detail/gljfnjanbnfjclhhpjlpbkghghboolam",
+      "sha256": "e6286b67b11c8d99e5c7f8f7e99f1c62715cb373eab049b72f8c1811481af681",
+      "version": "1.2"
+    },
     {
       "extension_id": "hakkhebkddkijiknafdiadijimjekohe",
       "name": "turtle fishtank",
