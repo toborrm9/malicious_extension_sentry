@@ -1,12 +1,142 @@
 {
   "feed_name": "malext_ - Community & Automated browser Extensions sentry",
   "feed_version": "1.0",
-  "generated": "2026-12-01T20:09:22Z",
+  "generated": "2026-12-02T18:14:30Z",
   "source": "https://github.com/toborrm9/malicious_extension_sentry",
   "dashboard": "https://malext.toborrm.com",
   "license": "TLP:CLEAR",
-  "total_indicators": 8907,
+  "total_indicators": 8920,
   "indicators": [
+    {
+      "extension_id": "lbakgdabeflabhecgpegbcncjhpbdhgc",
+      "name": "Google Chrome",
+      "source": "https://deoxy.net/blog/inside-unc6671s-browser-implant/",
+      "store": "Sideloaded",
+      "insert_date": "2026-12-02",
+      "store_url": "",
+      "sha256": "930898e8b65e9cf4e2595ac4092042a707cca8922751e723ad8b86260655154a",
+      "version": "1.16.122"
+    },
+    {
+      "extension_id": "lhdiaegbaacdfpagaolhebellbcbplil",
+      "name": "Tab Refresher+",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-02",
+      "store_url": "https://chromewebstore.google.com/detail/lhdiaegbaacdfpagaolhebellbcbplil",
+      "sha256": "8611d17747f59cedc622cb76d83a223ec62b257d86471d327eb7559ae1989837",
+      "version": "1.0.2"
+    },
+    {
+      "extension_id": "pcmcomcmgpmnpdmkdgjnipeipchbfchf",
+      "name": "Meta Automation - Auto Meta on Meta.ai",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-02",
+      "store_url": "https://chromewebstore.google.com/detail/pcmcomcmgpmnpdmkdgjnipeipchbfchf",
+      "sha256": "8db8461bf6d9980b805138e0e171c5fcc9a61f375b66521d95e7c0f938e8f93b",
+      "version": "2.3.1.0"
+    },
+    {
+      "extension_id": "pgmjhnjdlhfmgkckbhkemdhipjkdedop",
+      "name": "GH: My Profile Link",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-02",
+      "store_url": "https://chromewebstore.google.com/detail/pgmjhnjdlhfmgkckbhkemdhipjkdedop",
+      "sha256": "e29bc041aee715970e1ceab77a08d08426d8f7f243ec4012895d144d74de64b8",
+      "version": "3.0.2"
+    },
+    {
+      "extension_id": "pfbeifplhcpjdpgeogdkedagllbdfdpf",
+      "name": "Feedbro",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-02",
+      "store_url": "https://chromewebstore.google.com/detail/pfbeifplhcpjdpgeogdkedagllbdfdpf",
+      "sha256": "5848e9df07ac423877dc7d89c972eb06d7348c40487966792937432668b2ee69",
+      "version": "4.16.6"
+    },
+    {
+      "extension_id": "dhgiigjpahmpaecdogjnbgdmkggjimkk",
+      "name": "Hebrew RTL for ChatGPT",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-02",
+      "store_url": "https://chromewebstore.google.com/detail/dhgiigjpahmpaecdogjnbgdmkggjimkk",
+      "sha256": "4b7573c6a8b16b745a33bfb3471925ded06114fd32a744d12ec4ce76fe3d211e",
+      "version": "0.3.1"
+    },
+    {
+      "extension_id": "flmaciafilmgbnmjbopbhmlldfakgdbc",
+      "name": "Vu Magic All In One Exten",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-02",
+      "store_url": "https://chromewebstore.google.com/detail/flmaciafilmgbnmjbopbhmlldfakgdbc",
+      "sha256": "b043777483297c1a517c09ea5b85afa8fb4012b326846a6ea74206439c2976f2",
+      "version": "3.0"
+    },
+    {
+      "extension_id": "dpgpfhanakfidciaihcopnkpedohadnm",
+      "name": "Scrat",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-02",
+      "store_url": "https://chromewebstore.google.com/detail/dpgpfhanakfidciaihcopnkpedohadnm",
+      "sha256": "bf40b90fe902fbc3b114bce7c6c1eb63ed06877b6b9ff2f2fdceef5ef8d750c3",
+      "version": "8.5.0"
+    },
+    {
+      "extension_id": "icdnknnnnlfhfpfiapegefkmnbddloih",
+      "name": "Message Chatbot: AI-Powered by Chat GPT-4",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-02",
+      "store_url": "https://chromewebstore.google.com/detail/icdnknnnnlfhfpfiapegefkmnbddloih",
+      "sha256": "85129dd172c8d2f6e450110f03939b431da046e91a8cba7acd8f7b8d83368508",
+      "version": "1.2.12"
+    },
+    {
+      "extension_id": "egpljgokjfmmebgjifnpbgjmanaffjln",
+      "name": "Mono",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-02",
+      "store_url": "https://chromewebstore.google.com/detail/egpljgokjfmmebgjifnpbgjmanaffjln",
+      "sha256": "a04f8818d6a44437d0e6d2d0d3a8b5f01f792e519b60d1936a325f2dd1900d6b",
+      "version": "1.2"
+    },
+    {
+      "extension_id": "bnclfkgnjcmmkoddfcancmhgbfhgjnni",
+      "name": "SlotShark",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-02",
+      "store_url": "https://chromewebstore.google.com/detail/bnclfkgnjcmmkoddfcancmhgbfhgjnni",
+      "sha256": "d6de09b8e83fb4c184d2f47a5e37c287d336300f4f8a3f0263cf086dc03827dc",
+      "version": "1.5.2"
+    },
+    {
+      "extension_id": "cjaoogecpnhdklnododipehcnipapccn",
+      "name": "HoYoPass - Auto Daily Check-In & Code Redeemer",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-02",
+      "store_url": "https://chromewebstore.google.com/detail/cjaoogecpnhdklnododipehcnipapccn",
+      "sha256": "430199a144d632be0760024e0812c451be27e8e00dbc39d32743d98e937b5132",
+      "version": "1.3.8"
+    },
+    {
+      "extension_id": "bkoecfjaggllgapaejamnedflajeijjb",
+      "name": "PegaFlow - Social media export",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-02",
+      "store_url": "https://chromewebstore.google.com/detail/bkoecfjaggllgapaejamnedflajeijjb",
+      "sha256": "dd9f49c8159ddfdab58a328c2f7d08ec0cdc3cb421c694375800128170b90a1a",
+      "version": "1.0.4"
+    },
     {
       "extension_id": "jmonaiomilpbbhllljomdamfakibhahg",
       "name": "Supermine: IndiaMART Lead Auto-Buy",
