@@ -1,5 +1,18 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| lbakgdabeflabhecgpegbcncjhpbdhgc | Google Chrome | Malware | [deoxy.net](https://deoxy.net/blog/inside-unc6671s-browser-implant/) | 02/12/26 | No | Sideloaded
+| lhdiaegbaacdfpagaolhebellbcbplil | Tab Refresher+ | Malware | Store Monitoring | 02/12/26 | No | Google Chrome
+| pcmcomcmgpmnpdmkdgjnipeipchbfchf | Meta Automation - Auto Meta on Meta.ai | Policy Violation | Store Monitoring | 02/12/26 | No | Google Chrome
+| pgmjhnjdlhfmgkckbhkemdhipjkdedop | GH: My Profile Link | Policy Violation | Store Monitoring | 02/12/26 | No | Google Chrome
+| pfbeifplhcpjdpgeogdkedagllbdfdpf | Feedbro | Policy Violation | Store Monitoring | 02/12/26 | No | Google Chrome
+| dhgiigjpahmpaecdogjnbgdmkggjimkk | Hebrew RTL for ChatGPT | Policy Violation | Store Monitoring | 02/12/26 | No | Google Chrome
+| flmaciafilmgbnmjbopbhmlldfakgdbc | Vu Magic All In One Exten | Policy Violation | Store Monitoring | 02/12/26 | No | Google Chrome
+| dpgpfhanakfidciaihcopnkpedohadnm | Scrat | Policy Violation | Store Monitoring | 02/12/26 | No | Google Chrome
+| icdnknnnnlfhfpfiapegefkmnbddloih | Message Chatbot: AI-Powered by Chat GPT-4 | Policy Violation | Store Monitoring | 02/12/26 | No | Google Chrome
+| egpljgokjfmmebgjifnpbgjmanaffjln | Mono | Policy Violation | Store Monitoring | 02/12/26 | No | Google Chrome
+| bnclfkgnjcmmkoddfcancmhgbfhgjnni | SlotShark | Malware | Store Monitoring | 02/12/26 | No | Google Chrome
+| cjaoogecpnhdklnododipehcnipapccn | HoYoPass - Auto Daily Check-In & Code Redeemer | Policy Violation | Store Monitoring | 02/12/26 | No | Google Chrome
+| bkoecfjaggllgapaejamnedflajeijjb | PegaFlow - Social media export | Policy Violation | Store Monitoring | 02/12/26 | No | Google Chrome
 | jmonaiomilpbbhllljomdamfakibhahg | Supermine: IndiaMART Lead Auto-Buy | Policy Violation | Store Monitoring | 01/12/26 | No | Google Chrome
 | nfhagpjkmgdgopdkllfjkgbfbkbjgjfp | Xenon Download Manager | Policy Violation | Store Monitoring | 01/12/26 | No | Google Chrome
 | cflnlcfbaodgkbgjjbnegkoiccabpcbp | Silent Glacier – Private Minimal Theme | Bundling Unwanted Software | Store Monitoring | 01/12/26 | No | Google Chrome
