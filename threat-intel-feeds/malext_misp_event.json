@@ -4,8 +4,8 @@
     "threat_level_id": "2",
     "analysis": "2",
     "distribution": "3",
-    "date": "2026-12-02",
-    "timestamp": "1796235272",
+    "date": "2026-12-03",
+    "timestamp": "1796286379",
     "published": false,
     "uuid": "9e2a5419-1124-5382-a39f-fd4332780413",
     "Orgc": {
@@ -27,6 +27,466 @@
       }
     ],
     "Attribute": [
+      {
+        "uuid": "c91447fa-69ac-5a88-89ce-97099a58347e",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "hogakkpcinipkadidpkonmdkigbdicmo",
+        "comment": "SNOW Unassigned Queue Monitor | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-03 | Version: 1.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "1de9405f-ca3d-5d8e-b166-a69c508dda4f",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/hogakkpcinipkadidpkonmdkigbdicmo",
+        "comment": "Chrome Web Store entry for SNOW Unassigned Queue Monitor (hogakkpcinipkadidpkonmdkigbdicmo)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "ff20b423-b6eb-5ad9-b6fc-934376fa607e",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "0a8523214ba8588ae81b87bf6c3a4be18f23889c803f7f5e4eb72dfb0478ea97",
+        "comment": "SHA-256 of extension package for SNOW Unassigned Queue Monitor (hogakkpcinipkadidpkonmdkigbdicmo)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "ef00cd5b-fba9-532e-9bb1-f68267defb10",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "cipiaeoeceafamgjellmcaikonmfbokn",
+        "comment": "Mailcopilot - Gmail & Outlook AI Assistant | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-03 | Version: 1.1.3",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.1.3\""
+          }
+        ]
+      },
+      {
+        "uuid": "751b1a14-6ee3-5b4c-bbf9-b86eef428039",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/cipiaeoeceafamgjellmcaikonmfbokn",
+        "comment": "Chrome Web Store entry for Mailcopilot - Gmail & Outlook AI Assistant (cipiaeoeceafamgjellmcaikonmfbokn)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "0a59313d-f849-5173-8727-296b87b724bd",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "c7b5e403510e6de05a4001bf2134aabd8fe27cebb8f01ce64096f2b83c74c603",
+        "comment": "SHA-256 of extension package for Mailcopilot - Gmail & Outlook AI Assistant (cipiaeoeceafamgjellmcaikonmfbokn)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "432d21f0-6d60-5086-9a5d-dff90b2f2865",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ichdblphkbpbajabhjcdpjjjabklcjlc",
+        "comment": "BareRecipe | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-03 | Version: 0.3.2",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.3.2\""
+          }
+        ]
+      },
+      {
+        "uuid": "ba7017ee-2467-5037-8b2a-41c6cd7d9232",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ichdblphkbpbajabhjcdpjjjabklcjlc",
+        "comment": "Chrome Web Store entry for BareRecipe (ichdblphkbpbajabhjcdpjjjabklcjlc)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "3c6d44c2-fa07-5212-b360-f05dc18f987f",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "cfc2e52a52913fe7616ff460b79bb1dae3a6d8207462d3540f0627f9f98215bb",
+        "comment": "SHA-256 of extension package for BareRecipe (ichdblphkbpbajabhjcdpjjjabklcjlc)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "82d41b25-f2fc-5822-ae6c-99dc15fe60e9",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "oemcpaldidkdnnclmfeeingemnbepoae",
+        "comment": "Coursiv | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-03 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "c8c8bfab-b166-5838-b81a-b5570e1eb2be",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/oemcpaldidkdnnclmfeeingemnbepoae",
+        "comment": "Chrome Web Store entry for Coursiv (oemcpaldidkdnnclmfeeingemnbepoae)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "99e36c65-d810-569f-81a5-e41111f557e8",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "dfdf8f35cca9248ed3a1679206f0a59a1a021aceea73a9acafa870fda43ff7f9",
+        "comment": "SHA-256 of extension package for Coursiv (oemcpaldidkdnnclmfeeingemnbepoae)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "8893f6ed-57fb-5ed4-b52f-d41af8f0c3f2",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "mfhpdapldnbmejcanhlbbmjlojncicfj",
+        "comment": "Numeo Spot | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-03 | Version: 3.6.34",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"3.6.34\""
+          }
+        ]
+      },
+      {
+        "uuid": "43b78b0a-e44d-5273-818b-4c9bdae66632",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/mfhpdapldnbmejcanhlbbmjlojncicfj",
+        "comment": "Chrome Web Store entry for Numeo Spot (mfhpdapldnbmejcanhlbbmjlojncicfj)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "5281f536-07ee-5c5b-a0a2-3e8880f3b3b6",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "bce89214fa1fd8c2e572bc373ee7abb4ab0983af85f638d2616008271d03d467",
+        "comment": "SHA-256 of extension package for Numeo Spot (mfhpdapldnbmejcanhlbbmjlojncicfj)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "ac7b0050-70d7-51ba-a7e9-4b8f8a66610f",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "npmbabahimndkbhfdidahalbgcdiidkb",
+        "comment": "TrendForge | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-03 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "19ba4700-0ff2-5fdb-a8cd-875ad9322382",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/npmbabahimndkbhfdidahalbgcdiidkb",
+        "comment": "Chrome Web Store entry for TrendForge (npmbabahimndkbhfdidahalbgcdiidkb)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "86e18c19-ddb0-5828-a46c-7727c6e0a3fd",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "305a142c22ff9fc8104212cc1b0bd2661e64492fd067bc6f243fa6771f239912",
+        "comment": "SHA-256 of extension package for TrendForge (npmbabahimndkbhfdidahalbgcdiidkb)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "eb2e0f46-c276-563e-82ca-a507aa27a57d",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "nmbnplconpabganmknpfofmgblghkjpd",
+        "comment": "TAG Filter Check | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-03 | Version: 0.2.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.2.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "df1e2aaa-b41c-5019-9f01-b4ec8922ba55",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/nmbnplconpabganmknpfofmgblghkjpd",
+        "comment": "Chrome Web Store entry for TAG Filter Check (nmbnplconpabganmknpfofmgblghkjpd)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "f6c95fea-613a-5281-9ea5-3861ef4a6e73",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "48dda6a22ce2166a1850f8a0606d2778500e96c514740020aa57543e603c5ec1",
+        "comment": "SHA-256 of extension package for TAG Filter Check (nmbnplconpabganmknpfofmgblghkjpd)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "823f4d99-9388-59b8-af9e-b5e87eb508c7",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "hophakonhmanilhjebejpaiafinhmkpg",
+        "comment": "Autenticador PDPJ | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-03 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "fa7c818b-cbd9-50b9-96b7-9297dc4f7998",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/hophakonhmanilhjebejpaiafinhmkpg",
+        "comment": "Chrome Web Store entry for Autenticador PDPJ (hophakonhmanilhjebejpaiafinhmkpg)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "f6614b2d-39fd-5943-8877-05d25ae168c2",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "72aae07eec728a52078784c0f8e6b3ea92116cc0902efa498ad9a5924171f379",
+        "comment": "SHA-256 of extension package for Autenticador PDPJ (hophakonhmanilhjebejpaiafinhmkpg)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "f2d41263-3111-50eb-a1bb-6ae7d3b81a66",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "onphnodocecjdleggialljepknlpmhof",
+        "comment": "WorkAxle to Calendar Sync | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-03 | Version: 2.5.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"2.5.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "dc32015d-2416-5e94-ab65-1e0782d45b04",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/onphnodocecjdleggialljepknlpmhof",
+        "comment": "Chrome Web Store entry for WorkAxle to Calendar Sync (onphnodocecjdleggialljepknlpmhof)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "3b09932c-e5f5-5e8b-958e-6a480c37b9f5",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "57271cc8b9a0207c9fab66879bc9b79e21ae85f9660169a76e862842e7584def",
+        "comment": "SHA-256 of extension package for WorkAxle to Calendar Sync (onphnodocecjdleggialljepknlpmhof)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "ce63ce4f-daa9-5ae5-9cc5-94d8093f2c3a",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "gbafoilmdbhjnfclbcpkbiflmneimaih",
+        "comment": "Ranqia \u2014 por que seu an\u00fancio do Mercado Livre n\u00e3o aparece | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-03 | Version: 1.2.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.2.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "e710f972-b4dc-525b-a4c3-c96737a26f83",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/gbafoilmdbhjnfclbcpkbiflmneimaih",
+        "comment": "Chrome Web Store entry for Ranqia \u2014 por que seu an\u00fancio do Mercado Livre n\u00e3o aparece (gbafoilmdbhjnfclbcpkbiflmneimaih)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "4bf2cfeb-d2cf-5c6b-b53e-eacf977e5435",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "feeda45c4bdba00fad841719c9c10d5caba62046cd4b4e385c9c288f24b0d168",
+        "comment": "SHA-256 of extension package for Ranqia \u2014 por que seu an\u00fancio do Mercado Livre n\u00e3o aparece (gbafoilmdbhjnfclbcpkbiflmneimaih)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
       {
         "uuid": "b54892f7-97c8-59c5-91ae-3c5010498635",
         "type": "text",
