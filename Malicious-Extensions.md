@@ -1,5 +1,6 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| cljmheeefjdjblpmbpldfmkhggeacghd | Google Translate | Malware | [www.threatdown.com](https://www.threatdown.com/blog/lunex-stealer/) | 03/12/26 | No | Google Chrome
 | hogakkpcinipkadidpkonmdkigbdicmo | SNOW Unassigned Queue Monitor | Policy Violation | Store Monitoring | 03/12/26 | No | Google Chrome
 | cipiaeoeceafamgjellmcaikonmfbokn | Mailcopilot - Gmail & Outlook AI Assistant | Policy Violation | Store Monitoring | 03/12/26 | No | Google Chrome
 | ichdblphkbpbajabhjcdpjjjabklcjlc | BareRecipe | Policy Violation | Store Monitoring | 03/12/26 | No | Google Chrome
