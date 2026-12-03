@@ -1,12 +1,22 @@
 {
   "feed_name": "malext_ - Community & Automated browser Extensions sentry",
   "feed_version": "1.0",
-  "generated": "2026-12-03T08:26:17Z",
+  "generated": "2026-12-03T17:22:13Z",
   "source": "https://github.com/toborrm9/malicious_extension_sentry",
   "dashboard": "https://malext.toborrm.com",
   "license": "TLP:CLEAR",
-  "total_indicators": 8930,
+  "total_indicators": 8931,
   "indicators": [
+    {
+      "extension_id": "cljmheeefjdjblpmbpldfmkhggeacghd",
+      "name": "Google Translate",
+      "source": "https://www.threatdown.com/blog/lunex-stealer/",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-03",
+      "store_url": "https://chromewebstore.google.com/detail/cljmheeefjdjblpmbpldfmkhggeacghd",
+      "sha256": "",
+      "version": "2.0.15"
+    },
     {
       "extension_id": "hogakkpcinipkadidpkonmdkigbdicmo",
       "name": "SNOW Unassigned Queue Monitor",
