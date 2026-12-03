@@ -1,5 +1,15 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| hogakkpcinipkadidpkonmdkigbdicmo | SNOW Unassigned Queue Monitor | Policy Violation | Store Monitoring | 03/12/26 | No | Google Chrome
+| cipiaeoeceafamgjellmcaikonmfbokn | Mailcopilot - Gmail & Outlook AI Assistant | Policy Violation | Store Monitoring | 03/12/26 | No | Google Chrome
+| ichdblphkbpbajabhjcdpjjjabklcjlc | BareRecipe | Policy Violation | Store Monitoring | 03/12/26 | No | Google Chrome
+| oemcpaldidkdnnclmfeeingemnbepoae | Coursiv | Policy Violation | Store Monitoring | 03/12/26 | No | Google Chrome
+| mfhpdapldnbmejcanhlbbmjlojncicfj | Numeo Spot | Malware | Store Monitoring | 03/12/26 | No | Google Chrome
+| npmbabahimndkbhfdidahalbgcdiidkb | TrendForge | Policy Violation | Store Monitoring | 03/12/26 | No | Google Chrome
+| nmbnplconpabganmknpfofmgblghkjpd | TAG Filter Check | Policy Violation | Store Monitoring | 03/12/26 | No | Google Chrome
+| hophakonhmanilhjebejpaiafinhmkpg | Autenticador PDPJ | Policy Violation | Store Monitoring | 03/12/26 | No | Google Chrome
+| onphnodocecjdleggialljepknlpmhof | WorkAxle to Calendar Sync | Policy Violation | Store Monitoring | 03/12/26 | No | Google Chrome
+| gbafoilmdbhjnfclbcpkbiflmneimaih | Ranqia — por que seu anúncio do Mercado Livre não aparece | Policy Violation | Store Monitoring | 03/12/26 | No | Google Chrome
 | lbakgdabeflabhecgpegbcncjhpbdhgc | Google Chrome | Malware | [deoxy.net](https://deoxy.net/blog/inside-unc6671s-browser-implant/) | 02/12/26 | No | Sideloaded
 | lhdiaegbaacdfpagaolhebellbcbplil | Tab Refresher+ | Malware | Store Monitoring | 02/12/26 | No | Google Chrome
 | pcmcomcmgpmnpdmkdgjnipeipchbfchf | Meta Automation - Auto Meta on Meta.ai | Policy Violation | Store Monitoring | 02/12/26 | No | Google Chrome
