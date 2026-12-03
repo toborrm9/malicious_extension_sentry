@@ -5,7 +5,7 @@
     "analysis": "2",
     "distribution": "3",
     "date": "2026-12-03",
-    "timestamp": "1796286379",
+    "timestamp": "1796318535",
     "published": false,
     "uuid": "9e2a5419-1124-5382-a39f-fd4332780413",
     "Orgc": {
@@ -27,6 +27,38 @@
       }
     ],
     "Attribute": [
+      {
+        "uuid": "7e04e1de-1130-5c61-8a97-1596ea39b860",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "cljmheeefjdjblpmbpldfmkhggeacghd",
+        "comment": "Google Translate | Source: https://www.threatdown.com/blog/lunex-stealer/ | Store: Google Chrome | Added: 2026-12-03 | Version: 2.0.15",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://www.threatdown.com/blog/lunex-stealer/\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"2.0.15\""
+          }
+        ]
+      },
+      {
+        "uuid": "7ddcd291-c829-53dc-a8ea-ef1d2f064c4d",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/cljmheeefjdjblpmbpldfmkhggeacghd",
+        "comment": "Chrome Web Store entry for Google Translate (cljmheeefjdjblpmbpldfmkhggeacghd)",
+        "distribution": "5"
+      },
       {
         "uuid": "c91447fa-69ac-5a88-89ce-97099a58347e",
         "type": "text",
