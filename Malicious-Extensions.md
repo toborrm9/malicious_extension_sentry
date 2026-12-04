@@ -1,5 +1,22 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| lkabbmdknccomhhhfhnljhfpofnhhifm | Monero Wallet · Standalone | Bundling Unwanted Software | Store Monitoring | 04/12/26 | No | Google Chrome
+| cmlbhpfainfogkklhbkjdmonpfadgnfn | Pingu Pal | Policy Violation | Store Monitoring | 04/12/26 | No | Google Chrome
+| fdchdcpieegfofnofhgdombfckhbcokj | Puzzle Wallet | Policy Violation | Store Monitoring | 04/12/26 | No | Google Chrome
+| lmfpmncjihofdogigeajfjonikfepcoa | ProxyFast - VPN Super Unlimited Proxy | Malware | Store Monitoring | 04/12/26 | No | Google Chrome
+| olkenmafebklpbognbpgegbjfpdjcipa | 웹사이트 구글 번역 (Unofficial) | Malware | Store Monitoring | 04/12/26 | No | Google Chrome
+| efjmgdbelhjlooamhfdoknleghapkdop | metamask extention | Policy Violation | Store Monitoring | 04/12/26 | No | Google Chrome
+| lfbjjapooihdclikannhdbikjajlkahk | ASVZ | Policy Violation | Store Monitoring | 04/12/26 | No | Google Chrome
+| opfonfdiecochdndpdhibnppjipobpde | ThueCloud Proxy Extension | Policy Violation | Store Monitoring | 04/12/26 | No | Google Chrome
+| jfpmkeemkdmpnggbpjnmnjkmmdbgemlo | Trenchkit | Bundling Unwanted Software | Store Monitoring | 04/12/26 | No | Google Chrome
+| pffdmcdnddpbnlmfdemhkldjloccpcfj | ZeroWebTools Companion | Policy Violation | Store Monitoring | 04/12/26 | No | Google Chrome
+| jjkhekbaikcnpnhflnnlnbonkkobkiim | EQ Hub Wallet | Policy Violation | Store Monitoring | 04/12/26 | No | Google Chrome
+| pmkoilojjepdgnbhnbfmbpjbcgfgbaoe | Spending Calculator for Amazon™ and Flipkart™ | Policy Violation | Store Monitoring | 04/12/26 | No | Google Chrome
+| ljkokejbiflcohnalanbcknagmndokgn | MobileSim - responsive testing tool | Policy Violation | Store Monitoring | 04/12/26 | No | Google Chrome
+| inadidnfpfedojklkbjgefolipnlfnhd | Screen Bean | Policy Violation | Store Monitoring | 04/12/26 | No | Google Chrome
+| plomeogogigghdebginojnbeacpjafgm | SLTD WA Sender | Policy Violation | Store Monitoring | 04/12/26 | No | Google Chrome
+| adncajflngfdocgikppomhkdigcfjhkd | OpenEdu SyncShare | Policy Violation | Store Monitoring | 04/12/26 | No | Google Chrome
+| abkaboafidhijagbmffoldgbkiiejkip | Address ETH  Tracker for MetaMask | Policy Violation | Store Monitoring | 04/12/26 | No | Google Chrome
 | cljmheeefjdjblpmbpldfmkhggeacghd | Google Translate | Malware | [www.threatdown.com](https://www.threatdown.com/blog/lunex-stealer/) | 03/12/26 | No | Google Chrome
 | hogakkpcinipkadidpkonmdkigbdicmo | SNOW Unassigned Queue Monitor | Policy Violation | Store Monitoring | 03/12/26 | No | Google Chrome
 | cipiaeoeceafamgjellmcaikonmfbokn | Mailcopilot - Gmail & Outlook AI Assistant | Policy Violation | Store Monitoring | 03/12/26 | No | Google Chrome
