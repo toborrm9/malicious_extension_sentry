@@ -4,8 +4,8 @@
     "threat_level_id": "2",
     "analysis": "2",
     "distribution": "3",
-    "date": "2026-12-04",
-    "timestamp": "1796374225",
+    "date": "2026-12-05",
+    "timestamp": "1796491578",
     "published": false,
     "uuid": "9e2a5419-1124-5382-a39f-fd4332780413",
     "Orgc": {
@@ -27,6 +27,420 @@
       }
     ],
     "Attribute": [
+      {
+        "uuid": "0a34e05f-8566-51d1-9e5e-fb05f215e6a5",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "fjbfbhihmldmkdmjneiocomfcjpiplgj",
+        "comment": "Mentionmate | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-05 | Version: 0.0.4",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.0.4\""
+          }
+        ]
+      },
+      {
+        "uuid": "719b56ac-e03b-5759-839f-cbf0b672f7ed",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/fjbfbhihmldmkdmjneiocomfcjpiplgj",
+        "comment": "Chrome Web Store entry for Mentionmate (fjbfbhihmldmkdmjneiocomfcjpiplgj)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "3e579553-e264-5e94-ade8-3b4ff0e83b44",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "613932b48b225bf11eb3b1c778c57c9aa180454b07e0d0466bd445af39918d2e",
+        "comment": "SHA-256 of extension package for Mentionmate (fjbfbhihmldmkdmjneiocomfcjpiplgj)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "5ec76b1e-6d34-5e44-a3a3-b9ed918b6fcd",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "bnoedbmccfmgdglakbifbjlamolakipc",
+        "comment": "Waplus Bulk Sender | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-05 | Version: 10.0.60",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"10.0.60\""
+          }
+        ]
+      },
+      {
+        "uuid": "27853025-7a4f-5e48-8faa-46afd2859a0b",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/bnoedbmccfmgdglakbifbjlamolakipc",
+        "comment": "Chrome Web Store entry for Waplus Bulk Sender (bnoedbmccfmgdglakbifbjlamolakipc)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "d4eb8a2d-11d7-59fb-bc09-5098235c7c48",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "d68070485941438d12977d8b7d7902e22de69c4ea39644804c7ae4d765ed632b",
+        "comment": "SHA-256 of extension package for Waplus Bulk Sender (bnoedbmccfmgdglakbifbjlamolakipc)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "fc9b4d64-a6b7-58e3-b380-4725f5dd4f26",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ggegjbllhnoilmfcpejjieaggibokjgc",
+        "comment": "Xanhcloud Proxy Switcher | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-05 | Version: 1.0.0.5",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0.5\""
+          }
+        ]
+      },
+      {
+        "uuid": "766918e5-eb12-5621-8ad2-d9208ddd2f43",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ggegjbllhnoilmfcpejjieaggibokjgc",
+        "comment": "Chrome Web Store entry for Xanhcloud Proxy Switcher (ggegjbllhnoilmfcpejjieaggibokjgc)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "8c8cc1a8-168e-5e3e-983b-005a4ad870c5",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "bbb7f870632328919b703cb0cef9edee7a88f4d42cd70547b766e7bb953b7bbe",
+        "comment": "SHA-256 of extension package for Xanhcloud Proxy Switcher (ggegjbllhnoilmfcpejjieaggibokjgc)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "fdd50573-ba68-56fa-9a10-268025e977b6",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "cjlfckegakhnkoiooachhcaolhbokebo",
+        "comment": "Cities Hd Backgrounds In | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-05 | Version: 0.0.40",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.0.40\""
+          }
+        ]
+      },
+      {
+        "uuid": "bb800abc-832e-552c-93b4-555e1ba527ee",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/cjlfckegakhnkoiooachhcaolhbokebo",
+        "comment": "Chrome Web Store entry for Cities Hd Backgrounds In (cjlfckegakhnkoiooachhcaolhbokebo)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "65c050b3-5dfb-53b7-b75c-c2a5b047a2f3",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "cb3f14214efa7c314d0dd622de76b532f8677054c80efcefe0ea032fbb74b0fe",
+        "comment": "SHA-256 of extension package for Cities Hd Backgrounds In (cjlfckegakhnkoiooachhcaolhbokebo)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "020eac5b-7a5b-5876-a5b7-39f22ec209f8",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "dihhgmojiiifigblnogamnclbncngnop",
+        "comment": "Hyperpass | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-05 | Version: 1.0.2",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.2\""
+          }
+        ]
+      },
+      {
+        "uuid": "fda70e3d-563e-5d03-9d2c-2e40547f5d5e",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/dihhgmojiiifigblnogamnclbncngnop",
+        "comment": "Chrome Web Store entry for Hyperpass (dihhgmojiiifigblnogamnclbncngnop)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "c8567fb0-1824-558f-81e5-aceb4c9e3c3b",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "f8b10a5e0fa04bc26db4823245f3028af889da9ce23404b324d67d2400bd7b75",
+        "comment": "SHA-256 of extension package for Hyperpass (dihhgmojiiifigblnogamnclbncngnop)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "855c4ead-846f-5db1-9a13-199acfb3d334",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "mapjgeachilmcbbokkgcbgpbakaaeehi",
+        "comment": "Omni Bookmark History Tab | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-05 | Version: 1.4.7",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.4.7\""
+          }
+        ]
+      },
+      {
+        "uuid": "75ae4dca-2679-5e99-9f6e-2a7fb54e8aee",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/mapjgeachilmcbbokkgcbgpbakaaeehi",
+        "comment": "Chrome Web Store entry for Omni Bookmark History Tab (mapjgeachilmcbbokkgcbgpbakaaeehi)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "b53da8b3-0854-5c1c-ba98-f5e4f281a642",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "0332996f3ebe4c4a0c90ce837a3c60840960bb51c456092240cf52dd4be73ce2",
+        "comment": "SHA-256 of extension package for Omni Bookmark History Tab (mapjgeachilmcbbokkgcbgpbakaaeehi)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "5029587e-b0af-56e1-9118-18e6640e1f57",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "clibklmljhdmbeaecodkmgekknnocllj",
+        "comment": "\u6715\u77e5\u9053\u4e86 \u77e5\u4e4e\u62d2\u7edd\u5e9f\u8bdd | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-05 | Version: 0.1.2",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.1.2\""
+          }
+        ]
+      },
+      {
+        "uuid": "41589200-0b14-5a3c-b08a-c4399c18c092",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/clibklmljhdmbeaecodkmgekknnocllj",
+        "comment": "Chrome Web Store entry for \u6715\u77e5\u9053\u4e86 \u77e5\u4e4e\u62d2\u7edd\u5e9f\u8bdd (clibklmljhdmbeaecodkmgekknnocllj)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "15b45ff7-6733-51c9-9a89-7f1309b6d039",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "271dd26335ec5ad26e8b04a847499a0a352226d418374643d06fc940cf1c3416",
+        "comment": "SHA-256 of extension package for \u6715\u77e5\u9053\u4e86 \u77e5\u4e4e\u62d2\u7edd\u5e9f\u8bdd (clibklmljhdmbeaecodkmgekknnocllj)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "bee8b209-6e59-5dec-b6f8-dea543cf9810",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "bhlefjeiebjipahhfnmdicmeeehohaec",
+        "comment": "Brezel | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-05 | Version: 1.1.4",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.1.4\""
+          }
+        ]
+      },
+      {
+        "uuid": "c2164108-0509-565d-8373-106eaf58f5b0",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/bhlefjeiebjipahhfnmdicmeeehohaec",
+        "comment": "Chrome Web Store entry for Brezel (bhlefjeiebjipahhfnmdicmeeehohaec)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "60e89921-6792-5c30-9d77-8ab18c124579",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "7b2281a8a01c0968193e64612a0fdbfeae06885d1cd99680b602e7e89fe584d3",
+        "comment": "SHA-256 of extension package for Brezel (bhlefjeiebjipahhfnmdicmeeehohaec)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "0d565bf3-c700-5f1f-8302-f336f83f638e",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "bbopdmfipekijodcmhpnnmioalgnnnhp",
+        "comment": "Aster Clean | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-05 | Version: 3.2.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"3.2.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "2292cda1-7fe8-571c-8be1-dd377687d890",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/bbopdmfipekijodcmhpnnmioalgnnnhp",
+        "comment": "Chrome Web Store entry for Aster Clean (bbopdmfipekijodcmhpnnmioalgnnnhp)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "c7b2dba7-62ec-57ea-9768-190dc2b1c840",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "c22b971c473ca66369d17c41ce09a90f0f54077376da49e3efa4699f0967f73d",
+        "comment": "SHA-256 of extension package for Aster Clean (bbopdmfipekijodcmhpnnmioalgnnnhp)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
       {
         "uuid": "348d4af7-97a2-5c22-98bf-63259e5bef8b",
         "type": "text",
