@@ -1,12 +1,102 @@
 {
   "feed_name": "malext_ - Community & Automated browser Extensions sentry",
   "feed_version": "1.0",
-  "generated": "2026-12-04T08:50:23Z",
+  "generated": "2026-12-05T17:26:16Z",
   "source": "https://github.com/toborrm9/malicious_extension_sentry",
   "dashboard": "https://malext.toborrm.com",
   "license": "TLP:CLEAR",
-  "total_indicators": 8948,
+  "total_indicators": 8957,
   "indicators": [
+    {
+      "extension_id": "fjbfbhihmldmkdmjneiocomfcjpiplgj",
+      "name": "Mentionmate",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-05",
+      "store_url": "https://chromewebstore.google.com/detail/fjbfbhihmldmkdmjneiocomfcjpiplgj",
+      "sha256": "613932b48b225bf11eb3b1c778c57c9aa180454b07e0d0466bd445af39918d2e",
+      "version": "0.0.4"
+    },
+    {
+      "extension_id": "bnoedbmccfmgdglakbifbjlamolakipc",
+      "name": "Waplus Bulk Sender",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-05",
+      "store_url": "https://chromewebstore.google.com/detail/bnoedbmccfmgdglakbifbjlamolakipc",
+      "sha256": "d68070485941438d12977d8b7d7902e22de69c4ea39644804c7ae4d765ed632b",
+      "version": "10.0.60"
+    },
+    {
+      "extension_id": "ggegjbllhnoilmfcpejjieaggibokjgc",
+      "name": "Xanhcloud Proxy Switcher",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-05",
+      "store_url": "https://chromewebstore.google.com/detail/ggegjbllhnoilmfcpejjieaggibokjgc",
+      "sha256": "bbb7f870632328919b703cb0cef9edee7a88f4d42cd70547b766e7bb953b7bbe",
+      "version": "1.0.0.5"
+    },
+    {
+      "extension_id": "cjlfckegakhnkoiooachhcaolhbokebo",
+      "name": "Cities Hd Backgrounds In",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-05",
+      "store_url": "https://chromewebstore.google.com/detail/cjlfckegakhnkoiooachhcaolhbokebo",
+      "sha256": "cb3f14214efa7c314d0dd622de76b532f8677054c80efcefe0ea032fbb74b0fe",
+      "version": "0.0.40"
+    },
+    {
+      "extension_id": "dihhgmojiiifigblnogamnclbncngnop",
+      "name": "Hyperpass",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-05",
+      "store_url": "https://chromewebstore.google.com/detail/dihhgmojiiifigblnogamnclbncngnop",
+      "sha256": "f8b10a5e0fa04bc26db4823245f3028af889da9ce23404b324d67d2400bd7b75",
+      "version": "1.0.2"
+    },
+    {
+      "extension_id": "mapjgeachilmcbbokkgcbgpbakaaeehi",
+      "name": "Omni Bookmark History Tab",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-05",
+      "store_url": "https://chromewebstore.google.com/detail/mapjgeachilmcbbokkgcbgpbakaaeehi",
+      "sha256": "0332996f3ebe4c4a0c90ce837a3c60840960bb51c456092240cf52dd4be73ce2",
+      "version": "1.4.7"
+    },
+    {
+      "extension_id": "clibklmljhdmbeaecodkmgekknnocllj",
+      "name": "\u6715\u77e5\u9053\u4e86 \u77e5\u4e4e\u62d2\u7edd\u5e9f\u8bdd",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-05",
+      "store_url": "https://chromewebstore.google.com/detail/clibklmljhdmbeaecodkmgekknnocllj",
+      "sha256": "271dd26335ec5ad26e8b04a847499a0a352226d418374643d06fc940cf1c3416",
+      "version": "0.1.2"
+    },
+    {
+      "extension_id": "bhlefjeiebjipahhfnmdicmeeehohaec",
+      "name": "Brezel",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-05",
+      "store_url": "https://chromewebstore.google.com/detail/bhlefjeiebjipahhfnmdicmeeehohaec",
+      "sha256": "7b2281a8a01c0968193e64612a0fdbfeae06885d1cd99680b602e7e89fe584d3",
+      "version": "1.1.4"
+    },
+    {
+      "extension_id": "bbopdmfipekijodcmhpnnmioalgnnnhp",
+      "name": "Aster Clean",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-05",
+      "store_url": "https://chromewebstore.google.com/detail/bbopdmfipekijodcmhpnnmioalgnnnhp",
+      "sha256": "c22b971c473ca66369d17c41ce09a90f0f54077376da49e3efa4699f0967f73d",
+      "version": "3.2.0"
+    },
     {
       "extension_id": "lkabbmdknccomhhhfhnljhfpofnhhifm",
       "name": "Monero Wallet \u00b7 Standalone",
