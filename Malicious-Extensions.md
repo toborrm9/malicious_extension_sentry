@@ -1,6 +1,15 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
-| lkabbmdknccomhhhfhnljhfpofnhhifm | Monero Wallet · Standalone | Bundling Unwanted Software | Store Monitoring | 04/12/26 | No | Google Chrome
+| fjbfbhihmldmkdmjneiocomfcjpiplgj | Mentionmate | Policy Violation | Store Monitoring | 05/12/26 | No | Google Chrome
+| bnoedbmccfmgdglakbifbjlamolakipc | Waplus Bulk Sender | Policy Violation | Store Monitoring | 05/12/26 | No | Google Chrome
+| ggegjbllhnoilmfcpejjieaggibokjgc | Xanhcloud Proxy Switcher | Policy Violation | Store Monitoring | 05/12/26 | No | Google Chrome
+| cjlfckegakhnkoiooachhcaolhbokebo | Cities Hd Backgrounds In | Policy Violation | Store Monitoring | 05/12/26 | No | Google Chrome
+| dihhgmojiiifigblnogamnclbncngnop | Hyperpass | Malware | Store Monitoring | 05/12/26 | No | Google Chrome
+| mapjgeachilmcbbokkgcbgpbakaaeehi | Omni Bookmark History Tab | Policy Violation | Store Monitoring | 05/12/26 | No | Google Chrome
+| clibklmljhdmbeaecodkmgekknnocllj | 朕知道了 知乎拒绝废话 | Policy Violation | Store Monitoring | 05/12/26 | No | Google Chrome
+| bhlefjeiebjipahhfnmdicmeeehohaec | Brezel | Policy Violation | Store Monitoring | 05/12/26 | No | Google Chrome
+| bbopdmfipekijodcmhpnnmioalgnnnhp | Aster Clean | Policy Violation | Store Monitoring | 05/12/26 | No | Google Chrome
+| lkabbmdknccomhhhfhnljhfpofnhhifm | Monero Wallet · Standalone | Bundling Unwanted Software | Store Monitoring | 04/12/26 | Yes | Google Chrome
 | cmlbhpfainfogkklhbkjdmonpfadgnfn | Pingu Pal | Policy Violation | Store Monitoring | 04/12/26 | No | Google Chrome
 | fdchdcpieegfofnofhgdombfckhbcokj | Puzzle Wallet | Policy Violation | Store Monitoring | 04/12/26 | No | Google Chrome
 | lmfpmncjihofdogigeajfjonikfepcoa | ProxyFast - VPN Super Unlimited Proxy | Malware | Store Monitoring | 04/12/26 | No | Google Chrome
