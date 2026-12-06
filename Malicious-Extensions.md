@@ -1,5 +1,14 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| hbaoiigghlbgnigbgehpiikkgiefgaga | YouTube Summary & Transcript Generator, Mind Map Generation | Policy Violation | Store Monitoring | 06/12/26 | No | Google Chrome
+| jeiffogppnpnefphgpglagmgbcnifnhj | Verdict Helper | Policy Violation | Store Monitoring | 06/12/26 | No | Google Chrome
+| pdnggcdndfeneadkdimgfhcoojigmaee | Enode - Proxy Switcher and Manager | Policy Violation | Store Monitoring | 06/12/26 | No | Google Chrome
+| admdmagpdidafbanajhnmacmobmfhgjc | LeakIntel | Policy Violation | Store Monitoring | 06/12/26 | No | Google Chrome
+| ekhabldjdcgfjkmnhohhcbchgdecmpmb | Rose Wallet | Policy Violation | Store Monitoring | 06/12/26 | No | Google Chrome
+| mhkdggibapadocmohhcdhaanhjiaoeng | WA Plus Bulk Sender | Policy Violation | Store Monitoring | 06/12/26 | No | Google Chrome
+| nbkndkpdmjpodnjmclpiocioapcmmndc | Z&M Price Checker | Policy Violation | Store Monitoring | 06/12/26 | No | Google Chrome
+| ogbagdjkfcnagpkpbiifencikfgkkkoc | Sip — A Word a Day | Policy Violation | Store Monitoring | 06/12/26 | No | Google Chrome
+| fafahmcbccipbjjendgdfmkbmjkioojj | Tube Pro PiP – YouTube Picture-in-Picture & Dual Subtitles | Policy Violation | Store Monitoring | 06/12/26 | No | Google Chrome
 | fjbfbhihmldmkdmjneiocomfcjpiplgj | Mentionmate | Policy Violation | Store Monitoring | 05/12/26 | No | Google Chrome
 | bnoedbmccfmgdglakbifbjlamolakipc | Waplus Bulk Sender | Policy Violation | Store Monitoring | 05/12/26 | No | Google Chrome
 | ggegjbllhnoilmfcpejjieaggibokjgc | Xanhcloud Proxy Switcher | Policy Violation | Store Monitoring | 05/12/26 | No | Google Chrome
