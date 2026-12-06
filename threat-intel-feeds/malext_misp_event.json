@@ -4,8 +4,8 @@
     "threat_level_id": "2",
     "analysis": "2",
     "distribution": "3",
-    "date": "2026-12-05",
-    "timestamp": "1796491578",
+    "date": "2026-12-06",
+    "timestamp": "1796546628",
     "published": false,
     "uuid": "9e2a5419-1124-5382-a39f-fd4332780413",
     "Orgc": {
@@ -27,6 +27,420 @@
       }
     ],
     "Attribute": [
+      {
+        "uuid": "df34368e-ed3f-5bbb-b341-fb4c8dab168e",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "hbaoiigghlbgnigbgehpiikkgiefgaga",
+        "comment": "YouTube Summary & Transcript Generator, Mind Map Generation | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-06 | Version: 1.0.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "f658b7e5-ba7c-53ae-b833-9f3b7de27b82",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/hbaoiigghlbgnigbgehpiikkgiefgaga",
+        "comment": "Chrome Web Store entry for YouTube Summary & Transcript Generator, Mind Map Generation (hbaoiigghlbgnigbgehpiikkgiefgaga)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "e7cbcfe8-1746-569c-b264-21779572fe41",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "bbd7d4a282abe53fc431330602c4835babb5a6a0e3010b1c6a59c7daa76ab93a",
+        "comment": "SHA-256 of extension package for YouTube Summary & Transcript Generator, Mind Map Generation (hbaoiigghlbgnigbgehpiikkgiefgaga)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "1224831a-fac2-55a7-b8fd-604990d3ce89",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "jeiffogppnpnefphgpglagmgbcnifnhj",
+        "comment": "Verdict Helper | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-06 | Version: 1.5.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.5.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "5f3e4dc0-9a7c-5d13-a2ad-41382535c80b",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/jeiffogppnpnefphgpglagmgbcnifnhj",
+        "comment": "Chrome Web Store entry for Verdict Helper (jeiffogppnpnefphgpglagmgbcnifnhj)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "a12ee795-ed97-5c77-9d5e-56c51cd977bd",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "24943f54a98424c09dbc783ed64272f81c797d1f3c172a157d335951fbc9909b",
+        "comment": "SHA-256 of extension package for Verdict Helper (jeiffogppnpnefphgpglagmgbcnifnhj)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "61f48087-86bd-598f-a213-8ce21ba5e161",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "pdnggcdndfeneadkdimgfhcoojigmaee",
+        "comment": "Enode - Proxy Switcher and Manager | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-06 | Version: 1.0.0.3",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0.3\""
+          }
+        ]
+      },
+      {
+        "uuid": "19fe7320-8914-5e96-96b2-131c88f46d2a",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/pdnggcdndfeneadkdimgfhcoojigmaee",
+        "comment": "Chrome Web Store entry for Enode - Proxy Switcher and Manager (pdnggcdndfeneadkdimgfhcoojigmaee)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "91993846-d6a0-5512-9c02-c4006bb3edbc",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "ab03e7c82a63ed547b3ac3e4bfd37c9919e53f7ec89e47e9d52cc9c38b214bfe",
+        "comment": "SHA-256 of extension package for Enode - Proxy Switcher and Manager (pdnggcdndfeneadkdimgfhcoojigmaee)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "955707cd-2782-5c2a-9cd9-2ebffd01bf90",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "admdmagpdidafbanajhnmacmobmfhgjc",
+        "comment": "LeakIntel | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-06 | Version: 7.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"7.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "bb049466-f0bc-5fae-8e52-6541f59fb4a2",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/admdmagpdidafbanajhnmacmobmfhgjc",
+        "comment": "Chrome Web Store entry for LeakIntel (admdmagpdidafbanajhnmacmobmfhgjc)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "ee8689f8-e4e5-5682-b403-d505994b6d00",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "1b04c861cf7ba2662ec01ececf5457646e19e1d0848745d3eb2c5a8c50f44600",
+        "comment": "SHA-256 of extension package for LeakIntel (admdmagpdidafbanajhnmacmobmfhgjc)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "f68d4a7e-33d5-5f22-94bc-70c9b81a95de",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ekhabldjdcgfjkmnhohhcbchgdecmpmb",
+        "comment": "Rose Wallet | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-06 | Version: 0.1.4.10",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.1.4.10\""
+          }
+        ]
+      },
+      {
+        "uuid": "70358aa4-0832-5388-b98a-5136aa78ff83",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ekhabldjdcgfjkmnhohhcbchgdecmpmb",
+        "comment": "Chrome Web Store entry for Rose Wallet (ekhabldjdcgfjkmnhohhcbchgdecmpmb)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "583f0143-4fa3-5715-97dc-348aea68ab25",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "9ba30881ab11765a09cb814fc3dddad36a977a646a4a9a48518cb32ddd9744a1",
+        "comment": "SHA-256 of extension package for Rose Wallet (ekhabldjdcgfjkmnhohhcbchgdecmpmb)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "1a074867-135b-5f5f-b5e0-6076e35d2cec",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "mhkdggibapadocmohhcdhaanhjiaoeng",
+        "comment": "WA Plus Bulk Sender | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-06 | Version: 10.0.60",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"10.0.60\""
+          }
+        ]
+      },
+      {
+        "uuid": "99c96b38-adcb-5a81-9ed5-8f7e3dc72254",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/mhkdggibapadocmohhcdhaanhjiaoeng",
+        "comment": "Chrome Web Store entry for WA Plus Bulk Sender (mhkdggibapadocmohhcdhaanhjiaoeng)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "672edd75-bac4-5a20-8bc3-7170e566669f",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "e815175e1094f362a9bb37051370daf8c2e9ab380142729c2fe5853216b71965",
+        "comment": "SHA-256 of extension package for WA Plus Bulk Sender (mhkdggibapadocmohhcdhaanhjiaoeng)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "dd6d2bd3-f0d5-5f8e-beb9-164de60ad53b",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "nbkndkpdmjpodnjmclpiocioapcmmndc",
+        "comment": "Z&M Price Checker | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-06 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "90840b9e-b882-5e56-b860-0261db8c92cb",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/nbkndkpdmjpodnjmclpiocioapcmmndc",
+        "comment": "Chrome Web Store entry for Z&M Price Checker (nbkndkpdmjpodnjmclpiocioapcmmndc)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "83288085-204b-5955-8f68-59b049a47c27",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "718ad541b10c752c879cfa69024f1549eebb0537f9caccdb79683a7f2aeff819",
+        "comment": "SHA-256 of extension package for Z&M Price Checker (nbkndkpdmjpodnjmclpiocioapcmmndc)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "4e38cd8b-48b1-5506-b070-e3021acb5f5a",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ogbagdjkfcnagpkpbiifencikfgkkkoc",
+        "comment": "Sip \u2014 A Word a Day | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-06 | Version: 1.1.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.1.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "2e4a97ac-5fa7-510d-b667-1610e4749ed7",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ogbagdjkfcnagpkpbiifencikfgkkkoc",
+        "comment": "Chrome Web Store entry for Sip \u2014 A Word a Day (ogbagdjkfcnagpkpbiifencikfgkkkoc)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "b3911a83-41b3-5808-8d4d-f109e03881a4",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "5a95c0590bfc2f6930d8cb60ea49f794b88231a5df355bff5625b9474eef9228",
+        "comment": "SHA-256 of extension package for Sip \u2014 A Word a Day (ogbagdjkfcnagpkpbiifencikfgkkkoc)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "957f5578-a289-583f-8925-1239860aa251",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "fafahmcbccipbjjendgdfmkbmjkioojj",
+        "comment": "Tube Pro PiP \u2013 YouTube Picture-in-Picture & Dual Subtitles | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-06 | Version: 0.1.16",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.1.16\""
+          }
+        ]
+      },
+      {
+        "uuid": "137588cc-c9cd-558f-95a5-3d9f2bf5bfcd",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/fafahmcbccipbjjendgdfmkbmjkioojj",
+        "comment": "Chrome Web Store entry for Tube Pro PiP \u2013 YouTube Picture-in-Picture & Dual Subtitles (fafahmcbccipbjjendgdfmkbmjkioojj)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "cbe843f0-2079-595a-ade9-e68fd65789c5",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "fcf898b20f61e546d98983d7bc438d8f4c74a8eb68d38f1f9896ab3f77c3615c",
+        "comment": "SHA-256 of extension package for Tube Pro PiP \u2013 YouTube Picture-in-Picture & Dual Subtitles (fafahmcbccipbjjendgdfmkbmjkioojj)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
       {
         "uuid": "0a34e05f-8566-51d1-9e5e-fb05f215e6a5",
         "type": "text",
