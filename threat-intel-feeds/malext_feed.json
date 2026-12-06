@@ -1,12 +1,102 @@
 {
   "feed_name": "malext_ - Community & Automated browser Extensions sentry",
   "feed_version": "1.0",
-  "generated": "2026-12-05T17:26:16Z",
+  "generated": "2026-12-06T08:43:46Z",
   "source": "https://github.com/toborrm9/malicious_extension_sentry",
   "dashboard": "https://malext.toborrm.com",
   "license": "TLP:CLEAR",
-  "total_indicators": 8957,
+  "total_indicators": 8966,
   "indicators": [
+    {
+      "extension_id": "hbaoiigghlbgnigbgehpiikkgiefgaga",
+      "name": "YouTube Summary & Transcript Generator, Mind Map Generation",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-06",
+      "store_url": "https://chromewebstore.google.com/detail/hbaoiigghlbgnigbgehpiikkgiefgaga",
+      "sha256": "bbd7d4a282abe53fc431330602c4835babb5a6a0e3010b1c6a59c7daa76ab93a",
+      "version": "1.0.1"
+    },
+    {
+      "extension_id": "jeiffogppnpnefphgpglagmgbcnifnhj",
+      "name": "Verdict Helper",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-06",
+      "store_url": "https://chromewebstore.google.com/detail/jeiffogppnpnefphgpglagmgbcnifnhj",
+      "sha256": "24943f54a98424c09dbc783ed64272f81c797d1f3c172a157d335951fbc9909b",
+      "version": "1.5.0"
+    },
+    {
+      "extension_id": "pdnggcdndfeneadkdimgfhcoojigmaee",
+      "name": "Enode - Proxy Switcher and Manager",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-06",
+      "store_url": "https://chromewebstore.google.com/detail/pdnggcdndfeneadkdimgfhcoojigmaee",
+      "sha256": "ab03e7c82a63ed547b3ac3e4bfd37c9919e53f7ec89e47e9d52cc9c38b214bfe",
+      "version": "1.0.0.3"
+    },
+    {
+      "extension_id": "admdmagpdidafbanajhnmacmobmfhgjc",
+      "name": "LeakIntel",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-06",
+      "store_url": "https://chromewebstore.google.com/detail/admdmagpdidafbanajhnmacmobmfhgjc",
+      "sha256": "1b04c861cf7ba2662ec01ececf5457646e19e1d0848745d3eb2c5a8c50f44600",
+      "version": "7.0.0"
+    },
+    {
+      "extension_id": "ekhabldjdcgfjkmnhohhcbchgdecmpmb",
+      "name": "Rose Wallet",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-06",
+      "store_url": "https://chromewebstore.google.com/detail/ekhabldjdcgfjkmnhohhcbchgdecmpmb",
+      "sha256": "9ba30881ab11765a09cb814fc3dddad36a977a646a4a9a48518cb32ddd9744a1",
+      "version": "0.1.4.10"
+    },
+    {
+      "extension_id": "mhkdggibapadocmohhcdhaanhjiaoeng",
+      "name": "WA Plus Bulk Sender",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-06",
+      "store_url": "https://chromewebstore.google.com/detail/mhkdggibapadocmohhcdhaanhjiaoeng",
+      "sha256": "e815175e1094f362a9bb37051370daf8c2e9ab380142729c2fe5853216b71965",
+      "version": "10.0.60"
+    },
+    {
+      "extension_id": "nbkndkpdmjpodnjmclpiocioapcmmndc",
+      "name": "Z&M Price Checker",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-06",
+      "store_url": "https://chromewebstore.google.com/detail/nbkndkpdmjpodnjmclpiocioapcmmndc",
+      "sha256": "718ad541b10c752c879cfa69024f1549eebb0537f9caccdb79683a7f2aeff819",
+      "version": "1.0.0"
+    },
+    {
+      "extension_id": "ogbagdjkfcnagpkpbiifencikfgkkkoc",
+      "name": "Sip \u2014 A Word a Day",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-06",
+      "store_url": "https://chromewebstore.google.com/detail/ogbagdjkfcnagpkpbiifencikfgkkkoc",
+      "sha256": "5a95c0590bfc2f6930d8cb60ea49f794b88231a5df355bff5625b9474eef9228",
+      "version": "1.1.0"
+    },
+    {
+      "extension_id": "fafahmcbccipbjjendgdfmkbmjkioojj",
+      "name": "Tube Pro PiP \u2013 YouTube Picture-in-Picture & Dual Subtitles",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-06",
+      "store_url": "https://chromewebstore.google.com/detail/fafahmcbccipbjjendgdfmkbmjkioojj",
+      "sha256": "fcf898b20f61e546d98983d7bc438d8f4c74a8eb68d38f1f9896ab3f77c3615c",
+      "version": "0.1.16"
+    },
     {
       "extension_id": "fjbfbhihmldmkdmjneiocomfcjpiplgj",
       "name": "Mentionmate",
