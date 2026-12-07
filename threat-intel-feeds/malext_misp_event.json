@@ -4,8 +4,8 @@
     "threat_level_id": "2",
     "analysis": "2",
     "distribution": "3",
-    "date": "2026-12-06",
-    "timestamp": "1796546628",
+    "date": "2026-12-07",
+    "timestamp": "1796653800",
     "published": false,
     "uuid": "9e2a5419-1124-5382-a39f-fd4332780413",
     "Orgc": {
@@ -27,6 +27,466 @@
       }
     ],
     "Attribute": [
+      {
+        "uuid": "15e30cb9-f04a-5522-b6d8-72d6e2bbb0f0",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "migdmdejgpmpmofeholigkdceanopbio",
+        "comment": "New Era | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-07 | Version: 1.9.7",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.9.7\""
+          }
+        ]
+      },
+      {
+        "uuid": "39bec1b8-32e5-5f3c-a090-5e7fb67a36e7",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/migdmdejgpmpmofeholigkdceanopbio",
+        "comment": "Chrome Web Store entry for New Era (migdmdejgpmpmofeholigkdceanopbio)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "cb1dbd49-52e2-566b-8996-267d90298017",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "026aec2ce80128dd34e89dfef84a92fc18136de96866b653cc13bc2e7c0cb593",
+        "comment": "SHA-256 of extension package for New Era (migdmdejgpmpmofeholigkdceanopbio)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "72447360-7c25-558e-8ff0-453ad99a210d",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "dcdioeaeejohhgbpobifnhbdjnmgeejl",
+        "comment": "ChatGPT in New Tab | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-07 | Version: 1.0.0.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "083859aa-113f-5f6d-a5d8-f4f8834b9c3a",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/dcdioeaeejohhgbpobifnhbdjnmgeejl",
+        "comment": "Chrome Web Store entry for ChatGPT in New Tab (dcdioeaeejohhgbpobifnhbdjnmgeejl)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "0d2689e8-3fc0-5f62-b6c0-c6dd6e0be2e2",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "3db221ca60a546b68fd876974a6787171fb1d03c3400fb7255829a1a7fa032b4",
+        "comment": "SHA-256 of extension package for ChatGPT in New Tab (dcdioeaeejohhgbpobifnhbdjnmgeejl)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "5bed5992-6c88-5745-b20b-2568d379e5a0",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ajphkjpbmbflecdadigbkgadjiemlmen",
+        "comment": "LuckyStar - LuckyCoin Wallet | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-07 | Version: 0.1.2",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.1.2\""
+          }
+        ]
+      },
+      {
+        "uuid": "58313ed8-e669-57c4-bb9c-ac6f02dcb1ec",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ajphkjpbmbflecdadigbkgadjiemlmen",
+        "comment": "Chrome Web Store entry for LuckyStar - LuckyCoin Wallet (ajphkjpbmbflecdadigbkgadjiemlmen)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "60f5d43d-5364-59c7-9f53-91aaf753d7a6",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "7084daff89b144cd7c87c3121d8f15b4b5c8df731af403046c767d7c948ecaf1",
+        "comment": "SHA-256 of extension package for LuckyStar - LuckyCoin Wallet (ajphkjpbmbflecdadigbkgadjiemlmen)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "2dab7f3f-13b7-5bf6-987c-5e3d373eb627",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "bdemepbkhaepopaealambahfnbnhlfpc",
+        "comment": "Tokomask - Web3 Wallet | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-07 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "5d17e92f-dbde-5ecf-a4ef-8e3201b97d4f",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/bdemepbkhaepopaealambahfnbnhlfpc",
+        "comment": "Chrome Web Store entry for Tokomask - Web3 Wallet (bdemepbkhaepopaealambahfnbnhlfpc)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "a9b88fa4-4521-5905-9312-b90d984525e7",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "529373dc89942a84a715c0e870188e615bdaa78b3cbb9c3cc5a0098af5f79b22",
+        "comment": "SHA-256 of extension package for Tokomask - Web3 Wallet (bdemepbkhaepopaealambahfnbnhlfpc)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "2ccf93f7-5332-5755-a103-7b1c260b415c",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "pohjdmofkgcgbihdhiegnhghklhieadc",
+        "comment": "News Article Summarizer | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-07 | Version: 5.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"5.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "5f3d67ce-d97f-5e13-b1ed-a82cceb95603",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/pohjdmofkgcgbihdhiegnhghklhieadc",
+        "comment": "Chrome Web Store entry for News Article Summarizer (pohjdmofkgcgbihdhiegnhghklhieadc)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "adca2e26-e136-54a0-b76b-c60fc20e677f",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "1a9f65382e3b75726466fb7151218e5a24f856653c4d62fd93f2746a08d009fe",
+        "comment": "SHA-256 of extension package for News Article Summarizer (pohjdmofkgcgbihdhiegnhghklhieadc)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "55907f46-b289-5919-a941-b481257677dc",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "jlckpgneidbdnmdgbiehjceddjjdlfnn",
+        "comment": "Download Music from VK | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-07 | Version: 1.0.0.4",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0.4\""
+          }
+        ]
+      },
+      {
+        "uuid": "5a503d8b-772d-5cc5-9e51-b56698e62d44",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/jlckpgneidbdnmdgbiehjceddjjdlfnn",
+        "comment": "Chrome Web Store entry for Download Music from VK (jlckpgneidbdnmdgbiehjceddjjdlfnn)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "03806f54-428e-5b2d-a7ed-2e8108bea6af",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "4c1eff6aef0a6ba0842a2c98b5c78632364248806535231a5a0862892b43b2c6",
+        "comment": "SHA-256 of extension package for Download Music from VK (jlckpgneidbdnmdgbiehjceddjjdlfnn)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "68e68fc3-f140-5026-bf8b-1bf311d507c6",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "cklbnbkpolajgdnbnolifhndmjihocgo",
+        "comment": "Remover | Source: MalExt | Store: Google Chrome | Added: 2026-12-06 | Version: 2.6.2.3",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"MalExt\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"2.6.2.3\""
+          }
+        ]
+      },
+      {
+        "uuid": "ac5f135a-0af7-5f12-aff4-92223be1d443",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/cklbnbkpolajgdnbnolifhndmjihocgo",
+        "comment": "Chrome Web Store entry for Remover (cklbnbkpolajgdnbnolifhndmjihocgo)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "3a93b695-3a84-53db-96ef-8a832d5f6dee",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "8fe18683817083e43dcb23f253f5c3d35e142bc2f0c69cc0975ac0fbdc4d7071",
+        "comment": "SHA-256 of extension package for Remover (cklbnbkpolajgdnbnolifhndmjihocgo)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "11936903-9859-55b9-b71c-e0185be95b77",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "lmljkchkohpeioagbblclclbefehniaf",
+        "comment": "Remover | Source: MalExt | Store: Google Chrome | Added: 2026-12-06 | Version: 2.6.3",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"MalExt\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"2.6.3\""
+          }
+        ]
+      },
+      {
+        "uuid": "e1fd26d5-d483-5af7-84d8-5e8e60d349f9",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/lmljkchkohpeioagbblclclbefehniaf",
+        "comment": "Chrome Web Store entry for Remover (lmljkchkohpeioagbblclclbefehniaf)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "2f409169-95e5-5b14-8049-0251412a1b48",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "b5c4b9893438ced1ba7b9a83c6b5cf99b0a8c7e5079afa3dac9dac8ff31ccd8b",
+        "comment": "SHA-256 of extension package for Remover (lmljkchkohpeioagbblclclbefehniaf)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "e9471d1e-282c-5227-a8cb-94bfd1fae346",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "diocplhbopconlojegclklkndekekaki",
+        "comment": "Initial | Source: MalExt | Store: Google Chrome | Added: 2026-12-06 | Version: 2.0.8",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"MalExt\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"2.0.8\""
+          }
+        ]
+      },
+      {
+        "uuid": "d00ae8cf-271b-5763-bccd-f5e97f960651",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/diocplhbopconlojegclklkndekekaki",
+        "comment": "Chrome Web Store entry for Initial (diocplhbopconlojegclklkndekekaki)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "e3a20754-5ed6-5700-88a8-3eea46c2ce2c",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "ba8b5372d4c1c85d0104c6af94dd0332e5d059efe3019df91edce351706a0ee3",
+        "comment": "SHA-256 of extension package for Initial (diocplhbopconlojegclklkndekekaki)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "bd7c70e3-4e8d-59a3-8d49-b1a19fed77ec",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "indkpcjdonlhakljicagikchdooafijm",
+        "comment": "Initial | Source: MalExt | Store: Google Chrome | Added: 2026-12-06 | Version: 2.6",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"MalExt\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"2.6\""
+          }
+        ]
+      },
+      {
+        "uuid": "1755a040-9c05-5ce7-a8d0-c1d0680176be",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/indkpcjdonlhakljicagikchdooafijm",
+        "comment": "Chrome Web Store entry for Initial (indkpcjdonlhakljicagikchdooafijm)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "5a4a1e70-f78b-5279-a2f1-c0da6cbd12ec",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "cf7e1a75c4f037a42033b8232a285460e5b62629a232abaee08b6bdacd8ad4d7",
+        "comment": "SHA-256 of extension package for Initial (indkpcjdonlhakljicagikchdooafijm)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
       {
         "uuid": "df34368e-ed3f-5bbb-b341-fb4c8dab168e",
         "type": "text",
