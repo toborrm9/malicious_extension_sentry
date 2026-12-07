@@ -1,5 +1,15 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| migdmdejgpmpmofeholigkdceanopbio | New Era | Policy Violation | Store Monitoring | 07/12/26 | No | Google Chrome
+| dcdioeaeejohhgbpobifnhbdjnmgeejl | ChatGPT in New Tab | Bundling Unwanted Software | Store Monitoring | 07/12/26 | No | Google Chrome
+| ajphkjpbmbflecdadigbkgadjiemlmen | LuckyStar - LuckyCoin Wallet | Policy Violation | Store Monitoring | 07/12/26 | No | Google Chrome
+| bdemepbkhaepopaealambahfnbnhlfpc | Tokomask - Web3 Wallet | Bundling Unwanted Software | Store Monitoring | 07/12/26 | No | Google Chrome
+| pohjdmofkgcgbihdhiegnhghklhieadc | News Article Summarizer | Policy Violation | Store Monitoring | 07/12/26 | No | Google Chrome
+| jlckpgneidbdnmdgbiehjceddjjdlfnn | Download Music from VK | Bundling Unwanted Software | Store Monitoring | 07/12/26 | No | Google Chrome
+| cklbnbkpolajgdnbnolifhndmjihocgo | Remover | Search Hijacking | MalExt | 06/12/26 | No | Google Chrome
+| lmljkchkohpeioagbblclclbefehniaf | Remover | Search Hijacking | MalExt | 06/12/26 | No | Google Chrome
+| diocplhbopconlojegclklkndekekaki | Initial | Search Hijacking | MalExt | 06/12/26 | No | Google Chrome
+| indkpcjdonlhakljicagikchdooafijm | Initial | Search Hijacking | MalExt | 06/12/26 | No | Google Chrome
 | hbaoiigghlbgnigbgehpiikkgiefgaga | YouTube Summary & Transcript Generator, Mind Map Generation | Policy Violation | Store Monitoring | 06/12/26 | No | Google Chrome
 | jeiffogppnpnefphgpglagmgbcnifnhj | Verdict Helper | Policy Violation | Store Monitoring | 06/12/26 | No | Google Chrome
 | pdnggcdndfeneadkdimgfhcoojigmaee | Enode - Proxy Switcher and Manager | Policy Violation | Store Monitoring | 06/12/26 | No | Google Chrome
