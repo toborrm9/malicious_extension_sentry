@@ -1,12 +1,112 @@
 {
   "feed_name": "malext_ - Community & Automated browser Extensions sentry",
   "feed_version": "1.0",
-  "generated": "2026-12-06T08:43:46Z",
+  "generated": "2026-12-07T14:29:58Z",
   "source": "https://github.com/toborrm9/malicious_extension_sentry",
   "dashboard": "https://malext.toborrm.com",
   "license": "TLP:CLEAR",
-  "total_indicators": 8966,
+  "total_indicators": 8976,
   "indicators": [
+    {
+      "extension_id": "migdmdejgpmpmofeholigkdceanopbio",
+      "name": "New Era",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-07",
+      "store_url": "https://chromewebstore.google.com/detail/migdmdejgpmpmofeholigkdceanopbio",
+      "sha256": "026aec2ce80128dd34e89dfef84a92fc18136de96866b653cc13bc2e7c0cb593",
+      "version": "1.9.7"
+    },
+    {
+      "extension_id": "dcdioeaeejohhgbpobifnhbdjnmgeejl",
+      "name": "ChatGPT in New Tab",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-07",
+      "store_url": "https://chromewebstore.google.com/detail/dcdioeaeejohhgbpobifnhbdjnmgeejl",
+      "sha256": "3db221ca60a546b68fd876974a6787171fb1d03c3400fb7255829a1a7fa032b4",
+      "version": "1.0.0.1"
+    },
+    {
+      "extension_id": "ajphkjpbmbflecdadigbkgadjiemlmen",
+      "name": "LuckyStar - LuckyCoin Wallet",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-07",
+      "store_url": "https://chromewebstore.google.com/detail/ajphkjpbmbflecdadigbkgadjiemlmen",
+      "sha256": "7084daff89b144cd7c87c3121d8f15b4b5c8df731af403046c767d7c948ecaf1",
+      "version": "0.1.2"
+    },
+    {
+      "extension_id": "bdemepbkhaepopaealambahfnbnhlfpc",
+      "name": "Tokomask - Web3 Wallet",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-07",
+      "store_url": "https://chromewebstore.google.com/detail/bdemepbkhaepopaealambahfnbnhlfpc",
+      "sha256": "529373dc89942a84a715c0e870188e615bdaa78b3cbb9c3cc5a0098af5f79b22",
+      "version": "1.0.0"
+    },
+    {
+      "extension_id": "pohjdmofkgcgbihdhiegnhghklhieadc",
+      "name": "News Article Summarizer",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-07",
+      "store_url": "https://chromewebstore.google.com/detail/pohjdmofkgcgbihdhiegnhghklhieadc",
+      "sha256": "1a9f65382e3b75726466fb7151218e5a24f856653c4d62fd93f2746a08d009fe",
+      "version": "5.0"
+    },
+    {
+      "extension_id": "jlckpgneidbdnmdgbiehjceddjjdlfnn",
+      "name": "Download Music from VK",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-07",
+      "store_url": "https://chromewebstore.google.com/detail/jlckpgneidbdnmdgbiehjceddjjdlfnn",
+      "sha256": "4c1eff6aef0a6ba0842a2c98b5c78632364248806535231a5a0862892b43b2c6",
+      "version": "1.0.0.4"
+    },
+    {
+      "extension_id": "cklbnbkpolajgdnbnolifhndmjihocgo",
+      "name": "Remover",
+      "source": "MalExt",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-06",
+      "store_url": "https://chromewebstore.google.com/detail/cklbnbkpolajgdnbnolifhndmjihocgo",
+      "sha256": "8fe18683817083e43dcb23f253f5c3d35e142bc2f0c69cc0975ac0fbdc4d7071",
+      "version": "2.6.2.3"
+    },
+    {
+      "extension_id": "lmljkchkohpeioagbblclclbefehniaf",
+      "name": "Remover",
+      "source": "MalExt",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-06",
+      "store_url": "https://chromewebstore.google.com/detail/lmljkchkohpeioagbblclclbefehniaf",
+      "sha256": "b5c4b9893438ced1ba7b9a83c6b5cf99b0a8c7e5079afa3dac9dac8ff31ccd8b",
+      "version": "2.6.3"
+    },
+    {
+      "extension_id": "diocplhbopconlojegclklkndekekaki",
+      "name": "Initial",
+      "source": "MalExt",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-06",
+      "store_url": "https://chromewebstore.google.com/detail/diocplhbopconlojegclklkndekekaki",
+      "sha256": "ba8b5372d4c1c85d0104c6af94dd0332e5d059efe3019df91edce351706a0ee3",
+      "version": "2.0.8"
+    },
+    {
+      "extension_id": "indkpcjdonlhakljicagikchdooafijm",
+      "name": "Initial",
+      "source": "MalExt",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-06",
+      "store_url": "https://chromewebstore.google.com/detail/indkpcjdonlhakljicagikchdooafijm",
+      "sha256": "cf7e1a75c4f037a42033b8232a285460e5b62629a232abaee08b6bdacd8ad4d7",
+      "version": "2.6"
+    },
     {
       "extension_id": "hbaoiigghlbgnigbgehpiikkgiefgaga",
       "name": "YouTube Summary & Transcript Generator, Mind Map Generation",
