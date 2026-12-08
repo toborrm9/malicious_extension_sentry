@@ -1,5 +1,12 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| flfofphhiemefjonblledjopimlpfbnj | WhatsApp Contact Exporter | Policy Violation | Store Monitoring | 08/12/26 | No | Google Chrome
+| llggogoaibenponchgfbdfpdpaflghif | İSG Katip Otomasyon | Policy Violation | Store Monitoring | 08/12/26 | No | Google Chrome
+| dpmeoikbmhhnifkaagkeniefomgippnf | OpenMark | Policy Violation | Store Monitoring | 08/12/26 | No | Google Chrome
+| mckdhkmfoljjhglpeohgdfkmcmgmjpei | RoVision | Bundling Unwanted Software | Store Monitoring | 08/12/26 | No | Google Chrome
+| beoifbcgpbpjiodndmmpcilcpfalalap | Is It Bundled? | Policy Violation | Store Monitoring | 08/12/26 | No | Google Chrome
+| olmjhbjkbphmjfjbkfpbfagnflkkdadd | MetaSpend Pro - MetaMask Card sync | Policy Violation | Store Monitoring | 08/12/26 | No | Google Chrome
+| ffaedhcbpmofgmbpclnhhipllpbmbima | Учет посещаемости ВШБ | Policy Violation | Store Monitoring | 08/12/26 | No | Google Chrome
 | migdmdejgpmpmofeholigkdceanopbio | New Era | Policy Violation | Store Monitoring | 07/12/26 | No | Google Chrome
 | dcdioeaeejohhgbpobifnhbdjnmgeejl | ChatGPT in New Tab | Bundling Unwanted Software | Store Monitoring | 07/12/26 | No | Google Chrome
 | ajphkjpbmbflecdadigbkgadjiemlmen | LuckyStar - LuckyCoin Wallet | Policy Violation | Store Monitoring | 07/12/26 | No | Google Chrome
