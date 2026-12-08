@@ -1,12 +1,82 @@
 {
   "feed_name": "malext_ - Community & Automated browser Extensions sentry",
   "feed_version": "1.0",
-  "generated": "2026-12-07T14:29:58Z",
+  "generated": "2026-12-08T14:04:05Z",
   "source": "https://github.com/toborrm9/malicious_extension_sentry",
   "dashboard": "https://malext.toborrm.com",
   "license": "TLP:CLEAR",
-  "total_indicators": 8976,
+  "total_indicators": 8983,
   "indicators": [
+    {
+      "extension_id": "flfofphhiemefjonblledjopimlpfbnj",
+      "name": "WhatsApp Contact Exporter",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-08",
+      "store_url": "https://chromewebstore.google.com/detail/flfofphhiemefjonblledjopimlpfbnj",
+      "sha256": "b6bb42458e31f81a3409862bc173aeb63a3edb0d6cc3040c84a2c5f5ff6d3af6",
+      "version": "1.0.0"
+    },
+    {
+      "extension_id": "llggogoaibenponchgfbdfpdpaflghif",
+      "name": "\u0130SG Katip Otomasyon",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-08",
+      "store_url": "https://chromewebstore.google.com/detail/llggogoaibenponchgfbdfpdpaflghif",
+      "sha256": "060de047148ff48308fb22bd1ac8843a5d17869da82921379f628834f843caf7",
+      "version": "2.0.1"
+    },
+    {
+      "extension_id": "dpmeoikbmhhnifkaagkeniefomgippnf",
+      "name": "OpenMark",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-08",
+      "store_url": "https://chromewebstore.google.com/detail/dpmeoikbmhhnifkaagkeniefomgippnf",
+      "sha256": "40268b911d591fd4cb255fd096559f6dff67b2b4c07f3dce164755430143a544",
+      "version": "0.1.19"
+    },
+    {
+      "extension_id": "mckdhkmfoljjhglpeohgdfkmcmgmjpei",
+      "name": "RoVision",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-08",
+      "store_url": "https://chromewebstore.google.com/detail/mckdhkmfoljjhglpeohgdfkmcmgmjpei",
+      "sha256": "7a4f39fbdebd739fee4482fc26f23db91658b6de1a2cc2690e489eab4f2d24b5",
+      "version": "2.1.9"
+    },
+    {
+      "extension_id": "beoifbcgpbpjiodndmmpcilcpfalalap",
+      "name": "Is It Bundled?",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-08",
+      "store_url": "https://chromewebstore.google.com/detail/beoifbcgpbpjiodndmmpcilcpfalalap",
+      "sha256": "f64f75f2afc62e8ceafad199e917cd619ad9313e4ae6b627371602019d891fe2",
+      "version": "0.3.0"
+    },
+    {
+      "extension_id": "olmjhbjkbphmjfjbkfpbfagnflkkdadd",
+      "name": "MetaSpend Pro - MetaMask Card sync",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-08",
+      "store_url": "https://chromewebstore.google.com/detail/olmjhbjkbphmjfjbkfpbfagnflkkdadd",
+      "sha256": "bcf73942dcaad0c01448502acff8a45a874a7abd366cf53efbbb17a9d5120faa",
+      "version": "1.0.0"
+    },
+    {
+      "extension_id": "ffaedhcbpmofgmbpclnhhipllpbmbima",
+      "name": "\u0423\u0447\u0435\u0442 \u043f\u043e\u0441\u0435\u0449\u0430\u0435\u043c\u043e\u0441\u0442\u0438 \u0412\u0428\u0411",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-08",
+      "store_url": "https://chromewebstore.google.com/detail/ffaedhcbpmofgmbpclnhhipllpbmbima",
+      "sha256": "22b24c01403b7030d36fd0876c847b4e067d3125fd7a585bca0ab4132853c6c0",
+      "version": "1.0.3"
+    },
     {
       "extension_id": "migdmdejgpmpmofeholigkdceanopbio",
       "name": "New Era",
