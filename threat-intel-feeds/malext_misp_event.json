@@ -4,8 +4,8 @@
     "threat_level_id": "2",
     "analysis": "2",
     "distribution": "3",
-    "date": "2026-12-07",
-    "timestamp": "1796653800",
+    "date": "2026-12-08",
+    "timestamp": "1796738647",
     "published": false,
     "uuid": "9e2a5419-1124-5382-a39f-fd4332780413",
     "Orgc": {
@@ -27,6 +27,328 @@
       }
     ],
     "Attribute": [
+      {
+        "uuid": "33bf39c0-89ad-596b-b001-9212734bc979",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "flfofphhiemefjonblledjopimlpfbnj",
+        "comment": "WhatsApp Contact Exporter | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-08 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "c12e0db6-ae94-5c1a-b04a-934173624d89",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/flfofphhiemefjonblledjopimlpfbnj",
+        "comment": "Chrome Web Store entry for WhatsApp Contact Exporter (flfofphhiemefjonblledjopimlpfbnj)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "bdeb0c73-bb83-5878-9c97-b62be1b7aa31",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "b6bb42458e31f81a3409862bc173aeb63a3edb0d6cc3040c84a2c5f5ff6d3af6",
+        "comment": "SHA-256 of extension package for WhatsApp Contact Exporter (flfofphhiemefjonblledjopimlpfbnj)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "8f857d9a-c795-5333-9a31-3b3f493dc298",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "llggogoaibenponchgfbdfpdpaflghif",
+        "comment": "\u0130SG Katip Otomasyon | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-08 | Version: 2.0.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"2.0.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "5f05fd74-3de6-58c2-b93d-5b5374efb087",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/llggogoaibenponchgfbdfpdpaflghif",
+        "comment": "Chrome Web Store entry for \u0130SG Katip Otomasyon (llggogoaibenponchgfbdfpdpaflghif)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "194a07d4-213f-5fe1-a9c9-8d8bd938a1ea",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "060de047148ff48308fb22bd1ac8843a5d17869da82921379f628834f843caf7",
+        "comment": "SHA-256 of extension package for \u0130SG Katip Otomasyon (llggogoaibenponchgfbdfpdpaflghif)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "45deab93-18f5-53aa-8bbe-8653b25b8340",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "dpmeoikbmhhnifkaagkeniefomgippnf",
+        "comment": "OpenMark | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-08 | Version: 0.1.19",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.1.19\""
+          }
+        ]
+      },
+      {
+        "uuid": "6b27e804-7625-583f-98b9-9f7b911cc896",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/dpmeoikbmhhnifkaagkeniefomgippnf",
+        "comment": "Chrome Web Store entry for OpenMark (dpmeoikbmhhnifkaagkeniefomgippnf)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "1e10392a-aed5-5801-8d96-025d82c812e1",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "40268b911d591fd4cb255fd096559f6dff67b2b4c07f3dce164755430143a544",
+        "comment": "SHA-256 of extension package for OpenMark (dpmeoikbmhhnifkaagkeniefomgippnf)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "876ee068-a8ca-509a-bb61-85fb829a92a6",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "mckdhkmfoljjhglpeohgdfkmcmgmjpei",
+        "comment": "RoVision | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-08 | Version: 2.1.9",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"2.1.9\""
+          }
+        ]
+      },
+      {
+        "uuid": "4be884f4-1beb-5478-b6cc-1d25a0c20bc7",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/mckdhkmfoljjhglpeohgdfkmcmgmjpei",
+        "comment": "Chrome Web Store entry for RoVision (mckdhkmfoljjhglpeohgdfkmcmgmjpei)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "d576adf4-4559-5cb7-9acf-7c49b61605ee",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "7a4f39fbdebd739fee4482fc26f23db91658b6de1a2cc2690e489eab4f2d24b5",
+        "comment": "SHA-256 of extension package for RoVision (mckdhkmfoljjhglpeohgdfkmcmgmjpei)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "072178ba-bc5b-570a-8a77-1e11a6fa4e02",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "beoifbcgpbpjiodndmmpcilcpfalalap",
+        "comment": "Is It Bundled? | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-08 | Version: 0.3.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.3.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "c5c07920-7797-5396-90e7-0c9cda15f487",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/beoifbcgpbpjiodndmmpcilcpfalalap",
+        "comment": "Chrome Web Store entry for Is It Bundled? (beoifbcgpbpjiodndmmpcilcpfalalap)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "55b9e241-ec6c-5a64-8385-210b5fb2cbef",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "f64f75f2afc62e8ceafad199e917cd619ad9313e4ae6b627371602019d891fe2",
+        "comment": "SHA-256 of extension package for Is It Bundled? (beoifbcgpbpjiodndmmpcilcpfalalap)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "13f938df-3dea-5066-9fcd-8f59f96ae86c",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "olmjhbjkbphmjfjbkfpbfagnflkkdadd",
+        "comment": "MetaSpend Pro - MetaMask Card sync | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-08 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "2719e25f-d8aa-5b24-bee3-e28df685bcfa",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/olmjhbjkbphmjfjbkfpbfagnflkkdadd",
+        "comment": "Chrome Web Store entry for MetaSpend Pro - MetaMask Card sync (olmjhbjkbphmjfjbkfpbfagnflkkdadd)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "89eadace-827b-581f-a126-4a00f73158f4",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "bcf73942dcaad0c01448502acff8a45a874a7abd366cf53efbbb17a9d5120faa",
+        "comment": "SHA-256 of extension package for MetaSpend Pro - MetaMask Card sync (olmjhbjkbphmjfjbkfpbfagnflkkdadd)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "2e952917-89bd-517a-a8cc-732438b2d3a8",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ffaedhcbpmofgmbpclnhhipllpbmbima",
+        "comment": "\u0423\u0447\u0435\u0442 \u043f\u043e\u0441\u0435\u0449\u0430\u0435\u043c\u043e\u0441\u0442\u0438 \u0412\u0428\u0411 | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-08 | Version: 1.0.3",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.3\""
+          }
+        ]
+      },
+      {
+        "uuid": "1f16f868-b997-5101-9fca-43e3ed471ba1",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ffaedhcbpmofgmbpclnhhipllpbmbima",
+        "comment": "Chrome Web Store entry for \u0423\u0447\u0435\u0442 \u043f\u043e\u0441\u0435\u0449\u0430\u0435\u043c\u043e\u0441\u0442\u0438 \u0412\u0428\u0411 (ffaedhcbpmofgmbpclnhhipllpbmbima)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "71c52495-c2fd-53cf-aabf-4f1d2480768d",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "22b24c01403b7030d36fd0876c847b4e067d3125fd7a585bca0ab4132853c6c0",
+        "comment": "SHA-256 of extension package for \u0423\u0447\u0435\u0442 \u043f\u043e\u0441\u0435\u0449\u0430\u0435\u043c\u043e\u0441\u0442\u0438 \u0412\u0428\u0411 (ffaedhcbpmofgmbpclnhhipllpbmbima)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
       {
         "uuid": "15e30cb9-f04a-5522-b6d8-72d6e2bbb0f0",
         "type": "text",
