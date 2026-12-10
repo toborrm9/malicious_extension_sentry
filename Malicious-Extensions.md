@@ -1,5 +1,11 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| pmlifpmomkgpgmgkmjgmoinnnbofdgml | Verity Email Trust Scorer | Policy Violation | Store Monitoring | 10/12/26 | No | Google Chrome
+| epgbhidgieggpeapbhcokdjijbdpbnme | Encontraproduto HistóRico | Policy Violation | Store Monitoring | 10/12/26 | No | Google Chrome
+| lgnaibfglgaildfeabadmdlhmnaallob | Wingman | Policy Violation | Store Monitoring | 10/12/26 | No | Google Chrome
+| dfpimjfdhcmjplmlfgcglnbjdccbmlle | Quicktext Phím Tắt Mở RộN | Policy Violation | Store Monitoring | 10/12/26 | No | Google Chrome
+| pfkboepflddgmacbgcieenllldbcofjh | Mythstore میت استور | Policy Violation | Store Monitoring | 10/12/26 | No | Google Chrome
+| onedgblhdbmblopkkjignlkpddgmemjf | Vou Falar | Policy Violation | Store Monitoring | 10/12/26 | No | Google Chrome
 | flfofphhiemefjonblledjopimlpfbnj | WhatsApp Contact Exporter | Policy Violation | Store Monitoring | 08/12/26 | No | Google Chrome
 | llggogoaibenponchgfbdfpdpaflghif | İSG Katip Otomasyon | Policy Violation | Store Monitoring | 08/12/26 | No | Google Chrome
 | dpmeoikbmhhnifkaagkeniefomgippnf | OpenMark | Policy Violation | Store Monitoring | 08/12/26 | No | Google Chrome
