@@ -1,12 +1,72 @@
 {
   "feed_name": "malext_ - Community & Automated browser Extensions sentry",
   "feed_version": "1.0",
-  "generated": "2026-12-08T14:04:05Z",
+  "generated": "2026-12-10T18:04:10Z",
   "source": "https://github.com/toborrm9/malicious_extension_sentry",
   "dashboard": "https://malext.toborrm.com",
   "license": "TLP:CLEAR",
-  "total_indicators": 8983,
+  "total_indicators": 8989,
   "indicators": [
+    {
+      "extension_id": "pmlifpmomkgpgmgkmjgmoinnnbofdgml",
+      "name": "Verity Email Trust Scorer",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-10",
+      "store_url": "https://chromewebstore.google.com/detail/pmlifpmomkgpgmgkmjgmoinnnbofdgml",
+      "sha256": "f830e30b90527d5775f6a23f588dd5d646fae22428e9f2cfeebc9d84366744bf",
+      "version": "1.0.0"
+    },
+    {
+      "extension_id": "epgbhidgieggpeapbhcokdjijbdpbnme",
+      "name": "Encontraproduto Hist\u00f3Rico",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-10",
+      "store_url": "https://chromewebstore.google.com/detail/epgbhidgieggpeapbhcokdjijbdpbnme",
+      "sha256": "d71ef7f760010ffc35171e6e8999d5abb2de0e408e70ae607085823ec7137645",
+      "version": "0.3.35"
+    },
+    {
+      "extension_id": "lgnaibfglgaildfeabadmdlhmnaallob",
+      "name": "Wingman",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-10",
+      "store_url": "https://chromewebstore.google.com/detail/lgnaibfglgaildfeabadmdlhmnaallob",
+      "sha256": "da37a03105237a6d13c15b6bf531ca4093d2e6f8eb0af2b648091af49700bc2e",
+      "version": "2.2"
+    },
+    {
+      "extension_id": "dfpimjfdhcmjplmlfgcglnbjdccbmlle",
+      "name": "Quicktext Ph\u00edm T\u1eaft M\u1edf R\u1ed9N",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-10",
+      "store_url": "https://chromewebstore.google.com/detail/dfpimjfdhcmjplmlfgcglnbjdccbmlle",
+      "sha256": "ee16fee7fc0d7b6d2303dec3b9923fcfd52bec02696f16f135ec84841cdbeb0d",
+      "version": "1.0.1"
+    },
+    {
+      "extension_id": "pfkboepflddgmacbgcieenllldbcofjh",
+      "name": "Mythstore \u0645\u06cc\u062a \u0627\u0633\u062a\u0648\u0631",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-10",
+      "store_url": "https://chromewebstore.google.com/detail/pfkboepflddgmacbgcieenllldbcofjh",
+      "sha256": "09027c5565165e174237bbcdb8ffb45ea996a031ae1f95e630e978f1ac528dd9",
+      "version": "1.4.1"
+    },
+    {
+      "extension_id": "onedgblhdbmblopkkjignlkpddgmemjf",
+      "name": "Vou Falar",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-10",
+      "store_url": "https://chromewebstore.google.com/detail/onedgblhdbmblopkkjignlkpddgmemjf",
+      "sha256": "0d05382aba208e792603d2fc1ddea7fab5a7cda1320b6a70d3fb515d785504e1",
+      "version": "3.1.8"
+    },
     {
       "extension_id": "flfofphhiemefjonblledjopimlpfbnj",
       "name": "WhatsApp Contact Exporter",
