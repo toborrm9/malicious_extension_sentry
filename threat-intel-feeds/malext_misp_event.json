@@ -4,8 +4,8 @@
     "threat_level_id": "2",
     "analysis": "2",
     "distribution": "3",
-    "date": "2026-12-08",
-    "timestamp": "1796738647",
+    "date": "2026-12-10",
+    "timestamp": "1796925852",
     "published": false,
     "uuid": "9e2a5419-1124-5382-a39f-fd4332780413",
     "Orgc": {
@@ -27,6 +27,282 @@
       }
     ],
     "Attribute": [
+      {
+        "uuid": "c8351c4b-1bf3-5e9d-9857-2677ccbabffa",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "pmlifpmomkgpgmgkmjgmoinnnbofdgml",
+        "comment": "Verity Email Trust Scorer | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-10 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "373166a7-7508-5e81-9204-38850b01492e",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/pmlifpmomkgpgmgkmjgmoinnnbofdgml",
+        "comment": "Chrome Web Store entry for Verity Email Trust Scorer (pmlifpmomkgpgmgkmjgmoinnnbofdgml)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "8ec0f1ee-3fe6-5dd5-9c82-e526b4297481",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "f830e30b90527d5775f6a23f588dd5d646fae22428e9f2cfeebc9d84366744bf",
+        "comment": "SHA-256 of extension package for Verity Email Trust Scorer (pmlifpmomkgpgmgkmjgmoinnnbofdgml)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "9858d917-1a3d-5f4b-8ae6-d3353192ea80",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "epgbhidgieggpeapbhcokdjijbdpbnme",
+        "comment": "Encontraproduto Hist\u00f3Rico | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-10 | Version: 0.3.35",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.3.35\""
+          }
+        ]
+      },
+      {
+        "uuid": "98d9d75c-306d-58dd-96b2-4095eb802809",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/epgbhidgieggpeapbhcokdjijbdpbnme",
+        "comment": "Chrome Web Store entry for Encontraproduto Hist\u00f3Rico (epgbhidgieggpeapbhcokdjijbdpbnme)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "2ecd8ddf-52ef-5722-9d79-3c93e97f772c",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "d71ef7f760010ffc35171e6e8999d5abb2de0e408e70ae607085823ec7137645",
+        "comment": "SHA-256 of extension package for Encontraproduto Hist\u00f3Rico (epgbhidgieggpeapbhcokdjijbdpbnme)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "c3b2e641-bc95-5330-9430-92f32f3eb3b2",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "lgnaibfglgaildfeabadmdlhmnaallob",
+        "comment": "Wingman | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-10 | Version: 2.2",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"2.2\""
+          }
+        ]
+      },
+      {
+        "uuid": "3c2c3776-f59a-5826-be84-aefecc2c64ed",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/lgnaibfglgaildfeabadmdlhmnaallob",
+        "comment": "Chrome Web Store entry for Wingman (lgnaibfglgaildfeabadmdlhmnaallob)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "474c0314-0323-5266-a8a6-fc42072a3eef",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "da37a03105237a6d13c15b6bf531ca4093d2e6f8eb0af2b648091af49700bc2e",
+        "comment": "SHA-256 of extension package for Wingman (lgnaibfglgaildfeabadmdlhmnaallob)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "796b740e-7df0-53ad-a143-e18c06c24889",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "dfpimjfdhcmjplmlfgcglnbjdccbmlle",
+        "comment": "Quicktext Ph\u00edm T\u1eaft M\u1edf R\u1ed9N | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-10 | Version: 1.0.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "2ac1169b-3791-5f34-9249-2c8e1687c327",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/dfpimjfdhcmjplmlfgcglnbjdccbmlle",
+        "comment": "Chrome Web Store entry for Quicktext Ph\u00edm T\u1eaft M\u1edf R\u1ed9N (dfpimjfdhcmjplmlfgcglnbjdccbmlle)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "33e39259-54e4-52ff-ab9f-b33f4ce52ba6",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "ee16fee7fc0d7b6d2303dec3b9923fcfd52bec02696f16f135ec84841cdbeb0d",
+        "comment": "SHA-256 of extension package for Quicktext Ph\u00edm T\u1eaft M\u1edf R\u1ed9N (dfpimjfdhcmjplmlfgcglnbjdccbmlle)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "2ca52f9c-067d-5e58-8070-bbd277307f1f",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "pfkboepflddgmacbgcieenllldbcofjh",
+        "comment": "Mythstore \u0645\u06cc\u062a \u0627\u0633\u062a\u0648\u0631 | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-10 | Version: 1.4.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.4.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "38d08a0f-8902-509b-b44a-fb67c40b8ffa",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/pfkboepflddgmacbgcieenllldbcofjh",
+        "comment": "Chrome Web Store entry for Mythstore \u0645\u06cc\u062a \u0627\u0633\u062a\u0648\u0631 (pfkboepflddgmacbgcieenllldbcofjh)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "0c7af4f7-74d9-55a0-a752-87619263ef2e",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "09027c5565165e174237bbcdb8ffb45ea996a031ae1f95e630e978f1ac528dd9",
+        "comment": "SHA-256 of extension package for Mythstore \u0645\u06cc\u062a \u0627\u0633\u062a\u0648\u0631 (pfkboepflddgmacbgcieenllldbcofjh)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "e985a800-da54-5e0f-9970-e2f4a4569799",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "onedgblhdbmblopkkjignlkpddgmemjf",
+        "comment": "Vou Falar | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-10 | Version: 3.1.8",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"3.1.8\""
+          }
+        ]
+      },
+      {
+        "uuid": "750322a3-0425-5811-a808-adedd397d76c",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/onedgblhdbmblopkkjignlkpddgmemjf",
+        "comment": "Chrome Web Store entry for Vou Falar (onedgblhdbmblopkkjignlkpddgmemjf)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "b3eae392-070d-5e74-9619-7421da2e933c",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "0d05382aba208e792603d2fc1ddea7fab5a7cda1320b6a70d3fb515d785504e1",
+        "comment": "SHA-256 of extension package for Vou Falar (onedgblhdbmblopkkjignlkpddgmemjf)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
       {
         "uuid": "33bf39c0-89ad-596b-b001-9212734bc979",
         "type": "text",
