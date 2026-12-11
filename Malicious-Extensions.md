@@ -1,5 +1,10 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| njcjhcjgabajahnfhilnmcgnbflegkbf | Bulk Sender for WhatsApp™ Web | Policy Violation | Store Monitoring | 11/12/26 | No | Google Chrome
+| bobacfhfnpjkgfhgcpcccbjjdembgjea | 地区助手 for ChatGPT | Policy Violation | Store Monitoring | 11/12/26 | No | Google Chrome
+| pjdacbbkjpegfkogoieejajljplngbik | Molio | Policy Violation | Store Monitoring | 11/12/26 | No | Google Chrome
+| dcnmokhfahhcmlikajknghaajfhimafo | Lightning | Policy Violation | Store Monitoring | 11/12/26 | No | Google Chrome
+| A | WalletLink | Malware | [www.malwarebytes.com](https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers) | 11/12/26 | No | Sideloaded
 | pmlifpmomkgpgmgkmjgmoinnnbofdgml | Verity Email Trust Scorer | Policy Violation | Store Monitoring | 10/12/26 | No | Google Chrome
 | epgbhidgieggpeapbhcokdjijbdpbnme | Encontraproduto HistóRico | Policy Violation | Store Monitoring | 10/12/26 | No | Google Chrome
 | lgnaibfglgaildfeabadmdlhmnaallob | Wingman | Policy Violation | Store Monitoring | 10/12/26 | No | Google Chrome
@@ -218,7 +223,7 @@
 | bmngmikecppjnlcbmdblgnngpmalnpcp | WhatsApp Bulk Sender & CRM AI Auto-Reply integration | Policy Violation | Store Monitoring | 24/11/26 | No | Google Chrome
 | jbgjbaplcikhbbkdgehgoobfocdpbcmj | Donkey Kong Original | Policy Violation | Store Monitoring | 24/11/26 | No | Google Chrome
 | apdcjogjnicmfcdphicalhjeakccphag | Meta Pixel Helper | Bundling Unwanted Software | Store Monitoring | 24/11/26 | Yes | Google Chrome
-| djceddokkdjiadbajlldgjppkhfikagk |  | Policy Violation | Store Monitoring | 24/11/26 | No | Google Chrome
+| djceddokkdjiadbajlldgjppkhfikagk | VideoCore Lens: YouTube Analytics, Outlier & Thumbnail Tools | Policy Violation | Store Monitoring | 24/11/26 | No | Google Chrome
 | gddonialdhbldcdbnbloangmjnpcnhhd | RediTop – Scroll to Top for Reddit | Malware | Store Monitoring | 24/11/26 | No | Google Chrome
 | pgbifldoomdcgaemeipneldklmacncpa | Seedance3 | Policy Violation | Store Monitoring | 24/11/26 | No | Google Chrome
 | dbmmbbelpcfgihjofpfffcjkdkajnoak | Lead Finder | Policy Violation | Store Monitoring | 24/11/26 | No | Google Chrome
@@ -6658,7 +6663,7 @@
 | iojpcjjdfhlcbgjnpngcmaojmlokmeii | Smart Adblocker | Malware | [malext.io](https://malext.io/reports/PromptSnatcher/) | 13/06/26 | No | Google Chrome
 | lfmanjgjccjkajbppaccimngmgfkoplf | lfmanjgjccjkajbppaccimngmgfkoplf | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 13/06/26 | No | Google Chrome
 | leoaecjkfkmbnapicngpoohkbohmhjki | leoaecjkfkmbnapicngpoohkbohmhjki | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 13/06/26 | No | Google Chrome
-| ggoojmbpgncbjcehelnanojmolioicap | ggoojmbpgncbjcehelnanojmolioicap | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 13/06/26 | No | Google Chrome
+| ggoojmbpgncbjcehelnanojmolioicap | Lightiius CRM tu plataforma de ventas con IA para WhatsApp | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 13/06/26 | No | Google Chrome
 | fjckkchgapdcemoanlejgcjbpopagele | Jinx League of Legends Live Wallpaper - New Tab Theme | Adware | [raw.githubusercontent.com](https://raw.githubusercontent.com/PaloAltoNetworks/Unit42-timely-threat-intel/refs/heads/main/2026-06-01-Adware-Wallpaper-Chrome-Extension-Campaign.txt) | 13/06/26 | No | Google Chrome
 | fgmhpffechpchailmccphheolkbppafh | Spider-Man Live Wallpaper New Tab | Adware | [raw.githubusercontent.com](https://raw.githubusercontent.com/PaloAltoNetworks/Unit42-timely-threat-intel/refs/heads/main/2026-06-01-Adware-Wallpaper-Chrome-Extension-Campaign.txt) | 13/06/26 | No | Google Chrome
 | fgklblnmceamgcboaolenheaekhbkakj | Lamborghini Revuelto Opera Unica | Adware | [raw.githubusercontent.com](https://raw.githubusercontent.com/PaloAltoNetworks/Unit42-timely-threat-intel/refs/heads/main/2026-06-01-Adware-Wallpaper-Chrome-Extension-Campaign.txt) | 13/06/26 | No | Google Chrome
