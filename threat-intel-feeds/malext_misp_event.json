@@ -4,8 +4,8 @@
     "threat_level_id": "2",
     "analysis": "2",
     "distribution": "3",
-    "date": "2026-12-10",
-    "timestamp": "1796925852",
+    "date": "2026-12-11",
+    "timestamp": "1797006257",
     "published": false,
     "uuid": "9e2a5419-1124-5382-a39f-fd4332780413",
     "Orgc": {
@@ -27,6 +27,224 @@
       }
     ],
     "Attribute": [
+      {
+        "uuid": "9705073a-b599-5e67-8926-5ca420ef0bb7",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "njcjhcjgabajahnfhilnmcgnbflegkbf",
+        "comment": "Bulk Sender for WhatsApp\u2122 Web | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-11 | Version: 1.0.2",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.2\""
+          }
+        ]
+      },
+      {
+        "uuid": "fbaaee29-58ca-5664-99b6-47ca9d5002f3",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/njcjhcjgabajahnfhilnmcgnbflegkbf",
+        "comment": "Chrome Web Store entry for Bulk Sender for WhatsApp\u2122 Web (njcjhcjgabajahnfhilnmcgnbflegkbf)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "46a57b93-47ae-59eb-9928-cdb0f966dbd3",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "bb16796d6414f0f047e4dcadd6415977407cf26edb3c1cb7f3556a8075850f63",
+        "comment": "SHA-256 of extension package for Bulk Sender for WhatsApp\u2122 Web (njcjhcjgabajahnfhilnmcgnbflegkbf)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "f6b54a72-a338-5b3b-983b-2d54ea5988a4",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "bobacfhfnpjkgfhgcpcccbjjdembgjea",
+        "comment": "\u5730\u533a\u52a9\u624b for ChatGPT | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-11 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "9c7b6965-ee5d-56cf-bd42-7c6787a30d88",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/bobacfhfnpjkgfhgcpcccbjjdembgjea",
+        "comment": "Chrome Web Store entry for \u5730\u533a\u52a9\u624b for ChatGPT (bobacfhfnpjkgfhgcpcccbjjdembgjea)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "f19e1212-1efe-5146-a216-32695f80a115",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "14c81683ba2cdcdc2b593dc0edebbdb13b655e2d61132e468892f65ed23abf86",
+        "comment": "SHA-256 of extension package for \u5730\u533a\u52a9\u624b for ChatGPT (bobacfhfnpjkgfhgcpcccbjjdembgjea)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "0e2012c1-1c5c-5c4f-b702-e626bed86fda",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "pjdacbbkjpegfkogoieejajljplngbik",
+        "comment": "Molio | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-11 | Version: 0.3.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.3.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "4efb6e96-c371-5b57-b1b4-c049fe2645c0",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/pjdacbbkjpegfkogoieejajljplngbik",
+        "comment": "Chrome Web Store entry for Molio (pjdacbbkjpegfkogoieejajljplngbik)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "8b1a0ccc-e95a-5e0e-9168-9c045ec66a4f",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "6e5c2b07b6e711576024fefdc90918723d61dce190d6ec3d1fae7ce66f5aa268",
+        "comment": "SHA-256 of extension package for Molio (pjdacbbkjpegfkogoieejajljplngbik)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "884d51c1-5f55-5de1-9fb8-815657d570d8",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "dcnmokhfahhcmlikajknghaajfhimafo",
+        "comment": "Lightning | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-11 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "23704d7f-dd89-5737-9510-950aca6bb4d3",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/dcnmokhfahhcmlikajknghaajfhimafo",
+        "comment": "Chrome Web Store entry for Lightning (dcnmokhfahhcmlikajknghaajfhimafo)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "cde6585a-5826-5f57-9261-c35e48a3f5fd",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "53cc695215a66af435609861ab2d0090656061a7f0a8360a1513ea3e53c043b1",
+        "comment": "SHA-256 of extension package for Lightning (dcnmokhfahhcmlikajknghaajfhimafo)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "c435821b-4f16-5094-bfa7-ec96069cee3e",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "A",
+        "comment": "WalletLink | Source: https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers | Store: Sideloaded | Added: 2026-12-11",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers\""
+          },
+          {
+            "name": "malext:store=\"Sideloaded\""
+          }
+        ]
+      },
+      {
+        "uuid": "8c9d56bf-475d-5bfb-a8df-e4c5314cb4b7",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "1a2d3bfcf63ebe6cd09484272fed35cf8f3eac2ddccd69a840cb016ebba1df02",
+        "comment": "SHA-256 of extension package for WalletLink (A)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
       {
         "uuid": "c8351c4b-1bf3-5e9d-9857-2677ccbabffa",
         "type": "text",
@@ -9989,7 +10207,7 @@
         "category": "Other",
         "to_ids": false,
         "value": "djceddokkdjiadbajlldgjppkhfikagk",
-        "comment": " | Source: Store Monitoring | Store: Google Chrome | Added: 2026-11-24 | Version: 2.0.226",
+        "comment": "VideoCore Lens: YouTube Analytics, Outlier & Thumbnail Tools | Source: Store Monitoring | Store: Google Chrome | Added: 2026-11-24 | Version: 2.0.226",
         "distribution": "5",
         "Tag": [
           {
@@ -10012,7 +10230,7 @@
         "category": "External analysis",
         "to_ids": false,
         "value": "https://chromewebstore.google.com/detail/djceddokkdjiadbajlldgjppkhfikagk",
-        "comment": "Chrome Web Store entry for  (djceddokkdjiadbajlldgjppkhfikagk)",
+        "comment": "Chrome Web Store entry for VideoCore Lens: YouTube Analytics, Outlier & Thumbnail Tools (djceddokkdjiadbajlldgjppkhfikagk)",
         "distribution": "5"
       },
       {
@@ -10021,7 +10239,7 @@
         "category": "Payload delivery",
         "to_ids": true,
         "value": "e48d0a71ace5dd6038c27d6a09d859855129284bce502aef62e74dacbe7211d0",
-        "comment": "SHA-256 of extension package for  (djceddokkdjiadbajlldgjppkhfikagk)",
+        "comment": "SHA-256 of extension package for VideoCore Lens: YouTube Analytics, Outlier & Thumbnail Tools (djceddokkdjiadbajlldgjppkhfikagk)",
         "distribution": "5",
         "Tag": [
           {
@@ -294677,7 +294895,7 @@
         "category": "Other",
         "to_ids": false,
         "value": "ggoojmbpgncbjcehelnanojmolioicap",
-        "comment": "ggoojmbpgncbjcehelnanojmolioicap | Source: https://malext.io/reports/WaSteal/ | Store: Google Chrome | Added: 2026-06-13 | Version: 9.5.3.31",
+        "comment": "Lightiius CRM tu plataforma de ventas con IA para WhatsApp | Source: https://malext.io/reports/WaSteal/ | Store: Google Chrome | Added: 2026-06-13 | Version: 9.5.3.31",
         "distribution": "5",
         "Tag": [
           {
@@ -294700,7 +294918,7 @@
         "category": "External analysis",
         "to_ids": false,
         "value": "https://chromewebstore.google.com/detail/ggoojmbpgncbjcehelnanojmolioicap",
-        "comment": "Chrome Web Store entry for ggoojmbpgncbjcehelnanojmolioicap (ggoojmbpgncbjcehelnanojmolioicap)",
+        "comment": "Chrome Web Store entry for Lightiius CRM tu plataforma de ventas con IA para WhatsApp (ggoojmbpgncbjcehelnanojmolioicap)",
         "distribution": "5"
       },
       {
@@ -294709,7 +294927,7 @@
         "category": "Payload delivery",
         "to_ids": true,
         "value": "466f25acb9d503b1f58ac08645376f9c60eea543661f988452628bc13bf4f2d6",
-        "comment": "SHA-256 of extension package for ggoojmbpgncbjcehelnanojmolioicap (ggoojmbpgncbjcehelnanojmolioicap)",
+        "comment": "SHA-256 of extension package for Lightiius CRM tu plataforma de ventas con IA para WhatsApp (ggoojmbpgncbjcehelnanojmolioicap)",
         "distribution": "5",
         "Tag": [
           {
