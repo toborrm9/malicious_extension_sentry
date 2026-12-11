@@ -1,12 +1,62 @@
 {
   "feed_name": "malext_ - Community & Automated browser Extensions sentry",
   "feed_version": "1.0",
-  "generated": "2026-12-10T18:04:10Z",
+  "generated": "2026-12-11T16:24:15Z",
   "source": "https://github.com/toborrm9/malicious_extension_sentry",
   "dashboard": "https://malext.toborrm.com",
   "license": "TLP:CLEAR",
-  "total_indicators": 8989,
+  "total_indicators": 8994,
   "indicators": [
+    {
+      "extension_id": "njcjhcjgabajahnfhilnmcgnbflegkbf",
+      "name": "Bulk Sender for WhatsApp\u2122 Web",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-11",
+      "store_url": "https://chromewebstore.google.com/detail/njcjhcjgabajahnfhilnmcgnbflegkbf",
+      "sha256": "bb16796d6414f0f047e4dcadd6415977407cf26edb3c1cb7f3556a8075850f63",
+      "version": "1.0.2"
+    },
+    {
+      "extension_id": "bobacfhfnpjkgfhgcpcccbjjdembgjea",
+      "name": "\u5730\u533a\u52a9\u624b for ChatGPT",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-11",
+      "store_url": "https://chromewebstore.google.com/detail/bobacfhfnpjkgfhgcpcccbjjdembgjea",
+      "sha256": "14c81683ba2cdcdc2b593dc0edebbdb13b655e2d61132e468892f65ed23abf86",
+      "version": "1.0.0"
+    },
+    {
+      "extension_id": "pjdacbbkjpegfkogoieejajljplngbik",
+      "name": "Molio",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-11",
+      "store_url": "https://chromewebstore.google.com/detail/pjdacbbkjpegfkogoieejajljplngbik",
+      "sha256": "6e5c2b07b6e711576024fefdc90918723d61dce190d6ec3d1fae7ce66f5aa268",
+      "version": "0.3.1"
+    },
+    {
+      "extension_id": "dcnmokhfahhcmlikajknghaajfhimafo",
+      "name": "Lightning",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-11",
+      "store_url": "https://chromewebstore.google.com/detail/dcnmokhfahhcmlikajknghaajfhimafo",
+      "sha256": "53cc695215a66af435609861ab2d0090656061a7f0a8360a1513ea3e53c043b1",
+      "version": "1.0.0"
+    },
+    {
+      "extension_id": "A",
+      "name": "WalletLink",
+      "source": "https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers",
+      "store": "Sideloaded",
+      "insert_date": "2026-12-11",
+      "store_url": "",
+      "sha256": "1a2d3bfcf63ebe6cd09484272fed35cf8f3eac2ddccd69a840cb016ebba1df02",
+      "version": ""
+    },
     {
       "extension_id": "pmlifpmomkgpgmgkmjgmoinnnbofdgml",
       "name": "Verity Email Trust Scorer",
@@ -2189,7 +2239,7 @@
     },
     {
       "extension_id": "djceddokkdjiadbajlldgjppkhfikagk",
-      "name": "",
+      "name": "VideoCore Lens: YouTube Analytics, Outlier & Thumbnail Tools",
       "source": "Store Monitoring",
       "store": "Google Chrome",
       "insert_date": "2026-11-24",
@@ -66589,7 +66639,7 @@
     },
     {
       "extension_id": "ggoojmbpgncbjcehelnanojmolioicap",
-      "name": "ggoojmbpgncbjcehelnanojmolioicap",
+      "name": "Lightiius CRM tu plataforma de ventas con IA para WhatsApp",
       "source": "https://malext.io/reports/WaSteal/",
       "store": "Google Chrome",
       "insert_date": "2026-06-13",
