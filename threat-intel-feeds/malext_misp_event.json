@@ -4,8 +4,8 @@
     "threat_level_id": "2",
     "analysis": "2",
     "distribution": "3",
-    "date": "2026-12-12",
-    "timestamp": "1797095427",
+    "date": "2026-12-13",
+    "timestamp": "1797160554",
     "published": false,
     "uuid": "9e2a5419-1124-5382-a39f-fd4332780413",
     "Orgc": {
@@ -27,6 +27,1524 @@
       }
     ],
     "Attribute": [
+      {
+        "uuid": "26511110-3d73-5149-8b2a-16fa5407a082",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "omolfjehiaoohgcnpejjmclpppcgfndm",
+        "comment": "Dating \u043c\u0443\u043b\u044c\u0442\u0438\u0430\u043a\u043a\u0430\u0443\u043d\u0442 \u0447\u0430\u0442\u044b | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-13 | Version: 2.0.8.64",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"2.0.8.64\""
+          }
+        ]
+      },
+      {
+        "uuid": "df2ae148-7b66-5428-adb1-3746f2f77231",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/omolfjehiaoohgcnpejjmclpppcgfndm",
+        "comment": "Chrome Web Store entry for Dating \u043c\u0443\u043b\u044c\u0442\u0438\u0430\u043a\u043a\u0430\u0443\u043d\u0442 \u0447\u0430\u0442\u044b (omolfjehiaoohgcnpejjmclpppcgfndm)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "a66bdd28-5e52-5e7d-b8c9-7349106ca845",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "db306ef4624c1e8008fcb0832c2e7ddfbf86cae60767aadb36a659631d28b449",
+        "comment": "SHA-256 of extension package for Dating \u043c\u0443\u043b\u044c\u0442\u0438\u0430\u043a\u043a\u0430\u0443\u043d\u0442 \u0447\u0430\u0442\u044b (omolfjehiaoohgcnpejjmclpppcgfndm)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "c3084e86-e5b8-51d1-a4cb-11ee21d3d7d7",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "folippbokleojmfjnhpfdjkikcimjpeh",
+        "comment": "Hgtx Intelligence Starter | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-13 | Version: 3.2.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"3.2.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "1d657efd-ad3b-5d93-8270-80be85f25a77",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/folippbokleojmfjnhpfdjkikcimjpeh",
+        "comment": "Chrome Web Store entry for Hgtx Intelligence Starter (folippbokleojmfjnhpfdjkikcimjpeh)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "59260d20-adda-5a61-beb7-9bd3fdabf4c3",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "8b72cce99176700ad46feb259a03292d6d3f8994ebb67e5d4277be1c1377b1e2",
+        "comment": "SHA-256 of extension package for Hgtx Intelligence Starter (folippbokleojmfjnhpfdjkikcimjpeh)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "ec36451a-620c-539c-8c76-a9e98fd94105",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "kjphpgbaehghblgmicbdpggnnofpcoof",
+        "comment": "Qverse Wallet | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-13 | Version: 0.4.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.4.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "35aa73ae-715d-5093-901f-be8298530ccb",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/kjphpgbaehghblgmicbdpggnnofpcoof",
+        "comment": "Chrome Web Store entry for Qverse Wallet (kjphpgbaehghblgmicbdpggnnofpcoof)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "9e93b522-9fbb-5c32-8f19-c96d8daa955a",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "376081736934643bd15cb46f8cfcbf0712c27957432d7b430db4ef82565d1bfa",
+        "comment": "SHA-256 of extension package for Qverse Wallet (kjphpgbaehghblgmicbdpggnnofpcoof)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "03f2c53d-f32a-548c-8afc-90e38429ccc3",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "gjjbbokbhnbgbpnlghoifcnifiaeedca",
+        "comment": "Form Bhardoai | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-13 | Version: 4.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"4.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "50e71122-13dd-5c03-8e95-dc44c3623a4a",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/gjjbbokbhnbgbpnlghoifcnifiaeedca",
+        "comment": "Chrome Web Store entry for Form Bhardoai (gjjbbokbhnbgbpnlghoifcnifiaeedca)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "26a49f6a-f8b8-5f59-9cfe-f021395074c6",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "0de793faef688c072cf65875aa5f54599f341f7e72ee542a2b45d36b333c7920",
+        "comment": "SHA-256 of extension package for Form Bhardoai (gjjbbokbhnbgbpnlghoifcnifiaeedca)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "939018c9-f60b-51fb-b9cd-ce9ac1f32204",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "paineeakmdggpbkedjcflcackfemfjlb",
+        "comment": "Bnb Veil Wallet | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-13 | Version: 0.1.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.1.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "65773eb9-1067-5a9b-b817-b032c5379aa8",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/paineeakmdggpbkedjcflcackfemfjlb",
+        "comment": "Chrome Web Store entry for Bnb Veil Wallet (paineeakmdggpbkedjcflcackfemfjlb)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "87157327-4757-5f6e-9fb9-0165e44eb629",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "76253234340da961d7f07bd0a8562568f0344aea8e9c5c065709b641f8d91e26",
+        "comment": "SHA-256 of extension package for Bnb Veil Wallet (paineeakmdggpbkedjcflcackfemfjlb)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "4718307b-4054-5994-94e7-f6d1b4854658",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "gpilpagnmpikakpjiokkabbigneigoln",
+        "comment": "Qoala Cashback Y Cupones | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-13 | Version: 5.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"5.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "48ea5c36-3fe6-56b5-9da4-ae2809f35ca7",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/gpilpagnmpikakpjiokkabbigneigoln",
+        "comment": "Chrome Web Store entry for Qoala Cashback Y Cupones (gpilpagnmpikakpjiokkabbigneigoln)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "34c14882-fef9-5fa5-8270-31ec3e864059",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "38cc0720569efde347ff6c4e9ca6a22670a3bec2f7c43e7fab0c109a33f3e099",
+        "comment": "SHA-256 of extension package for Qoala Cashback Y Cupones (gpilpagnmpikakpjiokkabbigneigoln)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "1177599b-7524-5ad0-9b31-a51ccb5d5abc",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "llgemlmmcbjgmdgdpbcmhialjodgcmbf",
+        "comment": "Qa Reviewer Ai | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-13 | Version: 1.0.2",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.2\""
+          }
+        ]
+      },
+      {
+        "uuid": "97ed728f-b8bf-5be5-8447-8a223388f1a3",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/llgemlmmcbjgmdgdpbcmhialjodgcmbf",
+        "comment": "Chrome Web Store entry for Qa Reviewer Ai (llgemlmmcbjgmdgdpbcmhialjodgcmbf)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "26625486-cc50-55ed-a5e7-2c22464d6c96",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "eed09963c183788658880e88f701da2c518be9f954fec486d41d374109ee4af0",
+        "comment": "SHA-256 of extension package for Qa Reviewer Ai (llgemlmmcbjgmdgdpbcmhialjodgcmbf)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "ee322d39-aab4-5a41-a8c7-4a8194b5f8a2",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "enljafbaoadpoeefkmgcejpobljndpic",
+        "comment": "Albcode Ticket Writer | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-13 | Version: 1.1.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.1.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "8f229206-b4ce-5397-bc37-e9f5dee2261a",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/enljafbaoadpoeefkmgcejpobljndpic",
+        "comment": "Chrome Web Store entry for Albcode Ticket Writer (enljafbaoadpoeefkmgcejpobljndpic)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "fc09e3af-3bcd-5098-98ea-5e4a12937405",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "4882ef3a9af0c7b862c0ae21ec2213733e15bc173e16162ca0c34691608e558a",
+        "comment": "SHA-256 of extension package for Albcode Ticket Writer (enljafbaoadpoeefkmgcejpobljndpic)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "2cbadbc7-1bd8-58e3-b20f-1f375524e6b4",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "lakmkmlfahljgoffmhbeandoiaklocgj",
+        "comment": "Ethereum Account Explorer | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-13 | Version: 1.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "aae1f364-ec0f-56c5-a491-6381ce396472",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/lakmkmlfahljgoffmhbeandoiaklocgj",
+        "comment": "Chrome Web Store entry for Ethereum Account Explorer (lakmkmlfahljgoffmhbeandoiaklocgj)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "0a735335-1802-5e3a-aabc-375c401e3f8a",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "d5cae72c00e1b5638271382ef55050953caa18d612b981e3fc8497974237f2ce",
+        "comment": "SHA-256 of extension package for Ethereum Account Explorer (lakmkmlfahljgoffmhbeandoiaklocgj)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "98dc05fe-ed34-54a0-aa4c-2da109de0b85",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "inldkoocppadplkanceakejnhlgkpiof",
+        "comment": "Reminder | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-13 | Version: 1.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "01d44514-d399-5acb-986c-ad83026f0fea",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/inldkoocppadplkanceakejnhlgkpiof",
+        "comment": "Chrome Web Store entry for Reminder (inldkoocppadplkanceakejnhlgkpiof)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "f9be5418-0a7f-5fbc-b665-339517dc0923",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "50a07e2cda13c3d2379a839ddf397534c5b4ac23ac26471d17a46346f2bfeb50",
+        "comment": "SHA-256 of extension package for Reminder (inldkoocppadplkanceakejnhlgkpiof)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "53c19e18-9be1-592f-97ab-fd06330196ea",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "hhneckfekhpegclkfhefepcjmcnmnpae",
+        "comment": "Companion Window Always O | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-13 | Version: 3.6",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"3.6\""
+          }
+        ]
+      },
+      {
+        "uuid": "9bb4d30f-7cb7-56e9-a8cf-ebb5066afae9",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/hhneckfekhpegclkfhefepcjmcnmnpae",
+        "comment": "Chrome Web Store entry for Companion Window Always O (hhneckfekhpegclkfhefepcjmcnmnpae)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "26914d10-129b-575f-a4a0-700c319510b6",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "c4a2d05a756e31b4dd62cbbe5418b8b40eb9f8a45926e81fd791240605014607",
+        "comment": "SHA-256 of extension package for Companion Window Always O (hhneckfekhpegclkfhefepcjmcnmnpae)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "e6381863-e876-5979-8e3f-e630960648d1",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "kiiopbeibfdkjflfpadnoffklejbdcmb",
+        "comment": "Rkn4Ik Proxy Manager | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-13 | Version: 2.4.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"2.4.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "17023fb6-457c-53b0-8df3-2adec4a69e66",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/kiiopbeibfdkjflfpadnoffklejbdcmb",
+        "comment": "Chrome Web Store entry for Rkn4Ik Proxy Manager (kiiopbeibfdkjflfpadnoffklejbdcmb)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "35a9d025-1e44-53a7-aee1-ee4590473b05",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "1c5849f7cb5f5a6068a7a49427641c3b4f2317daac56d1d9ad637974ea1a068a",
+        "comment": "SHA-256 of extension package for Rkn4Ik Proxy Manager (kiiopbeibfdkjflfpadnoffklejbdcmb)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "5ce39331-73b4-5ae9-a0f1-e0acbc304717",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "mopjjfkfjnojeabjiccnieenkfbechnj",
+        "comment": "Qa Generator Ai | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-13 | Version: 1.0.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "13ebb418-ca29-5972-951e-95b07cc6d72f",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/mopjjfkfjnojeabjiccnieenkfbechnj",
+        "comment": "Chrome Web Store entry for Qa Generator Ai (mopjjfkfjnojeabjiccnieenkfbechnj)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "e7c07eb8-9518-502c-97a2-86ae86bf1b80",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "1a7cb8e2669bc30e4529abe3158bc35585fe00216718d686f1993d4e5245fdec",
+        "comment": "SHA-256 of extension package for Qa Generator Ai (mopjjfkfjnojeabjiccnieenkfbechnj)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "00c50d18-69bb-5af3-886e-4d5282aff2ee",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "knjjhmiejpfdkoelefpelopnfblnmpid",
+        "comment": "Mairaai Smart Text Assist | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-13 | Version: 1.0.5",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.5\""
+          }
+        ]
+      },
+      {
+        "uuid": "aa97cc06-9e6c-5725-9608-01262f5832fe",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/knjjhmiejpfdkoelefpelopnfblnmpid",
+        "comment": "Chrome Web Store entry for Mairaai Smart Text Assist (knjjhmiejpfdkoelefpelopnfblnmpid)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "6484ed3b-eb61-59eb-a61e-8b7407390a68",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "e986f58395c378ec80d27768e32fea2fbf9cb00db70694e7b040c4cf5c5eb5d5",
+        "comment": "SHA-256 of extension package for Mairaai Smart Text Assist (knjjhmiejpfdkoelefpelopnfblnmpid)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "efce2c5a-6f5e-5fb1-83f3-9290ad9577dd",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "jlbmmanbojngngjinolkpjihooahbcmj",
+        "comment": "Elephnet | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-13 | Version: 0.0.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.0.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "35e88832-3c35-5d37-9984-e593e9ac339f",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/jlbmmanbojngngjinolkpjihooahbcmj",
+        "comment": "Chrome Web Store entry for Elephnet (jlbmmanbojngngjinolkpjihooahbcmj)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "e8ca097d-1a2b-5e4e-a70d-1c8f377cdcb0",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "3d94daddf6c45daebe61de4627774315a9deff37fc0e95b98f2359d69af400da",
+        "comment": "SHA-256 of extension package for Elephnet (jlbmmanbojngngjinolkpjihooahbcmj)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "95effe18-1ebb-52d5-8c84-1d52697c9938",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "afjmadnnbjhiogaflmdobpnelacfjggo",
+        "comment": "Diff The Json | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-13 | Version: 1.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "23a18048-3d42-5285-a515-a2bdb142f9ca",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/afjmadnnbjhiogaflmdobpnelacfjggo",
+        "comment": "Chrome Web Store entry for Diff The Json (afjmadnnbjhiogaflmdobpnelacfjggo)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "7aa16209-7d83-573d-9c39-ba2051b6a212",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "dea69f52ff7e9c4896b6dfc1153575be932a127c3900cf74c791988519db2b35",
+        "comment": "SHA-256 of extension package for Diff The Json (afjmadnnbjhiogaflmdobpnelacfjggo)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "7f4d7982-6251-5a1d-881d-ee2db2167dde",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "gnggpaegibinnlnoklbikmdblcmbgpab",
+        "comment": "WaseelaOS Helper | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-12 | Version: 1.0.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "4e540d3f-25a1-5c68-8f9b-c020ae45bba2",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/gnggpaegibinnlnoklbikmdblcmbgpab",
+        "comment": "Chrome Web Store entry for WaseelaOS Helper (gnggpaegibinnlnoklbikmdblcmbgpab)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "20840610-6b27-5c65-ba19-6b839337012e",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "1100f827d2cc44b49ca91950ba3e66a0592565fa2b7fb939546645465af55190",
+        "comment": "SHA-256 of extension package for WaseelaOS Helper (gnggpaegibinnlnoklbikmdblcmbgpab)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "238f43a2-a145-5f03-9d7e-5d4011442c5b",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "pfpgjekhbmbnloheheiomncepigglifj",
+        "comment": "html2.app Publisher | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-12 | Version: 1.1.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.1.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "68c014f3-d0d1-510a-8400-4a34801a7551",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/pfpgjekhbmbnloheheiomncepigglifj",
+        "comment": "Chrome Web Store entry for html2.app Publisher (pfpgjekhbmbnloheheiomncepigglifj)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "a8a190a1-350f-5d11-b9d0-ec1c8a084803",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "7bd1866e4f7a7eb08a6d4738531c41b230df71c00b5bb77870347abd0a158922",
+        "comment": "SHA-256 of extension package for html2.app Publisher (pfpgjekhbmbnloheheiomncepigglifj)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "bbc5a302-3e73-5fd6-a6c3-436a85ec91e9",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "kieappedgaokoggkgbkpgeabnaajfanb",
+        "comment": "Axiom Memecoin Radar | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-12 | Version: 2.2.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"2.2.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "ead5473a-96d0-558d-9647-b39e5f05932d",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/kieappedgaokoggkgbkpgeabnaajfanb",
+        "comment": "Chrome Web Store entry for Axiom Memecoin Radar (kieappedgaokoggkgbkpgeabnaajfanb)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "53acec55-4a28-581b-b609-254e8e10dd3d",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "de49797efe4f83f54ef65a61dfd1b8dd122f11eab3074bd02388d28f7e8f58f1",
+        "comment": "SHA-256 of extension package for Axiom Memecoin Radar (kieappedgaokoggkgbkpgeabnaajfanb)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "1b673dfe-2803-5395-be1f-ac94bf38f709",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "dijggmgbpceedjnfhebaipgaodhcjdfp",
+        "comment": "\u062f\u0641\u062a\u0631\u060c \u062f\u0633\u062a\u06cc\u0627\u0631 \u06a9\u0644\u0627\u0633 \u0622\u0646\u0644\u0627\u06cc\u0646 | Daftar AI | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-12 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "a9d841b5-8d9d-55d6-8846-da58a4e9d5c6",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/dijggmgbpceedjnfhebaipgaodhcjdfp",
+        "comment": "Chrome Web Store entry for \u062f\u0641\u062a\u0631\u060c \u062f\u0633\u062a\u06cc\u0627\u0631 \u06a9\u0644\u0627\u0633 \u0622\u0646\u0644\u0627\u06cc\u0646 | Daftar AI (dijggmgbpceedjnfhebaipgaodhcjdfp)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "6f047eed-ac53-59c7-a0f8-7f4b932d4bba",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "425cf392c702b5b1da3c5c901171e68a0de89770ce6090945a28f531969e1c26",
+        "comment": "SHA-256 of extension package for \u062f\u0641\u062a\u0631\u060c \u062f\u0633\u062a\u06cc\u0627\u0631 \u06a9\u0644\u0627\u0633 \u0622\u0646\u0644\u0627\u06cc\u0646 | Daftar AI (dijggmgbpceedjnfhebaipgaodhcjdfp)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "08c11fd1-9420-5190-bc7b-bb60f035377b",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "conofcnokbjlhakigoegoojdmigldlpi",
+        "comment": "Open Optimizer | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-12 | Version: 1.3.8",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.3.8\""
+          }
+        ]
+      },
+      {
+        "uuid": "d4cb4c92-3da3-534a-9237-dbfe3d0ae3b1",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/conofcnokbjlhakigoegoojdmigldlpi",
+        "comment": "Chrome Web Store entry for Open Optimizer (conofcnokbjlhakigoegoojdmigldlpi)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "f4c4f33f-9609-52fb-84a9-0cddfee2b90b",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "bd54289baac0650d827cb829fa3816929561278e815aacda9f5be1822d9325f4",
+        "comment": "SHA-256 of extension package for Open Optimizer (conofcnokbjlhakigoegoojdmigldlpi)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "59f6a9cf-5283-564d-acc1-df3e42f37863",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "mokndlkbkhnemhhcahddhdgihgdckbhp",
+        "comment": "AIC \u2014 Page notes | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-12 | Version: 0.13.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.13.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "053c2ced-6483-5362-8474-0544af58c360",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/mokndlkbkhnemhhcahddhdgihgdckbhp",
+        "comment": "Chrome Web Store entry for AIC \u2014 Page notes (mokndlkbkhnemhhcahddhdgihgdckbhp)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "97fe61a5-a082-5fb8-be5a-653f529ec37c",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "e7ec4320aa5a75ec644f27c1f6e2ae024c4812240dda3ceae5cb8f476b5bb21f",
+        "comment": "SHA-256 of extension package for AIC \u2014 Page notes (mokndlkbkhnemhhcahddhdgihgdckbhp)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "663fe98a-d9e1-58a1-be45-3f4d509ec40e",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "oajhdiijmijcmepcflplcfppnibohnij",
+        "comment": "Threadwell | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-12 | Version: 0.4.33",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.4.33\""
+          }
+        ]
+      },
+      {
+        "uuid": "c90d8a2c-b7bc-5cd5-8801-716b58d1d236",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/oajhdiijmijcmepcflplcfppnibohnij",
+        "comment": "Chrome Web Store entry for Threadwell (oajhdiijmijcmepcflplcfppnibohnij)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "cfa27cfb-2a01-54e6-8fb9-f3dfef16558c",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "d2b42831946c19f2b306b3cd464dcaf522f3a86fc44f6f4670b28eac49b9ced0",
+        "comment": "SHA-256 of extension package for Threadwell (oajhdiijmijcmepcflplcfppnibohnij)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "a2143c2d-986a-5568-aaf7-20381eb950cc",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "bjekmfdmllfklfeabneflclojjjfeenj",
+        "comment": "AI Prompt Optimizer | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-12 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "399c7492-2d00-547d-a1b4-fa3581bad6d5",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/bjekmfdmllfklfeabneflclojjjfeenj",
+        "comment": "Chrome Web Store entry for AI Prompt Optimizer (bjekmfdmllfklfeabneflclojjjfeenj)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "f8352317-52f6-5fac-a377-d6d17c956d21",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "0e4bbfceec273d2a480816ce07aa28f08a96645af1c2d60a1f34d1c3ac8b99bc",
+        "comment": "SHA-256 of extension package for AI Prompt Optimizer (bjekmfdmllfklfeabneflclojjjfeenj)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "dcfc9900-103c-5929-88f1-0d6e04f55172",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "callhinhnkihihdgghnbanagjppigclk",
+        "comment": "seeProxy | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-12 | Version: 1.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "ea873f10-9331-5394-b691-34a7a8ce3fc7",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/callhinhnkihihdgghnbanagjppigclk",
+        "comment": "Chrome Web Store entry for seeProxy (callhinhnkihihdgghnbanagjppigclk)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "d3480dbb-d213-545c-8582-79668e61388b",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "75670a89313422171c43d98488d624e61788549eef38e2ed4df1f09a7af0d185",
+        "comment": "SHA-256 of extension package for seeProxy (callhinhnkihihdgghnbanagjppigclk)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "64eb5afa-1396-5f35-855e-a1fc14b7ac65",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "onfcplaekbjonhofnajpdpbpnlhlpknj",
+        "comment": "KiCord | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-12 | Version: 2.1.4",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"2.1.4\""
+          }
+        ]
+      },
+      {
+        "uuid": "af7581d4-961e-58a4-82a9-c3dad2535eff",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/onfcplaekbjonhofnajpdpbpnlhlpknj",
+        "comment": "Chrome Web Store entry for KiCord (onfcplaekbjonhofnajpdpbpnlhlpknj)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "ef933e76-ebf3-51ba-a8c5-ae2b4ca65d2e",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "2bff04a766e22eb363c4110eab6c644b0b789c58c8024ded47b7bdef01f7e017",
+        "comment": "SHA-256 of extension package for KiCord (onfcplaekbjonhofnajpdpbpnlhlpknj)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "f3dc756e-5ef2-56ee-9a16-490b4ca22e8b",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "bdkinhgboklhhimgaellnfnneaikoeje",
+        "comment": "Tyslin \u2014 Trading co-pilot | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-12 | Version: 0.1.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.1.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "4e1dba70-9b7b-5bc4-9fdb-afbde1e40c72",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/bdkinhgboklhhimgaellnfnneaikoeje",
+        "comment": "Chrome Web Store entry for Tyslin \u2014 Trading co-pilot (bdkinhgboklhhimgaellnfnneaikoeje)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "8cc0d1f7-95f9-52d9-9f28-cacc6988fe8a",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "bb22fcc8dd4a6527b698b8a081aabd50d189b5d9f3e19dbb668e91f4c8be0533",
+        "comment": "SHA-256 of extension package for Tyslin \u2014 Trading co-pilot (bdkinhgboklhhimgaellnfnneaikoeje)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "b9ae1d78-0170-580f-9e75-984a18e468d8",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "gfbepnlhpkbgbkcebjnfhgjckibfdfkc",
+        "comment": "FantasyPros: Win your Fantasy League | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-12 | Version: 16.6.8",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"16.6.8\""
+          }
+        ]
+      },
+      {
+        "uuid": "5e574542-9b3e-5df8-9c75-0064172cf81b",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/gfbepnlhpkbgbkcebjnfhgjckibfdfkc",
+        "comment": "Chrome Web Store entry for FantasyPros: Win your Fantasy League (gfbepnlhpkbgbkcebjnfhgjckibfdfkc)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "77d14de6-8eee-5897-9393-1ee24d5c2ab5",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "493cc50f05ad925fc69b78e2bc491aaaf04d9bfe8840b1f83fac5cd1f0c7a01a",
+        "comment": "SHA-256 of extension package for FantasyPros: Win your Fantasy League (gfbepnlhpkbgbkcebjnfhgjckibfdfkc)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "3189a789-04fd-50b4-a852-85080932a8a6",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ikbipdliomodmigodjogcdfcogjcbcjm",
+        "comment": "Bacon May Die Game | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-12 | Version: 1.0.2",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.2\""
+          }
+        ]
+      },
+      {
+        "uuid": "64892b88-a72f-543d-9614-297e97b96fdf",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ikbipdliomodmigodjogcdfcogjcbcjm",
+        "comment": "Chrome Web Store entry for Bacon May Die Game (ikbipdliomodmigodjogcdfcogjcbcjm)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "63b273e4-f45c-5cf1-9712-6e1f42f54d89",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "9719eb56d904318f7c445c0a4962e20ea2b2aaaf01b8160a24f278f1e03e36aa",
+        "comment": "SHA-256 of extension package for Bacon May Die Game (ikbipdliomodmigodjogcdfcogjcbcjm)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "78356d42-e0af-52e2-afb8-1feae5ec41fa",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "fbclfnbgcplgefgaakmdpgaenngcacmn",
+        "comment": "Draftduck | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-12 | Version: 1.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "939f8849-6ab2-570f-9ca4-85f485c3e998",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/fbclfnbgcplgefgaakmdpgaenngcacmn",
+        "comment": "Chrome Web Store entry for Draftduck (fbclfnbgcplgefgaakmdpgaenngcacmn)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "3a407f4b-50f8-5c5e-becc-62950538b9b3",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "a420afc52f1aa82b07eec9356c2609944fd3c0e0e35d5df23ca86b0d86c1129b",
+        "comment": "SHA-256 of extension package for Draftduck (fbclfnbgcplgefgaakmdpgaenngcacmn)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "3419d8ed-29c9-524b-925c-d0e33b023aff",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "hcllkoaadkjbnnkkkiolnighfpjahlln",
+        "comment": "Herz CRM | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-12 | Version: 3.3.4",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"3.3.4\""
+          }
+        ]
+      },
+      {
+        "uuid": "7a2d70f3-f8df-5f38-876f-f84f8d4ac8dc",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/hcllkoaadkjbnnkkkiolnighfpjahlln",
+        "comment": "Chrome Web Store entry for Herz CRM (hcllkoaadkjbnnkkkiolnighfpjahlln)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "88b80b1f-4b77-51ed-9431-b108f7377d46",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "bdb3e915e5fe5ed5ed46339c865c24cc60e2f5f380865c02d6c12c9919ecb5b6",
+        "comment": "SHA-256 of extension package for Herz CRM (hcllkoaadkjbnnkkkiolnighfpjahlln)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "e19c3fdd-be71-5bd1-8b86-0c64223ebcce",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ipgiccaiiaanbhhalibhbolcenagahoj",
+        "comment": "Lowest Hanging Fruit | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-12 | Version: 1.0.7",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.7\""
+          }
+        ]
+      },
+      {
+        "uuid": "1ef02173-f570-55d5-bdf5-b51ba1977b89",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ipgiccaiiaanbhhalibhbolcenagahoj",
+        "comment": "Chrome Web Store entry for Lowest Hanging Fruit (ipgiccaiiaanbhhalibhbolcenagahoj)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "ee8bd4ac-33aa-597a-a379-924485aacc26",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "62c9f430f134b034cc3cf2b515c7bb94292708e9548c9b93483ba066f012b6c5",
+        "comment": "SHA-256 of extension package for Lowest Hanging Fruit (ipgiccaiiaanbhhalibhbolcenagahoj)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "b111b2cd-2c1f-5da1-951b-ea647af942f4",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "dknbnefdghndfmgjfpijohjgpdemcdnk",
+        "comment": "Google Family Credit Analyzer (Flow AI) | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-12 | Version: 2.3.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"2.3.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "04bdd2be-cffb-5307-b677-963e495dd7b2",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/dknbnefdghndfmgjfpijohjgpdemcdnk",
+        "comment": "Chrome Web Store entry for Google Family Credit Analyzer (Flow AI) (dknbnefdghndfmgjfpijohjgpdemcdnk)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "a554b0f5-15e7-50c0-8ab6-c1bbe9ef036a",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "1fe4f55f0236cc4219cf02d6afff03fe44537214518683447e5a6a0156c458d1",
+        "comment": "SHA-256 of extension package for Google Family Credit Analyzer (Flow AI) (dknbnefdghndfmgjfpijohjgpdemcdnk)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
       {
         "uuid": "9705073a-b599-5e67-8926-5ca420ef0bb7",
         "type": "text",
@@ -23253,6 +24771,52 @@
         "to_ids": true,
         "value": "193d92627cc9216e830875eb5a673e68ef3e86455aeb023850c9f4429e255cd4",
         "comment": "SHA-256 of extension package for DexiWallet Extension (bppmmhkocebghjdebekoolaaghhhlakb)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "07e74a6e-1e33-5a1f-8bed-b08fa7bb6fa8",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "kfmpieokgaobpdjpkcmnbipnkekiobkd",
+        "comment": "Geoserp | Source: Store Monitoring | Store: Google Chrome | Added: 2026-11-13 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "333801c6-7ef3-5e31-a4e5-a3c8b0d6ff5c",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/kfmpieokgaobpdjpkcmnbipnkekiobkd",
+        "comment": "Chrome Web Store entry for Geoserp (kfmpieokgaobpdjpkcmnbipnkekiobkd)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "b944705c-f6d9-535f-8fb8-117f247eb878",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "62cf1860b1e720fbf20ff2aec7bf667b7d20cf6dea8d1bd994b2b39334856531",
+        "comment": "SHA-256 of extension package for Geoserp (kfmpieokgaobpdjpkcmnbipnkekiobkd)",
         "distribution": "5",
         "Tag": [
           {
