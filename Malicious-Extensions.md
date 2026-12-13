@@ -1,5 +1,38 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| omolfjehiaoohgcnpejjmclpppcgfndm | Dating мультиаккаунт чаты | Policy Violation | Store Monitoring | 13/12/26 | No | Google Chrome
+| folippbokleojmfjnhpfdjkikcimjpeh | Hgtx Intelligence Starter | Policy Violation | Store Monitoring | 13/12/26 | No | Google Chrome
+| kjphpgbaehghblgmicbdpggnnofpcoof | Qverse Wallet | Policy Violation | Store Monitoring | 13/12/26 | No | Google Chrome
+| gjjbbokbhnbgbpnlghoifcnifiaeedca | Form Bhardoai | Bundling Unwanted Software | Store Monitoring | 13/12/26 | No | Google Chrome
+| paineeakmdggpbkedjcflcackfemfjlb | Bnb Veil Wallet | Policy Violation | Store Monitoring | 13/12/26 | No | Google Chrome
+| gpilpagnmpikakpjiokkabbigneigoln | Qoala Cashback Y Cupones | Policy Violation | Store Monitoring | 13/12/26 | No | Google Chrome
+| llgemlmmcbjgmdgdpbcmhialjodgcmbf | Qa Reviewer Ai | Policy Violation | Store Monitoring | 13/12/26 | No | Google Chrome
+| enljafbaoadpoeefkmgcejpobljndpic | Albcode Ticket Writer | Policy Violation | Store Monitoring | 13/12/26 | No | Google Chrome
+| lakmkmlfahljgoffmhbeandoiaklocgj | Ethereum Account Explorer | Policy Violation | Store Monitoring | 13/12/26 | No | Google Chrome
+| inldkoocppadplkanceakejnhlgkpiof | Reminder | Policy Violation | Store Monitoring | 13/12/26 | No | Google Chrome
+| hhneckfekhpegclkfhefepcjmcnmnpae | Companion Window Always O | Policy Violation | Store Monitoring | 13/12/26 | No | Google Chrome
+| kiiopbeibfdkjflfpadnoffklejbdcmb | Rkn4Ik Proxy Manager | Policy Violation | Store Monitoring | 13/12/26 | No | Google Chrome
+| mopjjfkfjnojeabjiccnieenkfbechnj | Qa Generator Ai | Policy Violation | Store Monitoring | 13/12/26 | No | Google Chrome
+| knjjhmiejpfdkoelefpelopnfblnmpid | Mairaai Smart Text Assist | Policy Violation | Store Monitoring | 13/12/26 | No | Google Chrome
+| jlbmmanbojngngjinolkpjihooahbcmj | Elephnet | Policy Violation | Store Monitoring | 13/12/26 | No | Google Chrome
+| afjmadnnbjhiogaflmdobpnelacfjggo | Diff The Json | Policy Violation | Store Monitoring | 13/12/26 | No | Google Chrome
+| gnggpaegibinnlnoklbikmdblcmbgpab | WaseelaOS Helper | Policy Violation | Store Monitoring | 12/12/26 | No | Google Chrome
+| pfpgjekhbmbnloheheiomncepigglifj | html2.app Publisher | Policy Violation | Store Monitoring | 12/12/26 | No | Google Chrome
+| kieappedgaokoggkgbkpgeabnaajfanb | Axiom Memecoin Radar | Malware | Store Monitoring | 12/12/26 | No | Google Chrome
+| dijggmgbpceedjnfhebaipgaodhcjdfp | دفتر، دستیار کلاس آنلاین \| Daftar AI | Policy Violation | Store Monitoring | 12/12/26 | No | Google Chrome
+| conofcnokbjlhakigoegoojdmigldlpi | Open Optimizer | Policy Violation | Store Monitoring | 12/12/26 | No | Google Chrome
+| mokndlkbkhnemhhcahddhdgihgdckbhp | AIC — Page notes | Policy Violation | Store Monitoring | 12/12/26 | No | Google Chrome
+| oajhdiijmijcmepcflplcfppnibohnij | Threadwell | Policy Violation | Store Monitoring | 12/12/26 | No | Google Chrome
+| bjekmfdmllfklfeabneflclojjjfeenj | AI Prompt Optimizer | Policy Violation | Store Monitoring | 12/12/26 | No | Google Chrome
+| callhinhnkihihdgghnbanagjppigclk | seeProxy | Policy Violation | Store Monitoring | 12/12/26 | No | Google Chrome
+| onfcplaekbjonhofnajpdpbpnlhlpknj | KiCord | Policy Violation | Store Monitoring | 12/12/26 | No | Google Chrome
+| bdkinhgboklhhimgaellnfnneaikoeje | Tyslin — Trading co-pilot | Policy Violation | Store Monitoring | 12/12/26 | No | Google Chrome
+| gfbepnlhpkbgbkcebjnfhgjckibfdfkc | FantasyPros: Win your Fantasy League | Policy Violation | Store Monitoring | 12/12/26 | No | Google Chrome
+| ikbipdliomodmigodjogcdfcogjcbcjm | Bacon May Die Game | Policy Violation | Store Monitoring | 12/12/26 | No | Google Chrome
+| fbclfnbgcplgefgaakmdpgaenngcacmn | Draftduck | Policy Violation | Store Monitoring | 12/12/26 | No | Google Chrome
+| hcllkoaadkjbnnkkkiolnighfpjahlln | Herz CRM | Policy Violation | Store Monitoring | 12/12/26 | No | Google Chrome
+| ipgiccaiiaanbhhalibhbolcenagahoj | Lowest Hanging Fruit | Policy Violation | Store Monitoring | 12/12/26 | No | Google Chrome
+| dknbnefdghndfmgjfpijohjgpdemcdnk | Google Family Credit Analyzer (Flow AI) | Policy Violation | Store Monitoring | 12/12/26 | No | Google Chrome
 | njcjhcjgabajahnfhilnmcgnbflegkbf | Bulk Sender for WhatsApp™ Web | Policy Violation | Store Monitoring | 11/12/26 | No | Google Chrome
 | bobacfhfnpjkgfhgcpcccbjjdembgjea | 地区助手 for ChatGPT | Policy Violation | Store Monitoring | 11/12/26 | No | Google Chrome
 | pjdacbbkjpegfkogoieejajljplngbik | Molio | Policy Violation | Store Monitoring | 11/12/26 | No | Google Chrome
@@ -508,6 +541,7 @@
 | iglbklabgimbpaepdcmmdlhicjjgmjpd | PARACYT Wallet | Policy Violation | Store Monitoring | 14/11/26 | No | Google Chrome
 | kepinnoeepcgmicfkbggeidgehidmgga | XRPCardio Screensaver | Policy Violation | Store Monitoring | 14/11/26 | No | Google Chrome
 | bppmmhkocebghjdebekoolaaghhhlakb | DexiWallet Extension | Malware | Store Monitoring | 14/11/26 | No | Google Chrome
+| kfmpieokgaobpdjpkcmnbipnkekiobkd | Geoserp | Policy Violation | Store Monitoring | 13/11/26 | No | Google Chrome
 | jhollgipbpobkcnldpllmainihodoghf | Modo Oscuro Personal | Bundling Unwanted Software | Store Monitoring | 13/11/26 | No | Google Chrome
 | bflambifdghdbllgjllaaaajaeidcpai | Mis Notas Rápidas | Bundling Unwanted Software | Store Monitoring | 13/11/26 | No | Google Chrome
 | kihjkmgegadoiebmeljfkllenidhlgek | Protector de Huella Digital | Bundling Unwanted Software | Store Monitoring | 13/11/26 | No | Google Chrome
