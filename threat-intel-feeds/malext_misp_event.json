@@ -4,8 +4,8 @@
     "threat_level_id": "2",
     "analysis": "2",
     "distribution": "3",
-    "date": "2026-12-13",
-    "timestamp": "1797160554",
+    "date": "2026-12-14",
+    "timestamp": "1797282753",
     "published": false,
     "uuid": "9e2a5419-1124-5382-a39f-fd4332780413",
     "Orgc": {
@@ -27,6 +27,788 @@
       }
     ],
     "Attribute": [
+      {
+        "uuid": "0fb2043c-4538-5852-aff2-f5055102548b",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "hljhomfklkamcpcpgiohmkkgpndmfhhc",
+        "comment": "EduGPT | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-14 | Version: 2.1.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"2.1.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "fc5765e0-12a4-50c0-a87e-6c5371647a42",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/hljhomfklkamcpcpgiohmkkgpndmfhhc",
+        "comment": "Chrome Web Store entry for EduGPT (hljhomfklkamcpcpgiohmkkgpndmfhhc)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "247da8cd-a07b-5ea1-a2bb-967a0e5c3c89",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "c04edd47db9e6d447238b540a84a52f41bbf472a3e1e19ccd62fdda9b2fedc65",
+        "comment": "SHA-256 of extension package for EduGPT (hljhomfklkamcpcpgiohmkkgpndmfhhc)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "c7374d6a-376d-539c-8d3f-db8e7cfa34fb",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "lmebkffaoapaefjdakoneopgojmgepdm",
+        "comment": "Ads Extractor | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-14 | Version: 1.1.3",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.1.3\""
+          }
+        ]
+      },
+      {
+        "uuid": "b5c9e017-c791-540c-9aed-8053ad83d649",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/lmebkffaoapaefjdakoneopgojmgepdm",
+        "comment": "Chrome Web Store entry for Ads Extractor (lmebkffaoapaefjdakoneopgojmgepdm)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "18e9a414-0a22-5e65-b6fc-01db9b973f3c",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "77a4ca03987ae989ddab4a9201b949bb6be0d98264e1d3e7de3cb527e1c8f73e",
+        "comment": "SHA-256 of extension package for Ads Extractor (lmebkffaoapaefjdakoneopgojmgepdm)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "ae71e567-564e-53db-8895-ad0b1dc14325",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "lhdjgfcebdlmhphhbddcdpaegbnpbmke",
+        "comment": "Places Near Me | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-14 | Version: 1.0.14",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.14\""
+          }
+        ]
+      },
+      {
+        "uuid": "003f1631-15d3-5fca-b516-b85143344d5c",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/lhdjgfcebdlmhphhbddcdpaegbnpbmke",
+        "comment": "Chrome Web Store entry for Places Near Me (lhdjgfcebdlmhphhbddcdpaegbnpbmke)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "b42b1576-dd13-59b4-ac23-1ae1906f2b3f",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "4020e0c4f3dffa107ebbed83e62abcb1e57900c8174ae203ca18384488dadc6a",
+        "comment": "SHA-256 of extension package for Places Near Me (lhdjgfcebdlmhphhbddcdpaegbnpbmke)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "16129a4b-c7e2-59e2-a823-741fc5083547",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ogmghldggkanhflicgmgbijmhlggjmid",
+        "comment": "Instasnatch | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-14 | Version: 1.0.2",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.2\""
+          }
+        ]
+      },
+      {
+        "uuid": "7a63844c-30d5-5fb4-8801-18c91098f81e",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ogmghldggkanhflicgmgbijmhlggjmid",
+        "comment": "Chrome Web Store entry for Instasnatch (ogmghldggkanhflicgmgbijmhlggjmid)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "c4a1d21d-7de3-56d8-b6e2-4c1e53d14298",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "d981c9071b7c04bb93a9a75aaf49c6a893eadbe0b0cb3b12f721e7bf196085b0",
+        "comment": "SHA-256 of extension package for Instasnatch (ogmghldggkanhflicgmgbijmhlggjmid)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "774260df-4303-5949-b501-e13a7fde3ead",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "fcjkojeoepnkkkdiodbcemfhidincoam",
+        "comment": "Freedom VPN - Free Unlimited VPN Proxy for Chrome | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-14 | Version: 1.0.3",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.3\""
+          }
+        ]
+      },
+      {
+        "uuid": "5763ccd8-3adf-556b-9a54-e8e8595f47fc",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/fcjkojeoepnkkkdiodbcemfhidincoam",
+        "comment": "Chrome Web Store entry for Freedom VPN - Free Unlimited VPN Proxy for Chrome (fcjkojeoepnkkkdiodbcemfhidincoam)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "db18d264-da93-54d8-83d3-7701e2d4caf0",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "9d4043e0b1d4fc6126dab57aaf20162ddc0b089b2d297c4386d3b81dc7b603ed",
+        "comment": "SHA-256 of extension package for Freedom VPN - Free Unlimited VPN Proxy for Chrome (fcjkojeoepnkkkdiodbcemfhidincoam)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "4f88ec65-69e8-54f5-bb78-f0509f0bac5c",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "jifhnjbofjdninfllohcefbkdmkjhfbp",
+        "comment": "RepoCheck | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-14 | Version: 1.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "4d470e37-6584-56f2-9445-949c23180be6",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/jifhnjbofjdninfllohcefbkdmkjhfbp",
+        "comment": "Chrome Web Store entry for RepoCheck (jifhnjbofjdninfllohcefbkdmkjhfbp)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "039a514e-d537-5062-beef-d8225f31aa79",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "784726afd3c8b9d3d3d0e3ca070c95c13a71d76c4effd05e61b7217d00740be6",
+        "comment": "SHA-256 of extension package for RepoCheck (jifhnjbofjdninfllohcefbkdmkjhfbp)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "da78daaa-887f-51f9-af6e-8261bf72990a",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "kadgkhlegklkpmmgkhdbkmlninpmfljl",
+        "comment": "HookSnap - Viral Hook Stealer & AI Rewriter | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-14 | Version: 1.0.2",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.2\""
+          }
+        ]
+      },
+      {
+        "uuid": "91d03a0b-ff4b-5dc3-8eef-7a7b060fa908",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/kadgkhlegklkpmmgkhdbkmlninpmfljl",
+        "comment": "Chrome Web Store entry for HookSnap - Viral Hook Stealer & AI Rewriter (kadgkhlegklkpmmgkhdbkmlninpmfljl)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "8bb3d993-aeb0-5222-acc4-c8d53f131ebc",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "cb21fc7098dc6431c931e18beda6c1acc64ac8599a5dc4ffd7fd81e9a0ca153e",
+        "comment": "SHA-256 of extension package for HookSnap - Viral Hook Stealer & AI Rewriter (kadgkhlegklkpmmgkhdbkmlninpmfljl)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "8176d065-e9ce-589a-aba5-abad084edde7",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ofahbbeohpkjajlllhmjjoedejjlkali",
+        "comment": "Smart Link | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-14 | Version: 1.3",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.3\""
+          }
+        ]
+      },
+      {
+        "uuid": "ba845e71-7380-5a13-a9f6-f17672070894",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ofahbbeohpkjajlllhmjjoedejjlkali",
+        "comment": "Chrome Web Store entry for Smart Link (ofahbbeohpkjajlllhmjjoedejjlkali)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "63d79698-05f7-517b-8e59-ac4b6979c011",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "cf8c69b50a677ed1880c758b19056fabbb16086b780e7153dcbc40bb3f519a2f",
+        "comment": "SHA-256 of extension package for Smart Link (ofahbbeohpkjajlllhmjjoedejjlkali)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "96277566-7ade-5742-b9cb-eaa47826647e",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "eidnpnhacfdkeildgdeodipibdpjmcod",
+        "comment": "Cookie Editor Pro | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-14 | Version: 1.0.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "9205bd67-1332-5185-b4be-243ee01ca1ce",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/eidnpnhacfdkeildgdeodipibdpjmcod",
+        "comment": "Chrome Web Store entry for Cookie Editor Pro (eidnpnhacfdkeildgdeodipibdpjmcod)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "fb5122f8-edc3-5296-8daf-54b22f973005",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "0168ca73b1f3e86424cbee2844ecc09e9c38578a4a21f34d4611cf6dbe1bb923",
+        "comment": "SHA-256 of extension package for Cookie Editor Pro (eidnpnhacfdkeildgdeodipibdpjmcod)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "8942a51a-c199-564c-b92c-ced51943ded0",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "pcdckdalocfpkjohponnicekdccejeem",
+        "comment": "Splash Wallet - Secure Crypto, Web3 | Bitcoin & USDT | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-14 | Version: 1.0.3",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.3\""
+          }
+        ]
+      },
+      {
+        "uuid": "16613d4c-9964-56df-ac52-983bfa875d0c",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/pcdckdalocfpkjohponnicekdccejeem",
+        "comment": "Chrome Web Store entry for Splash Wallet - Secure Crypto, Web3 | Bitcoin & USDT (pcdckdalocfpkjohponnicekdccejeem)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "80042735-b500-59f1-a567-63246316bf9d",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "2de599caa8cef551a4a39ad04377d4ce3a421845c149a6c47486838be82388e5",
+        "comment": "SHA-256 of extension package for Splash Wallet - Secure Crypto, Web3 | Bitcoin & USDT (pcdckdalocfpkjohponnicekdccejeem)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "0739e7a6-47c7-553a-b3a8-c64d7761faf3",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "dephgdpcpfgimfoaolmcdcbbcmgleaom",
+        "comment": "QuikVault | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-14 | Version: 2026.4.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"2026.4.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "06aea574-9873-51f8-b6ed-0c52636d4376",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/dephgdpcpfgimfoaolmcdcbbcmgleaom",
+        "comment": "Chrome Web Store entry for QuikVault (dephgdpcpfgimfoaolmcdcbbcmgleaom)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "6291f058-ec4e-59b1-b831-71dc8ab5dba1",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "0feb4a5692d2965b75665569724fb1326cc979fd3bc5772867c76af5b9b4baef",
+        "comment": "SHA-256 of extension package for QuikVault (dephgdpcpfgimfoaolmcdcbbcmgleaom)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "8d6b41c1-ccf5-5352-aa33-607347151585",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ileljpffnmgbebaemealcnfnohbmiooa",
+        "comment": "Vinhomes Smart City Quotes | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-14 | Version: 2.1.2",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"2.1.2\""
+          }
+        ]
+      },
+      {
+        "uuid": "a40c173c-8e29-54f6-8258-1e42789e3b9a",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ileljpffnmgbebaemealcnfnohbmiooa",
+        "comment": "Chrome Web Store entry for Vinhomes Smart City Quotes (ileljpffnmgbebaemealcnfnohbmiooa)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "f624d15f-34db-572b-92f3-5849b5b7344c",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "f82edd39d671880b0004283edccd8b267d4821bd52fd94d413a39b29b5005e14",
+        "comment": "SHA-256 of extension package for Vinhomes Smart City Quotes (ileljpffnmgbebaemealcnfnohbmiooa)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "4f81f1ee-90c9-5772-aa7a-cff6df5fdde2",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "dgacamkeanepffmmephcjpfgnimlioal",
+        "comment": "BlockSquad: Bridge cryptocurrencies | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-14 | Version: 0.0.9",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.0.9\""
+          }
+        ]
+      },
+      {
+        "uuid": "0a018d89-bec1-5b3a-a930-403923d7f1fe",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/dgacamkeanepffmmephcjpfgnimlioal",
+        "comment": "Chrome Web Store entry for BlockSquad: Bridge cryptocurrencies (dgacamkeanepffmmephcjpfgnimlioal)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "52d6e3e9-2795-57a2-9d68-b182be45dc62",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "fc6ac7378113fdd997694d16a1eb9c4b64584bfdf4221b3a4a2fe47bdc6503ad",
+        "comment": "SHA-256 of extension package for BlockSquad: Bridge cryptocurrencies (dgacamkeanepffmmephcjpfgnimlioal)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "9c0d3233-bd3a-5e03-8d74-62f04130f0d5",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ppemoabanhcckhbajkdjicljgcfeandp",
+        "comment": "MyMemory | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-14 | Version: 1.2.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.2.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "c8e5e9cd-ba89-57af-be3e-5b818f0d7d38",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ppemoabanhcckhbajkdjicljgcfeandp",
+        "comment": "Chrome Web Store entry for MyMemory (ppemoabanhcckhbajkdjicljgcfeandp)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "3319b267-fda9-5f60-bf34-3967752b7c50",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "278a0129eaa622903cb08ca2569ac0719380e6b22b7410e29500a250ee632e71",
+        "comment": "SHA-256 of extension package for MyMemory (ppemoabanhcckhbajkdjicljgcfeandp)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "ae712503-bb8d-5f4b-96d1-2601136fd66f",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ifjgklpdmdmddpmdlgobebgidnnddekd",
+        "comment": "\u667a\u7b7e MarkFlow AI \u2014 \u667a\u80fd\u4e66\u7b7e\u6574\u7406\u4e0e\u6807\u7b7e\u68c0\u7d22 | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-14 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "b9355c14-6d2e-563b-9aba-89ef04c7d478",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ifjgklpdmdmddpmdlgobebgidnnddekd",
+        "comment": "Chrome Web Store entry for \u667a\u7b7e MarkFlow AI \u2014 \u667a\u80fd\u4e66\u7b7e\u6574\u7406\u4e0e\u6807\u7b7e\u68c0\u7d22 (ifjgklpdmdmddpmdlgobebgidnnddekd)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "08abfc76-90ea-589c-a69e-1dc2503a5db2",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "70cb7cf5cb62cf99d38b3e4875cb3cb5ec0d3ac16e603919730999cc99d07131",
+        "comment": "SHA-256 of extension package for \u667a\u7b7e MarkFlow AI \u2014 \u667a\u80fd\u4e66\u7b7e\u6574\u7406\u4e0e\u6807\u7b7e\u68c0\u7d22 (ifjgklpdmdmddpmdlgobebgidnnddekd)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "3f8e021a-cc5d-5e9f-9ae5-2870170b42fb",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ennnmmbnhkelfdofcgnmcipcmggeppeh",
+        "comment": "EFSI SEO AEO GEO Checker | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-14 | Version: 0.1.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.1.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "b83df6fc-2c8b-5645-90ca-38fa132a80ba",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ennnmmbnhkelfdofcgnmcipcmggeppeh",
+        "comment": "Chrome Web Store entry for EFSI SEO AEO GEO Checker (ennnmmbnhkelfdofcgnmcipcmggeppeh)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "2fe9e74b-5f3d-5e91-820c-5d5ba3a0b68b",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "ddba3d5c3ced98f53bceef664e3a0f8284ed4e3932dea7c1dad4f57dbcb66540",
+        "comment": "SHA-256 of extension package for EFSI SEO AEO GEO Checker (ennnmmbnhkelfdofcgnmcipcmggeppeh)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "9c859c02-3f34-5a09-ab8e-39aecb5b9f7a",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "nlcfdiahmcppnchhkcmcklleeppdpkni",
+        "comment": "Lumi \u2013 Tr\u1ee3 l\u00fd AI cho tr\u00ecnh duy\u1ec7t | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-14 | Version: 1.0.2",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.2\""
+          }
+        ]
+      },
+      {
+        "uuid": "a4b9fbdb-f17b-53b9-a750-eed26e9cf1e1",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/nlcfdiahmcppnchhkcmcklleeppdpkni",
+        "comment": "Chrome Web Store entry for Lumi \u2013 Tr\u1ee3 l\u00fd AI cho tr\u00ecnh duy\u1ec7t (nlcfdiahmcppnchhkcmcklleeppdpkni)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "8803bf41-2414-5fba-ab33-ddbe57b53f46",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "317f306df8fd57fbc1b8bb9d9042f723bad6c30356eca7e4324def3a33ea9383",
+        "comment": "SHA-256 of extension package for Lumi \u2013 Tr\u1ee3 l\u00fd AI cho tr\u00ecnh duy\u1ec7t (nlcfdiahmcppnchhkcmcklleeppdpkni)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
       {
         "uuid": "26511110-3d73-5149-8b2a-16fa5407a082",
         "type": "text",
