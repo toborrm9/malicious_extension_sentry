@@ -1,5 +1,22 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| hljhomfklkamcpcpgiohmkkgpndmfhhc | EduGPT | Policy Violation | Store Monitoring | 14/12/26 | No | Google Chrome
+| lmebkffaoapaefjdakoneopgojmgepdm | Ads Extractor | Malware | Store Monitoring | 14/12/26 | No | Google Chrome
+| lhdjgfcebdlmhphhbddcdpaegbnpbmke | Places Near Me | Bundling Unwanted Software | Store Monitoring | 14/12/26 | No | Google Chrome
+| ogmghldggkanhflicgmgbijmhlggjmid | Instasnatch | Policy Violation | Store Monitoring | 14/12/26 | No | Google Chrome
+| fcjkojeoepnkkkdiodbcemfhidincoam | Freedom VPN - Free Unlimited VPN Proxy for Chrome | Policy Violation | Store Monitoring | 14/12/26 | No | Google Chrome
+| jifhnjbofjdninfllohcefbkdmkjhfbp | RepoCheck | Policy Violation | Store Monitoring | 14/12/26 | No | Google Chrome
+| kadgkhlegklkpmmgkhdbkmlninpmfljl | HookSnap - Viral Hook Stealer & AI Rewriter | Policy Violation | Store Monitoring | 14/12/26 | No | Google Chrome
+| ofahbbeohpkjajlllhmjjoedejjlkali | Smart Link | Policy Violation | Store Monitoring | 14/12/26 | No | Google Chrome
+| eidnpnhacfdkeildgdeodipibdpjmcod | Cookie Editor Pro | Malware | Store Monitoring | 14/12/26 | No | Google Chrome
+| pcdckdalocfpkjohponnicekdccejeem | Splash Wallet - Secure Crypto, Web3 \| Bitcoin & USDT | Malware | Store Monitoring | 14/12/26 | No | Google Chrome
+| dephgdpcpfgimfoaolmcdcbbcmgleaom | QuikVault | Policy Violation | Store Monitoring | 14/12/26 | No | Google Chrome
+| ileljpffnmgbebaemealcnfnohbmiooa | Vinhomes Smart City Quotes | Policy Violation | Store Monitoring | 14/12/26 | No | Google Chrome
+| dgacamkeanepffmmephcjpfgnimlioal | BlockSquad: Bridge cryptocurrencies | Policy Violation | Store Monitoring | 14/12/26 | No | Google Chrome
+| ppemoabanhcckhbajkdjicljgcfeandp | MyMemory | Policy Violation | Store Monitoring | 14/12/26 | No | Google Chrome
+| ifjgklpdmdmddpmdlgobebgidnnddekd | 智签 MarkFlow AI — 智能书签整理与标签检索 | Policy Violation | Store Monitoring | 14/12/26 | No | Google Chrome
+| ennnmmbnhkelfdofcgnmcipcmggeppeh | EFSI SEO AEO GEO Checker | Policy Violation | Store Monitoring | 14/12/26 | No | Google Chrome
+| nlcfdiahmcppnchhkcmcklleeppdpkni | Lumi – Trợ lý AI cho trình duyệt | Policy Violation | Store Monitoring | 14/12/26 | No | Google Chrome
 | omolfjehiaoohgcnpejjmclpppcgfndm | Dating мультиаккаунт чаты | Policy Violation | Store Monitoring | 13/12/26 | No | Google Chrome
 | folippbokleojmfjnhpfdjkikcimjpeh | Hgtx Intelligence Starter | Policy Violation | Store Monitoring | 13/12/26 | No | Google Chrome
 | kjphpgbaehghblgmicbdpggnnofpcoof | Qverse Wallet | Policy Violation | Store Monitoring | 13/12/26 | No | Google Chrome
