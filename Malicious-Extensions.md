@@ -54,7 +54,7 @@
 | bobacfhfnpjkgfhgcpcccbjjdembgjea | 地区助手 for ChatGPT | Policy Violation | Store Monitoring | 11/12/26 | No | Google Chrome
 | pjdacbbkjpegfkogoieejajljplngbik | Molio | Policy Violation | Store Monitoring | 11/12/26 | No | Google Chrome
 | dcnmokhfahhcmlikajknghaajfhimafo | Lightning | Policy Violation | Store Monitoring | 11/12/26 | No | Google Chrome
-| A | WalletLink | Malware | [www.malwarebytes.com](https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers) | 11/12/26 | No | Sideloaded
+| N/A | WalletLink | Malware | [www.malwarebytes.com](https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers) | 11/12/26 | No | Sideloaded
 | pmlifpmomkgpgmgkmjgmoinnnbofdgml | Verity Email Trust Scorer | Policy Violation | Store Monitoring | 10/12/26 | No | Google Chrome
 | epgbhidgieggpeapbhcokdjijbdpbnme | Encontraproduto HistóRico | Policy Violation | Store Monitoring | 10/12/26 | No | Google Chrome
 | lgnaibfglgaildfeabadmdlhmnaallob | Wingman | Policy Violation | Store Monitoring | 10/12/26 | No | Google Chrome
