@@ -1,5 +1,9 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| pmpklfpmdhjefcdgdajeplahennjhecf | Light QRcode | Policy Violation | Store Monitoring | 16/12/26 | No | Google Chrome
+| kdmbafaocpiefikhjmnpihojglfaiocn | Appkiro Mobile Simulator | Policy Violation | Store Monitoring | 16/12/26 | No | Google Chrome
+| olejimcjikeollilnoncliiobdecmpin | Responsive Viewer — Mobile & Tablet Simulator | Policy Violation | Store Monitoring | 16/12/26 | No | Google Chrome
+| inbffcofkieiomgnjfbmdbfijbopmjed | ভূমি বন্ধু Bd | Policy Violation | Store Monitoring | 16/12/26 | No | Google Chrome
 | lapjacbncdmpkjdekgpidfneljnlhdgg | Ludan Wallet | Malware | Store Monitoring | 16/12/26 | No | Google Chrome
 | hpjpfplhmcepfkkibdmpeilejhcfaobg | Chatshare Cookie | Policy Violation | Store Monitoring | 16/12/26 | No | Google Chrome
 | ldlhdkelgbhelgnlpgmndigdehnlddbb | Etiq Upskill For Chatgpt | Policy Violation | Store Monitoring | 16/12/26 | No | Google Chrome
