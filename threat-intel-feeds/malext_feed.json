@@ -1,12 +1,92 @@
 {
   "feed_name": "malext_ - Community & Automated browser Extensions sentry",
   "feed_version": "1.0",
-  "generated": "2026-12-14T21:36:15Z",
+  "generated": "2026-12-16T14:15:20Z",
   "source": "https://github.com/toborrm9/malicious_extension_sentry",
   "dashboard": "https://malext.toborrm.com",
   "license": "TLP:CLEAR",
-  "total_indicators": 9045,
+  "total_indicators": 9052,
   "indicators": [
+    {
+      "extension_id": "lapjacbncdmpkjdekgpidfneljnlhdgg",
+      "name": "Ludan Wallet",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-16",
+      "store_url": "https://chromewebstore.google.com/detail/lapjacbncdmpkjdekgpidfneljnlhdgg",
+      "sha256": "3d4357edfbce0517856bbebe829ca5571a36f22a869dbda3bc317bbf7568ac93",
+      "version": "1.8"
+    },
+    {
+      "extension_id": "hpjpfplhmcepfkkibdmpeilejhcfaobg",
+      "name": "Chatshare Cookie",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-16",
+      "store_url": "https://chromewebstore.google.com/detail/hpjpfplhmcepfkkibdmpeilejhcfaobg",
+      "sha256": "df6018467f3db8a6a92cd439ec4cb4520aa31e229b1c565347aa4d40c6237e09",
+      "version": "1.3"
+    },
+    {
+      "extension_id": "ldlhdkelgbhelgnlpgmndigdehnlddbb",
+      "name": "Etiq Upskill For Chatgpt",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-16",
+      "store_url": "https://chromewebstore.google.com/detail/ldlhdkelgbhelgnlpgmndigdehnlddbb",
+      "sha256": "8f4373df1af97a35758f3d14436314840737872b72d1f5ea97a59fcfd5dccd8e",
+      "version": "0.0.1"
+    },
+    {
+      "extension_id": "hhkdcjjompolcbmafakmjmdgpkgpnpec",
+      "name": "Unicopyhelper",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-16",
+      "store_url": "https://chromewebstore.google.com/detail/hhkdcjjompolcbmafakmjmdgpkgpnpec",
+      "sha256": "59fe041d7aa068571c5da772e655ed965c79ec44a42a085b33317eb745e8502c",
+      "version": "1.2.15"
+    },
+    {
+      "extension_id": "aebichdhhenjhncijblicpjjjdanlmlg",
+      "name": "Qhai Login",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-16",
+      "store_url": "https://chromewebstore.google.com/detail/aebichdhhenjhncijblicpjjjdanlmlg",
+      "sha256": "e48897eb15252871c430ff27f43cd922c01a7e390a36b4c54cbfb36d4ea990e6",
+      "version": "1.0.3"
+    },
+    {
+      "extension_id": "knffkbcdgmlbnpcmaeehgoiekfodofkp",
+      "name": "Courier Bot",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-16",
+      "store_url": "https://chromewebstore.google.com/detail/knffkbcdgmlbnpcmaeehgoiekfodofkp",
+      "sha256": "59385261ce99e3c9adc339404bd1bc3659caf0b5c88014ff4af34a8acfecbae1",
+      "version": "0.1.3"
+    },
+    {
+      "extension_id": "bdjaokhbfbnhbbhlpflhgopmihijlmmn",
+      "name": "Pools Markets",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-16",
+      "store_url": "https://chromewebstore.google.com/detail/bdjaokhbfbnhbbhlpflhgopmihijlmmn",
+      "sha256": "a800c18ce1e2513631ae117c59b50601ec46b317c5348f9ed9bd909efd2de4f6",
+      "version": "0.1.14"
+    },
+    {
+      "extension_id": "jbbbihekbjmjkciailegmcjkdkaaapmm",
+      "name": "Hushcross",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-16",
+      "store_url": "https://chromewebstore.google.com/detail/jbbbihekbjmjkciailegmcjkdkaaapmm",
+      "sha256": "37f11831bc3305588a50e7c9c468d0bb9119eca4bfdccb80002cb36822a836fe",
+      "version": "0.1.1"
+    },
     {
       "extension_id": "hljhomfklkamcpcpgiohmkkgpndmfhhc",
       "name": "EduGPT",
@@ -83296,16 +83376,6 @@
       "store_url": "https://chromewebstore.google.com/detail/cahdpfhnokmnnjhoaoliabdbcbbokmgc",
       "sha256": "",
       "version": ""
-    },
-    {
-      "extension_id": "bjehnpiidogpaocjjfhnopdjcahigggm",
-      "name": "Fantastic Bookmark",
-      "source": "https://www.koi.ai/blog/darkspectre-unmasking-the-threat-actor-behind-7-8-million-infected-browsers",
-      "store": "Google Chrome",
-      "insert_date": "2026-02-10",
-      "store_url": "https://chromewebstore.google.com/detail/bjehnpiidogpaocjjfhnopdjcahigggm",
-      "sha256": "cea3524a92f8daa2fa612cc1f809c91458ced4befba1dc7447aa71059498064b",
-      "version": "5.11.2"
     },
     {
       "extension_id": "bhoebgegnjoehioianjnjakeeggajanb",
