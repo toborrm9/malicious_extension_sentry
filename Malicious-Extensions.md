@@ -1,5 +1,13 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| lapjacbncdmpkjdekgpidfneljnlhdgg | Ludan Wallet | Malware | Store Monitoring | 16/12/26 | No | Google Chrome
+| hpjpfplhmcepfkkibdmpeilejhcfaobg | Chatshare Cookie | Policy Violation | Store Monitoring | 16/12/26 | No | Google Chrome
+| ldlhdkelgbhelgnlpgmndigdehnlddbb | Etiq Upskill For Chatgpt | Policy Violation | Store Monitoring | 16/12/26 | No | Google Chrome
+| hhkdcjjompolcbmafakmjmdgpkgpnpec | Unicopyhelper | Policy Violation | Store Monitoring | 16/12/26 | No | Google Chrome
+| aebichdhhenjhncijblicpjjjdanlmlg | Qhai Login | Policy Violation | Store Monitoring | 16/12/26 | No | Google Chrome
+| knffkbcdgmlbnpcmaeehgoiekfodofkp | Courier Bot | Policy Violation | Store Monitoring | 16/12/26 | No | Google Chrome
+| bdjaokhbfbnhbbhlpflhgopmihijlmmn | Pools Markets | Policy Violation | Store Monitoring | 16/12/26 | No | Google Chrome
+| jbbbihekbjmjkciailegmcjkdkaaapmm | Hushcross | Policy Violation | Store Monitoring | 16/12/26 | No | Google Chrome
 | hljhomfklkamcpcpgiohmkkgpndmfhhc | EduGPT | Policy Violation | Store Monitoring | 14/12/26 | No | Google Chrome
 | lmebkffaoapaefjdakoneopgojmgepdm | Ads Extractor | Malware | Store Monitoring | 14/12/26 | No | Google Chrome
 | lhdjgfcebdlmhphhbddcdpaegbnpbmke | Places Near Me | Bundling Unwanted Software | Store Monitoring | 14/12/26 | No | Google Chrome
@@ -8329,7 +8337,6 @@
 | cfmfokegjjljmdcdpnmlfajlddngkoah | 潮汐 - 极简番茄钟与白噪音 | Malware | [www.koi.ai](https://www.koi.ai/blog/darkspectre-unmasking-the-threat-actor-behind-7-8-million-infected-browsers) | 10/02/26 | No | Microsoft Edge
 | cfgiodgnkinmacjkgjgdejeciohojglp | Webvideo FullScreen | Removal reason Unknown | [www.koi.ai](https://www.koi.ai/blog/darkspectre-unmasking-the-threat-actor-behind-7-8-million-infected-browsers) | 10/02/26 | No | Google Chrome
 | cahdpfhnokmnnjhoaoliabdbcbbokmgc | Bing Rewards Assistant | Removal reason Unknown | [www.koi.ai](https://www.koi.ai/blog/darkspectre-unmasking-the-threat-actor-behind-7-8-million-infected-browsers) | 10/02/26 | No | Google Chrome
-| bjehnpiidogpaocjjfhnopdjcahigggm | Fantastic Bookmark | In store but Suspicious | [www.koi.ai](https://www.koi.ai/blog/darkspectre-unmasking-the-threat-actor-behind-7-8-million-infected-browsers) | 10/02/26 | No | Google Chrome
 | bhoebgegnjoehioianjnjakeeggajanb | 百度药丸 Baidu Capsule | Malware | [www.koi.ai](https://www.koi.ai/blog/darkspectre-unmasking-the-threat-actor-behind-7-8-million-infected-browsers) | 10/02/26 | No | Microsoft Edge
 | bgkdocoihppjkdfaghndpjlfoehjcmka | Pkaaa New Tab | Potentially Unwanted Software | [www.koi.ai](https://www.koi.ai/blog/darkspectre-unmasking-the-threat-actor-behind-7-8-million-infected-browsers) | 10/02/26 | Yes | Google Chrome
 | bajoeadpdidoahbhphmhejmbdmgnbdci | YUYI-NewTab | In store but Suspicious | [www.koi.ai](https://www.koi.ai/blog/darkspectre-unmasking-the-threat-actor-behind-7-8-million-infected-browsers) | 10/02/26 | No | Google Chrome
