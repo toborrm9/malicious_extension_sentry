@@ -5,7 +5,7 @@
     "analysis": "2",
     "distribution": "3",
     "date": "2026-12-16",
-    "timestamp": "1797430522",
+    "timestamp": "1797444124",
     "published": false,
     "uuid": "9e2a5419-1124-5382-a39f-fd4332780413",
     "Orgc": {
@@ -27,6 +27,173 @@
       }
     ],
     "Attribute": [
+      {
+        "uuid": "4f191d68-ab52-50e1-8fd0-f8368bd5b33b",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "pmpklfpmdhjefcdgdajeplahennjhecf",
+        "comment": "Light QRcode | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-16 | Version: 2.6",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"2.6\""
+          }
+        ]
+      },
+      {
+        "uuid": "253388cc-3a47-5880-8a83-2c04889fa697",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/pmpklfpmdhjefcdgdajeplahennjhecf",
+        "comment": "Chrome Web Store entry for Light QRcode (pmpklfpmdhjefcdgdajeplahennjhecf)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "4e65b886-d76f-5c10-9afd-41e29f237db7",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "8ef9373244c8b8e18913680d9411dd57591d8af87b3903ee30a4dbf7c4978e79",
+        "comment": "SHA-256 of extension package for Light QRcode (pmpklfpmdhjefcdgdajeplahennjhecf)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "f818cb02-285a-5fd3-81a7-258588673166",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "kdmbafaocpiefikhjmnpihojglfaiocn",
+        "comment": "Appkiro Mobile Simulator | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-16 | Version: 26.12.14",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"26.12.14\""
+          }
+        ]
+      },
+      {
+        "uuid": "fbcd6554-8acf-5172-81a4-a4bc914141e7",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/kdmbafaocpiefikhjmnpihojglfaiocn",
+        "comment": "Chrome Web Store entry for Appkiro Mobile Simulator (kdmbafaocpiefikhjmnpihojglfaiocn)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "05d0055b-b4eb-5b0e-97de-bb3246d22bb2",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "d97cb3e042d455c794165cfd6aec9947e8927c92450e5512d52b4b383fdbb467",
+        "comment": "SHA-256 of extension package for Appkiro Mobile Simulator (kdmbafaocpiefikhjmnpihojglfaiocn)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "d542d5d1-1da2-5bc1-8fc5-fab96618662e",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "olejimcjikeollilnoncliiobdecmpin",
+        "comment": "Responsive Viewer \u2014 Mobile & Tablet Simulator | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-16 | Version: 1.0.3",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.3\""
+          }
+        ]
+      },
+      {
+        "uuid": "7f6c039d-2580-527c-ab56-f66bbe15dc15",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/olejimcjikeollilnoncliiobdecmpin",
+        "comment": "Chrome Web Store entry for Responsive Viewer \u2014 Mobile & Tablet Simulator (olejimcjikeollilnoncliiobdecmpin)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "8724041a-4a1d-5fb4-a699-cd50e7095762",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "de1ef425f3bafcb36bc9cd30563758a6e98a710a4067da135826709f10da346f",
+        "comment": "SHA-256 of extension package for Responsive Viewer \u2014 Mobile & Tablet Simulator (olejimcjikeollilnoncliiobdecmpin)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "67b43fad-2276-5d3f-90c9-95f7a9e70308",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "inbffcofkieiomgnjfbmdbfijbopmjed",
+        "comment": "\u09ad\u09c2\u09ae\u09bf \u09ac\u09a8\u09cd\u09a7\u09c1 Bd | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-16",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          }
+        ]
+      },
+      {
+        "uuid": "e258b981-e87d-5aae-8d45-d34f76a97ae9",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/inbffcofkieiomgnjfbmdbfijbopmjed",
+        "comment": "Chrome Web Store entry for \u09ad\u09c2\u09ae\u09bf \u09ac\u09a8\u09cd\u09a7\u09c1 Bd (inbffcofkieiomgnjfbmdbfijbopmjed)",
+        "distribution": "5"
+      },
       {
         "uuid": "c571d833-3a19-58ce-a200-e1ed16764496",
         "type": "text",
