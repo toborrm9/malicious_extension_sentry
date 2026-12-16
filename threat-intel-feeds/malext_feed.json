@@ -1,12 +1,52 @@
 {
   "feed_name": "malext_ - Community & Automated browser Extensions sentry",
   "feed_version": "1.0",
-  "generated": "2026-12-16T14:15:20Z",
+  "generated": "2026-12-16T18:02:02Z",
   "source": "https://github.com/toborrm9/malicious_extension_sentry",
   "dashboard": "https://malext.toborrm.com",
   "license": "TLP:CLEAR",
-  "total_indicators": 9052,
+  "total_indicators": 9056,
   "indicators": [
+    {
+      "extension_id": "pmpklfpmdhjefcdgdajeplahennjhecf",
+      "name": "Light QRcode",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-16",
+      "store_url": "https://chromewebstore.google.com/detail/pmpklfpmdhjefcdgdajeplahennjhecf",
+      "sha256": "8ef9373244c8b8e18913680d9411dd57591d8af87b3903ee30a4dbf7c4978e79",
+      "version": "2.6"
+    },
+    {
+      "extension_id": "kdmbafaocpiefikhjmnpihojglfaiocn",
+      "name": "Appkiro Mobile Simulator",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-16",
+      "store_url": "https://chromewebstore.google.com/detail/kdmbafaocpiefikhjmnpihojglfaiocn",
+      "sha256": "d97cb3e042d455c794165cfd6aec9947e8927c92450e5512d52b4b383fdbb467",
+      "version": "26.12.14"
+    },
+    {
+      "extension_id": "olejimcjikeollilnoncliiobdecmpin",
+      "name": "Responsive Viewer \u2014 Mobile & Tablet Simulator",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-16",
+      "store_url": "https://chromewebstore.google.com/detail/olejimcjikeollilnoncliiobdecmpin",
+      "sha256": "de1ef425f3bafcb36bc9cd30563758a6e98a710a4067da135826709f10da346f",
+      "version": "1.0.3"
+    },
+    {
+      "extension_id": "inbffcofkieiomgnjfbmdbfijbopmjed",
+      "name": "\u09ad\u09c2\u09ae\u09bf \u09ac\u09a8\u09cd\u09a7\u09c1 Bd",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-16",
+      "store_url": "https://chromewebstore.google.com/detail/inbffcofkieiomgnjfbmdbfijbopmjed",
+      "sha256": "",
+      "version": ""
+    },
     {
       "extension_id": "lapjacbncdmpkjdekgpidfneljnlhdgg",
       "name": "Ludan Wallet",
