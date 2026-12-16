@@ -4,8 +4,8 @@
     "threat_level_id": "2",
     "analysis": "2",
     "distribution": "3",
-    "date": "2026-12-14",
-    "timestamp": "1797284177",
+    "date": "2026-12-16",
+    "timestamp": "1797430522",
     "published": false,
     "uuid": "9e2a5419-1124-5382-a39f-fd4332780413",
     "Orgc": {
@@ -27,6 +27,374 @@
       }
     ],
     "Attribute": [
+      {
+        "uuid": "c571d833-3a19-58ce-a200-e1ed16764496",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "lapjacbncdmpkjdekgpidfneljnlhdgg",
+        "comment": "Ludan Wallet | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-16 | Version: 1.8",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.8\""
+          }
+        ]
+      },
+      {
+        "uuid": "6b9dd112-05f6-5416-b2f6-5f3a572ff77c",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/lapjacbncdmpkjdekgpidfneljnlhdgg",
+        "comment": "Chrome Web Store entry for Ludan Wallet (lapjacbncdmpkjdekgpidfneljnlhdgg)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "c21dac63-839b-5222-9d36-97627781b1e6",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "3d4357edfbce0517856bbebe829ca5571a36f22a869dbda3bc317bbf7568ac93",
+        "comment": "SHA-256 of extension package for Ludan Wallet (lapjacbncdmpkjdekgpidfneljnlhdgg)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "719883bc-3e08-5e66-a624-3b42c888ba05",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "hpjpfplhmcepfkkibdmpeilejhcfaobg",
+        "comment": "Chatshare Cookie | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-16 | Version: 1.3",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.3\""
+          }
+        ]
+      },
+      {
+        "uuid": "1049a882-72f0-5135-815e-0c64fe000c8e",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/hpjpfplhmcepfkkibdmpeilejhcfaobg",
+        "comment": "Chrome Web Store entry for Chatshare Cookie (hpjpfplhmcepfkkibdmpeilejhcfaobg)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "0c9661c0-3b3e-51f8-b8b8-06787d6079ff",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "df6018467f3db8a6a92cd439ec4cb4520aa31e229b1c565347aa4d40c6237e09",
+        "comment": "SHA-256 of extension package for Chatshare Cookie (hpjpfplhmcepfkkibdmpeilejhcfaobg)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "2c5e4f17-4851-587f-b30e-ef2159ff2ac4",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ldlhdkelgbhelgnlpgmndigdehnlddbb",
+        "comment": "Etiq Upskill For Chatgpt | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-16 | Version: 0.0.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.0.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "969f3e6f-b5be-53de-91a3-f7405e3d9a9d",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ldlhdkelgbhelgnlpgmndigdehnlddbb",
+        "comment": "Chrome Web Store entry for Etiq Upskill For Chatgpt (ldlhdkelgbhelgnlpgmndigdehnlddbb)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "aa9654d2-4298-5dc9-bcdf-941bad4b3a5c",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "8f4373df1af97a35758f3d14436314840737872b72d1f5ea97a59fcfd5dccd8e",
+        "comment": "SHA-256 of extension package for Etiq Upskill For Chatgpt (ldlhdkelgbhelgnlpgmndigdehnlddbb)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "e4305ba8-7a6a-5bcd-a232-3d48b5019358",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "hhkdcjjompolcbmafakmjmdgpkgpnpec",
+        "comment": "Unicopyhelper | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-16 | Version: 1.2.15",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.2.15\""
+          }
+        ]
+      },
+      {
+        "uuid": "d9a2f041-72a2-580e-a98c-c64efc9adc6b",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/hhkdcjjompolcbmafakmjmdgpkgpnpec",
+        "comment": "Chrome Web Store entry for Unicopyhelper (hhkdcjjompolcbmafakmjmdgpkgpnpec)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "74180b00-1232-5f43-8620-b9400852babb",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "59fe041d7aa068571c5da772e655ed965c79ec44a42a085b33317eb745e8502c",
+        "comment": "SHA-256 of extension package for Unicopyhelper (hhkdcjjompolcbmafakmjmdgpkgpnpec)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "36502ee4-2948-5e18-b469-20e7f09d19bf",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "aebichdhhenjhncijblicpjjjdanlmlg",
+        "comment": "Qhai Login | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-16 | Version: 1.0.3",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.3\""
+          }
+        ]
+      },
+      {
+        "uuid": "df06e655-b03f-5e5c-9f07-6805f95902ef",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/aebichdhhenjhncijblicpjjjdanlmlg",
+        "comment": "Chrome Web Store entry for Qhai Login (aebichdhhenjhncijblicpjjjdanlmlg)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "f3219853-6e2d-5926-a714-daa9cee5ddd7",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "e48897eb15252871c430ff27f43cd922c01a7e390a36b4c54cbfb36d4ea990e6",
+        "comment": "SHA-256 of extension package for Qhai Login (aebichdhhenjhncijblicpjjjdanlmlg)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "89807544-679a-5294-8476-9338eaa9abde",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "knffkbcdgmlbnpcmaeehgoiekfodofkp",
+        "comment": "Courier Bot | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-16 | Version: 0.1.3",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.1.3\""
+          }
+        ]
+      },
+      {
+        "uuid": "c763b902-a366-50f6-bc0f-12f1a2fd418c",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/knffkbcdgmlbnpcmaeehgoiekfodofkp",
+        "comment": "Chrome Web Store entry for Courier Bot (knffkbcdgmlbnpcmaeehgoiekfodofkp)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "f268fe70-f363-5d0f-82f3-20144ac0fd97",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "59385261ce99e3c9adc339404bd1bc3659caf0b5c88014ff4af34a8acfecbae1",
+        "comment": "SHA-256 of extension package for Courier Bot (knffkbcdgmlbnpcmaeehgoiekfodofkp)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "39ef1e4b-c9e6-51a8-99f9-4404afd0c30f",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "bdjaokhbfbnhbbhlpflhgopmihijlmmn",
+        "comment": "Pools Markets | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-16 | Version: 0.1.14",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.1.14\""
+          }
+        ]
+      },
+      {
+        "uuid": "d27568a8-15bd-5fc2-af06-36f552efa479",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/bdjaokhbfbnhbbhlpflhgopmihijlmmn",
+        "comment": "Chrome Web Store entry for Pools Markets (bdjaokhbfbnhbbhlpflhgopmihijlmmn)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "de525ca4-9ef2-55a9-aeb2-4c7ff70d6399",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "a800c18ce1e2513631ae117c59b50601ec46b317c5348f9ed9bd909efd2de4f6",
+        "comment": "SHA-256 of extension package for Pools Markets (bdjaokhbfbnhbbhlpflhgopmihijlmmn)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "32b8f263-3a48-57df-89fb-e97a03037688",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "jbbbihekbjmjkciailegmcjkdkaaapmm",
+        "comment": "Hushcross | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-16 | Version: 0.1.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.1.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "873d6366-315a-5416-8599-b996efef20f2",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/jbbbihekbjmjkciailegmcjkdkaaapmm",
+        "comment": "Chrome Web Store entry for Hushcross (jbbbihekbjmjkciailegmcjkdkaaapmm)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "f77772d6-f542-5f40-b93b-3f2af9e7abfc",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "37f11831bc3305588a50e7c9c468d0bb9119eca4bfdccb80002cb36822a836fe",
+        "comment": "SHA-256 of extension package for Hushcross (jbbbihekbjmjkciailegmcjkdkaaapmm)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
       {
         "uuid": "0fb2043c-4538-5852-aff2-f5055102548b",
         "type": "text",
@@ -361741,52 +362109,6 @@
         "value": "https://chromewebstore.google.com/detail/cahdpfhnokmnnjhoaoliabdbcbbokmgc",
         "comment": "Chrome Web Store entry for Bing Rewards Assistant (cahdpfhnokmnnjhoaoliabdbcbbokmgc)",
         "distribution": "5"
-      },
-      {
-        "uuid": "180d9c49-ec89-557f-aaab-50aad98ca59a",
-        "type": "text",
-        "category": "Other",
-        "to_ids": false,
-        "value": "bjehnpiidogpaocjjfhnopdjcahigggm",
-        "comment": "Fantastic Bookmark | Source: https://www.koi.ai/blog/darkspectre-unmasking-the-threat-actor-behind-7-8-million-infected-browsers | Store: Google Chrome | Added: 2026-02-10 | Version: 5.11.2",
-        "distribution": "5",
-        "Tag": [
-          {
-            "name": "malware:category=\"browser-extension\""
-          },
-          {
-            "name": "malext:source=\"https://www.koi.ai/blog/darkspectre-unmasking-the-threat-actor-behind-7-8-million-infected-browsers\""
-          },
-          {
-            "name": "malext:store=\"Google Chrome\""
-          },
-          {
-            "name": "malext:version=\"5.11.2\""
-          }
-        ]
-      },
-      {
-        "uuid": "8f426de9-a209-52b5-b227-fff490b49ea7",
-        "type": "url",
-        "category": "External analysis",
-        "to_ids": false,
-        "value": "https://chromewebstore.google.com/detail/bjehnpiidogpaocjjfhnopdjcahigggm",
-        "comment": "Chrome Web Store entry for Fantastic Bookmark (bjehnpiidogpaocjjfhnopdjcahigggm)",
-        "distribution": "5"
-      },
-      {
-        "uuid": "a61f0346-ddee-56e8-8c3c-008b2e6b07a1",
-        "type": "sha256",
-        "category": "Payload delivery",
-        "to_ids": true,
-        "value": "cea3524a92f8daa2fa612cc1f809c91458ced4befba1dc7447aa71059498064b",
-        "comment": "SHA-256 of extension package for Fantastic Bookmark (bjehnpiidogpaocjjfhnopdjcahigggm)",
-        "distribution": "5",
-        "Tag": [
-          {
-            "name": "malware:category=\"browser-extension\""
-          }
-        ]
       },
       {
         "uuid": "a392ea4b-a0a0-575e-b975-d7d514ee5d2e",
