@@ -1,5 +1,22 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| jlhffbhpefgmkmoigcfhednfnapickgo | RapidRead: Speed Reader & Focus Mode | Bundling Unwanted Software | Store Monitoring | 17/12/26 | No | Google Chrome
+| kgfcbfdggoojidflnhiifnllmgfpgnhe | ایران داب دوبله یوتیوب و | Malware | Store Monitoring | 17/12/26 | No | Google Chrome
+| kahlkdnhgpfgoibfcafhddmickpikolo | Notes for Chrome | Policy Violation | Store Monitoring | 17/12/26 | No | Google Chrome
+| knbioabcchimhfldmpmacnepocgjejgf | Thumbs Up | Bundling Unwanted Software | Store Monitoring | 17/12/26 | No | Google Chrome
+| jhoehpoefpjpbjeealceeooameppdkga | Pekka - 3D Tank Diorama | Bundling Unwanted Software | Store Monitoring | 17/12/26 | No | Google Chrome
+| cihiacbncjamggjfhokaldlfbnolojbd | 1XBET 한국 - 최신 1XBET 2022에 대한 링크 | Policy Violation | Store Monitoring | 17/12/26 | No | Google Chrome
+| pgjcdgngcbnmofbooeblengedhnngncc | intoDNS Quick Inspector | Bundling Unwanted Software | Store Monitoring | 17/12/26 | No | Google Chrome
+| hblchaccnmklmiakcedellginmmifmma | ColdCаrd Price Viewer Pro | Malware | Store Monitoring | 17/12/26 | No | Google Chrome
+| ableoohaoekadelodjbcngdlkakkmkab | Trust Price Crypto & Bitcoin | Malware | Store Monitoring | 17/12/26 | No | Google Chrome
+| ikobipdkkhgcmokklmafpklgffkniima | The Quiz Solver | Malware | Store Monitoring | 17/12/26 | No | Google Chrome
+| amfkjkkmmmefdhndgefeeeeaoiajbmea | CMG Hacks | Bundling Unwanted Software | Store Monitoring | 17/12/26 | No | Google Chrome
+| cccpmcjkcpfhgaiacknlmedkbfccdmck | Jokify | Policy Violation | Store Monitoring | 17/12/26 | No | Google Chrome
+| oboljkldkkcjgpldfhaddnfhkjffkbof | Random Team Generator Saver | Bundling Unwanted Software | Store Monitoring | 17/12/26 | No | Google Chrome
+| nneanjednflmonpcmembdbhloghbbjhe | Stopclock | Bundling Unwanted Software | Store Monitoring | 17/12/26 | No | Google Chrome
+| apnobjjcdijagdidgbhkedcoalpipdck | Puente SIGN devpronotario | Policy Violation | Store Monitoring | 17/12/26 | No | Google Chrome
+| pldiabmflonkkgojjhacdblhemcpfggh | Link Price Viewer \| LINK ticker | Malware | Store Monitoring | 17/12/26 | No | Google Chrome
+| gcapcgcninfkjabkmcmbnlmgfmgjpkkd | Live Earth Satellite | Search Hijacking |  | 16/12/26 | No | Google Chrome
 | pmpklfpmdhjefcdgdajeplahennjhecf | Light QRcode | Policy Violation | Store Monitoring | 16/12/26 | No | Google Chrome
 | kdmbafaocpiefikhjmnpihojglfaiocn | Appkiro Mobile Simulator | Policy Violation | Store Monitoring | 16/12/26 | No | Google Chrome
 | olejimcjikeollilnoncliiobdecmpin | Responsive Viewer — Mobile & Tablet Simulator | Policy Violation | Store Monitoring | 16/12/26 | No | Google Chrome
