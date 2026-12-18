@@ -1,12 +1,52 @@
 {
   "feed_name": "malext_ - Community & Automated browser Extensions sentry",
   "feed_version": "1.0",
-  "generated": "2026-12-18T09:11:55Z",
+  "generated": "2026-12-18T21:04:19Z",
   "source": "https://github.com/toborrm9/malicious_extension_sentry",
   "dashboard": "https://malext.toborrm.com",
   "license": "TLP:CLEAR",
-  "total_indicators": 9098,
+  "total_indicators": 9102,
   "indicators": [
+    {
+      "extension_id": "jebcodjolkpffpgmkpnlnjhkjdpobnha",
+      "name": "TubeAdFree: Auto Skip & Block Ads for YouTube",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-18",
+      "store_url": "https://chromewebstore.google.com/detail/jebcodjolkpffpgmkpnlnjhkjdpobnha",
+      "sha256": "886f11c4d4d7e8d5e1669a711716fbe6c81986f2c603f436598a0e54c8e24fdd",
+      "version": "2.5.16.0"
+    },
+    {
+      "extension_id": "plbbhamdiehmcpdchhibdhdambcbkfan",
+      "name": "TrendWrapper - Keyword Generator - Keywordtalk",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-18",
+      "store_url": "https://chromewebstore.google.com/detail/plbbhamdiehmcpdchhibdhdambcbkfan",
+      "sha256": "b27b3bd2cb083a7a4d5bbe6e72fe24ce728b5a3b036e3c6738d8ada867b6c48f",
+      "version": "1.2"
+    },
+    {
+      "extension_id": "delnfaddfehffgbdgbhkikddflbnnfen",
+      "name": "Rust+ Helper",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-18",
+      "store_url": "https://chromewebstore.google.com/detail/delnfaddfehffgbdgbhkikddflbnnfen",
+      "sha256": "18f0e0a105ebae9c72a534dfc773e1c858b50cb6fb7355db87d9463d9fdf15a5",
+      "version": "1.9.12"
+    },
+    {
+      "extension_id": "cheeofhhlmmbgcelmhkfagmaiglkajhi",
+      "name": "Rust+ Helper",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-18",
+      "store_url": "https://chromewebstore.google.com/detail/cheeofhhlmmbgcelmhkfagmaiglkajhi",
+      "sha256": "7d119f171242eb011693377998c33fe42d628d7a29613704835a5fcbb8df669c",
+      "version": "1.9.12"
+    },
     {
       "extension_id": "bedhakfpcgajbdmmknebilfammkjbjje",
       "name": "Base App: Built to Trade",
