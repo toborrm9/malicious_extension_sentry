@@ -1,21 +1,46 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| bedhakfpcgajbdmmknebilfammkjbjje | Base App: Built to Trade | Malware | Store Monitoring | 18/12/26 | No | Google Chrome
+| ilmppblkobencjlekpfdgbehfgbhmcmd | ‮orP tellaW ybbaR | Malware | Store Monitoring | 18/12/26 | No | Google Chrome
+| abibheecpnkkdijalkmcdfcffaoniedi | Payout Detective for Amazon Sellers — Payout Reconcile, Fees, GST & Tally | Policy Violation | Store Monitoring | 18/12/26 | No | Google Chrome
+| cbmobnolgnmgppeffpddkfcaclpmkkim | Aether Radar – Solana Memecoin Scanner & Pump.fun Signals | Policy Violation | Store Monitoring | 18/12/26 | No | Google Chrome
+| hohaofjpaiceibinljcmgeaaeaeknold | Adaptive AI Tutor and Research Lab | Policy Violation | Store Monitoring | 18/12/26 | No | Google Chrome
+| mdfbdmfeeaafagpopphohdohpcicapil | Neebify - LinkedIn Automation Tool | Policy Violation | Store Monitoring | 18/12/26 | No | Google Chrome
+| ldncbollfpbieogmjdfhohilegcjdpfj | VaultKey Authenticator | Policy Violation | Store Monitoring | 18/12/26 | No | Google Chrome
+| lkgeongbaokeelaiobmekammdhajiiid | Keyword Suggester | Policy Violation | Store Monitoring | 18/12/26 | No | Google Chrome
+| dcdonhoclpnmbgpkdkdegmhnpidlajhb | Origo News | Bundling Unwanted Software | Store Monitoring | 18/12/26 | No | Google Chrome
+| iddfomgididbjilmmhannjkklpocjbdd | Trust-Wallet: Crypto & Bitcoin | Malware | Store Monitoring | 18/12/26 | No | Google Chrome
+| afggljmljgcjmlnplegonbfgoagdgjia | Zero Wallet | Bundling Unwanted Software | Store Monitoring | 18/12/26 | No | Google Chrome
+| djehokagfmpfmcmollcjbocjlcjocbgg | Deep Arctic – Privacy Minimal Theme | Bundling Unwanted Software | Store Monitoring | 18/12/26 | No | Google Chrome
+| poakpnnenpakgpegahppgegmakiocdek | Ultra Downloader for Instagram | Malware | Store Monitoring | 18/12/26 | No | Google Chrome
+| jdnhojggpojobgbfddnhlhgfjaeopnmg | Logihelp | Policy Violation | Store Monitoring | 18/12/26 | No | Google Chrome
+| hfcbiobcicdmkjdaakaoablpodikihnc | Royal Passkey & 2FA | Malware | Store Monitoring | 18/12/26 | No | Google Chrome
+| ibfbpkkkccodmhkkpamenigjibohapdf | Save The Tabs | Policy Violation | Store Monitoring | 18/12/26 | No | Google Chrome
+| cofkfpkdnmmafalhffccpbhfenhldbpa | Frosted Summit – Privacy Minimal Theme | Bundling Unwanted Software | Store Monitoring | 18/12/26 | No | Google Chrome
+| hoaeiffpghlpoadjgbanjefgfigldnam | Conntected Retail Extension | Policy Violation | Store Monitoring | 18/12/26 | No | Google Chrome
+| fhhhenpmnjmaancmmgbajghdiflckapj | Courtside | Policy Violation | Store Monitoring | 18/12/26 | No | Google Chrome
+| dlhcgfbkaihoilahhakondhppbofkgip | Rust+ Helper | Malware | Store Monitoring | 18/12/26 | No | Google Chrome
+| kbbcfppjhdlfpggkkojcgbffbpeogfph | Play Games | Search Hijacking | MalExt Analysis | 17/12/26 | No | Google Chrome
+| andhmpnmkcfnebgdigojkapaaeffhmnn | Driving Directions Maps | Search Hijacking | MalExt Analysis | 17/12/26 | No | Google Chrome
+| phhnacjebmkllbhhenkjiaklggjdblid | ShiftSearch | Search Hijacking | MalExt Analysis | 17/12/26 | No | Google Chrome
+| hopcjooogchjpfbnhldlifefkoboibcn | Swift Web Search | Search Hijacking | MalExt Analysis | 17/12/26 | No | Google Chrome
+| nppfmphcggojdlddpmegmkgnaiiklpkj | Apple Music(iTunes) Web Player | Search Hijacking | MalExt Analysis | 17/12/26 | No | Google Chrome
 | jlhffbhpefgmkmoigcfhednfnapickgo | RapidRead: Speed Reader & Focus Mode | Bundling Unwanted Software | Store Monitoring | 17/12/26 | No | Google Chrome
-| kgfcbfdggoojidflnhiifnllmgfpgnhe | ایران داب دوبله یوتیوب و | Malware | Store Monitoring | 17/12/26 | No | Google Chrome
+| kgfcbfdggoojidflnhiifnllmgfpgnhe | ایران داب دوبله یوتیوب و | Malware | Store Monitoring | 17/12/26 | Yes | Google Chrome
 | kahlkdnhgpfgoibfcafhddmickpikolo | Notes for Chrome | Policy Violation | Store Monitoring | 17/12/26 | No | Google Chrome
 | knbioabcchimhfldmpmacnepocgjejgf | Thumbs Up | Bundling Unwanted Software | Store Monitoring | 17/12/26 | No | Google Chrome
 | jhoehpoefpjpbjeealceeooameppdkga | Pekka - 3D Tank Diorama | Bundling Unwanted Software | Store Monitoring | 17/12/26 | No | Google Chrome
 | cihiacbncjamggjfhokaldlfbnolojbd | 1XBET 한국 - 최신 1XBET 2022에 대한 링크 | Policy Violation | Store Monitoring | 17/12/26 | No | Google Chrome
 | pgjcdgngcbnmofbooeblengedhnngncc | intoDNS Quick Inspector | Bundling Unwanted Software | Store Monitoring | 17/12/26 | No | Google Chrome
-| hblchaccnmklmiakcedellginmmifmma | ColdCаrd Price Viewer Pro | Malware | Store Monitoring | 17/12/26 | No | Google Chrome
-| ableoohaoekadelodjbcngdlkakkmkab | Trust Price Crypto & Bitcoin | Malware | Store Monitoring | 17/12/26 | No | Google Chrome
-| ikobipdkkhgcmokklmafpklgffkniima | The Quiz Solver | Malware | Store Monitoring | 17/12/26 | No | Google Chrome
+| hblchaccnmklmiakcedellginmmifmma | ColdCаrd Price Viewer Pro | Malware | Store Monitoring | 17/12/26 | Yes | Google Chrome
+| ableoohaoekadelodjbcngdlkakkmkab | Trust Price Crypto & Bitcoin | Malware | Store Monitoring | 17/12/26 | Yes | Google Chrome
+| ikobipdkkhgcmokklmafpklgffkniima | The Quiz Solver | Malware | Store Monitoring | 17/12/26 | Yes | Google Chrome
 | amfkjkkmmmefdhndgefeeeeaoiajbmea | CMG Hacks | Bundling Unwanted Software | Store Monitoring | 17/12/26 | No | Google Chrome
 | cccpmcjkcpfhgaiacknlmedkbfccdmck | Jokify | Policy Violation | Store Monitoring | 17/12/26 | No | Google Chrome
 | oboljkldkkcjgpldfhaddnfhkjffkbof | Random Team Generator Saver | Bundling Unwanted Software | Store Monitoring | 17/12/26 | No | Google Chrome
 | nneanjednflmonpcmembdbhloghbbjhe | Stopclock | Bundling Unwanted Software | Store Monitoring | 17/12/26 | No | Google Chrome
 | apnobjjcdijagdidgbhkedcoalpipdck | Puente SIGN devpronotario | Policy Violation | Store Monitoring | 17/12/26 | No | Google Chrome
-| pldiabmflonkkgojjhacdblhemcpfggh | Link Price Viewer \| LINK ticker | Malware | Store Monitoring | 17/12/26 | No | Google Chrome
+| pldiabmflonkkgojjhacdblhemcpfggh | Link Price Viewer \| LINK ticker | Malware | Store Monitoring | 17/12/26 | Yes | Google Chrome
 | gcapcgcninfkjabkmcmbnlmgfmgjpkkd | Live Earth Satellite | Search Hijacking |  | 16/12/26 | No | Google Chrome
 | pmpklfpmdhjefcdgdajeplahennjhecf | Light QRcode | Policy Violation | Store Monitoring | 16/12/26 | No | Google Chrome
 | kdmbafaocpiefikhjmnpihojglfaiocn | Appkiro Mobile Simulator | Policy Violation | Store Monitoring | 16/12/26 | No | Google Chrome
