@@ -1,5 +1,9 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| jebcodjolkpffpgmkpnlnjhkjdpobnha | TubeAdFree: Auto Skip & Block Ads for YouTube | Malware | Store Monitoring | 18/12/26 | No | Google Chrome
+| plbbhamdiehmcpdchhibdhdambcbkfan | TrendWrapper - Keyword Generator - Keywordtalk | Policy Violation | Store Monitoring | 18/12/26 | No | Google Chrome
+| delnfaddfehffgbdgbhkikddflbnnfen | Rust+ Helper | Malware | Store Monitoring | 18/12/26 | No | Google Chrome
+| cheeofhhlmmbgcelmhkfagmaiglkajhi | Rust+ Helper | Malware | Store Monitoring | 18/12/26 | No | Google Chrome
 | bedhakfpcgajbdmmknebilfammkjbjje | Base App: Built to Trade | Malware | Store Monitoring | 18/12/26 | No | Google Chrome
 | ilmppblkobencjlekpfdgbehfgbhmcmd | ‮orP tellaW ybbaR | Malware | Store Monitoring | 18/12/26 | No | Google Chrome
 | abibheecpnkkdijalkmcdfcffaoniedi | Payout Detective for Amazon Sellers — Payout Reconcile, Fees, GST & Tally | Policy Violation | Store Monitoring | 18/12/26 | No | Google Chrome
