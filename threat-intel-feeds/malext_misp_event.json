@@ -5,7 +5,7 @@
     "analysis": "2",
     "distribution": "3",
     "date": "2026-12-18",
-    "timestamp": "1797585116",
+    "timestamp": "1797627860",
     "published": false,
     "uuid": "9e2a5419-1124-5382-a39f-fd4332780413",
     "Orgc": {
@@ -27,6 +27,190 @@
       }
     ],
     "Attribute": [
+      {
+        "uuid": "089c03ef-b9e4-5840-a1d6-6791626a0735",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "jebcodjolkpffpgmkpnlnjhkjdpobnha",
+        "comment": "TubeAdFree: Auto Skip & Block Ads for YouTube | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-18 | Version: 2.5.16.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"2.5.16.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "0c58e343-f255-51b7-8d26-72f25181d7e6",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/jebcodjolkpffpgmkpnlnjhkjdpobnha",
+        "comment": "Chrome Web Store entry for TubeAdFree: Auto Skip & Block Ads for YouTube (jebcodjolkpffpgmkpnlnjhkjdpobnha)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "b5baa9b5-d3f4-57f2-8be3-794466f18fbe",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "886f11c4d4d7e8d5e1669a711716fbe6c81986f2c603f436598a0e54c8e24fdd",
+        "comment": "SHA-256 of extension package for TubeAdFree: Auto Skip & Block Ads for YouTube (jebcodjolkpffpgmkpnlnjhkjdpobnha)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "0abd3f93-8764-5aab-a4a4-9c6f9147a677",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "plbbhamdiehmcpdchhibdhdambcbkfan",
+        "comment": "TrendWrapper - Keyword Generator - Keywordtalk | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-18 | Version: 1.2",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.2\""
+          }
+        ]
+      },
+      {
+        "uuid": "7d7d9f1c-505c-5645-bd1b-c1e11cd522ae",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/plbbhamdiehmcpdchhibdhdambcbkfan",
+        "comment": "Chrome Web Store entry for TrendWrapper - Keyword Generator - Keywordtalk (plbbhamdiehmcpdchhibdhdambcbkfan)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "a03cc04b-96ee-5155-a26b-bbe68134c27e",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "b27b3bd2cb083a7a4d5bbe6e72fe24ce728b5a3b036e3c6738d8ada867b6c48f",
+        "comment": "SHA-256 of extension package for TrendWrapper - Keyword Generator - Keywordtalk (plbbhamdiehmcpdchhibdhdambcbkfan)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "288fee7c-9f17-5c20-a7af-580a51d528c3",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "delnfaddfehffgbdgbhkikddflbnnfen",
+        "comment": "Rust+ Helper | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-18 | Version: 1.9.12",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.9.12\""
+          }
+        ]
+      },
+      {
+        "uuid": "29e7a4c2-d455-5b07-920e-891e4b33fe49",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/delnfaddfehffgbdgbhkikddflbnnfen",
+        "comment": "Chrome Web Store entry for Rust+ Helper (delnfaddfehffgbdgbhkikddflbnnfen)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "ba939cdc-600f-5cb7-b7ec-be51c021a7ca",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "18f0e0a105ebae9c72a534dfc773e1c858b50cb6fb7355db87d9463d9fdf15a5",
+        "comment": "SHA-256 of extension package for Rust+ Helper (delnfaddfehffgbdgbhkikddflbnnfen)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "1f63e3cc-bcd5-527d-b424-4f3eaa9c01a2",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "cheeofhhlmmbgcelmhkfagmaiglkajhi",
+        "comment": "Rust+ Helper | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-18 | Version: 1.9.12",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.9.12\""
+          }
+        ]
+      },
+      {
+        "uuid": "080ff0fb-fe5d-51c8-b55f-11e7b59eeea5",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/cheeofhhlmmbgcelmhkfagmaiglkajhi",
+        "comment": "Chrome Web Store entry for Rust+ Helper (cheeofhhlmmbgcelmhkfagmaiglkajhi)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "8ee3280c-19cb-56b0-a933-480607f3e10e",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "7d119f171242eb011693377998c33fe42d628d7a29613704835a5fcbb8df669c",
+        "comment": "SHA-256 of extension package for Rust+ Helper (cheeofhhlmmbgcelmhkfagmaiglkajhi)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
       {
         "uuid": "812b3dc2-7ac9-55e3-8db6-d86d09d6652e",
         "type": "text",
