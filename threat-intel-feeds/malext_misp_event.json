@@ -4,8 +4,8 @@
     "threat_level_id": "2",
     "analysis": "2",
     "distribution": "3",
-    "date": "2026-12-18",
-    "timestamp": "1797627860",
+    "date": "2026-12-19",
+    "timestamp": "1797672512",
     "published": false,
     "uuid": "9e2a5419-1124-5382-a39f-fd4332780413",
     "Orgc": {
@@ -27,6 +27,466 @@
       }
     ],
     "Attribute": [
+      {
+        "uuid": "128a72a6-b10d-527f-86d7-87d04625ef01",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "achnhogamidkdaaemipoghpcacjdhfko",
+        "comment": "Robeon Wallet | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-19 | Version: 3.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"3.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "0f10f0db-3062-5226-ac19-1c00a3a1f7f0",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/achnhogamidkdaaemipoghpcacjdhfko",
+        "comment": "Chrome Web Store entry for Robeon Wallet (achnhogamidkdaaemipoghpcacjdhfko)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "25e2c86d-d82e-51fa-85d1-2fdeda8a739b",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "75e9f15778c73e626236964d62dbd0fb7370cac8a24fb34c7599fa16d8ee865b",
+        "comment": "SHA-256 of extension package for Robeon Wallet (achnhogamidkdaaemipoghpcacjdhfko)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "45e8ff3c-878a-55b5-8916-dfec8cdbb543",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "dcnmgjohjgkclbinlbkobdamcpkogbhn",
+        "comment": "GreenChain Bank | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-19 | Version: 1.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "e9817d83-0bfc-55e1-bfdd-d05b6a6d3d0f",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/dcnmgjohjgkclbinlbkobdamcpkogbhn",
+        "comment": "Chrome Web Store entry for GreenChain Bank (dcnmgjohjgkclbinlbkobdamcpkogbhn)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "5bef85b8-9904-5022-b400-185a8bcdb97b",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "9a17b538221ab184b4d3f1868a0938d15a8d90632456a884eacc3441e4c03639",
+        "comment": "SHA-256 of extension package for GreenChain Bank (dcnmgjohjgkclbinlbkobdamcpkogbhn)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "229128ee-04be-5918-a1da-eb0da43a4719",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "hogmndjjbgkbpkjhednmmadjfkaacbbj",
+        "comment": "woodland.family | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-19 | Version: 0.5.3",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.5.3\""
+          }
+        ]
+      },
+      {
+        "uuid": "b84af01a-94a2-56f1-b76b-1e68e1354faf",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/hogmndjjbgkbpkjhednmmadjfkaacbbj",
+        "comment": "Chrome Web Store entry for woodland.family (hogmndjjbgkbpkjhednmmadjfkaacbbj)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "388befcd-b613-5613-ad20-a47641650eac",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "511e12555e5692550d9ea0909e5659512eb4c577494d933677cfb8e4cbdb7bdf",
+        "comment": "SHA-256 of extension package for woodland.family (hogmndjjbgkbpkjhednmmadjfkaacbbj)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "aef8691b-564b-58fe-92a8-fad6a148ca1d",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "hgaiflemfofdlpgadfcnpaoplfcdikcm",
+        "comment": "Squarespace Google Pagespeed Booster & Site Speed Optimization Tool | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-19 | Version: 1.0.2",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.2\""
+          }
+        ]
+      },
+      {
+        "uuid": "181dcbe8-f2ff-507f-9be3-fbfdc952f319",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/hgaiflemfofdlpgadfcnpaoplfcdikcm",
+        "comment": "Chrome Web Store entry for Squarespace Google Pagespeed Booster & Site Speed Optimization Tool (hgaiflemfofdlpgadfcnpaoplfcdikcm)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "e67ad087-6778-539b-ae4c-9950cd0cc5e4",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "b94fc5750102313bae5151dc0d198ecae18ab02dc785478cbfaf23915fb0f300",
+        "comment": "SHA-256 of extension package for Squarespace Google Pagespeed Booster & Site Speed Optimization Tool (hgaiflemfofdlpgadfcnpaoplfcdikcm)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "026c9b98-91f9-5fee-b193-2ffe465f0206",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "micpniafejakjkkddbbafcplhakebhpd",
+        "comment": "Pianoic | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-19 | Version: 1.0.2",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.2\""
+          }
+        ]
+      },
+      {
+        "uuid": "2b5eb6d0-01a2-59fd-9866-b771256a243e",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/micpniafejakjkkddbbafcplhakebhpd",
+        "comment": "Chrome Web Store entry for Pianoic (micpniafejakjkkddbbafcplhakebhpd)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "bb8dc8b7-17a3-5a52-9d12-c8e4787414b2",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "1588e158e9370d72a5f619feb1a4a134e2c6bb9674bd8ec555e5b80e13d61e05",
+        "comment": "SHA-256 of extension package for Pianoic (micpniafejakjkkddbbafcplhakebhpd)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "6507b5b5-ea7e-5211-92a5-39c366925995",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "bhdfmianknddedjhjokgepkhdodfmeni",
+        "comment": "Mentium \u2014 \u0422\u0432\u043e\u0439 \u0418\u0418-\u043f\u043e\u043c\u043e\u0449\u043d\u0438\u043a \u0432 \u0431\u0440\u0430\u0443\u0437\u0435\u0440\u0435 | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-19 | Version: 0.3.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.3.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "724a2527-eece-58ee-87e4-cf0f0c5f3fa7",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/bhdfmianknddedjhjokgepkhdodfmeni",
+        "comment": "Chrome Web Store entry for Mentium \u2014 \u0422\u0432\u043e\u0439 \u0418\u0418-\u043f\u043e\u043c\u043e\u0449\u043d\u0438\u043a \u0432 \u0431\u0440\u0430\u0443\u0437\u0435\u0440\u0435 (bhdfmianknddedjhjokgepkhdodfmeni)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "86f035ac-44ce-53cf-be76-f86afd6ea644",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "7d83bb17eee4da1bf8afedc723c37c1d9f44c02f938623abf279148068678a6c",
+        "comment": "SHA-256 of extension package for Mentium \u2014 \u0422\u0432\u043e\u0439 \u0418\u0418-\u043f\u043e\u043c\u043e\u0449\u043d\u0438\u043a \u0432 \u0431\u0440\u0430\u0443\u0437\u0435\u0440\u0435 (bhdfmianknddedjhjokgepkhdodfmeni)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "e6ffdea1-d86c-52e9-934b-2e32d3c37cc5",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ldjihlcmjkbhhiegnafbledinmhflbje",
+        "comment": "Prize Sniper | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-19 | Version: 1.2.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.2.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "13cb64c3-0d1d-5b4f-83a6-73a05d5eff7a",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ldjihlcmjkbhhiegnafbledinmhflbje",
+        "comment": "Chrome Web Store entry for Prize Sniper (ldjihlcmjkbhhiegnafbledinmhflbje)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "5611305b-7b14-50e7-b76e-eb5b2a47f29f",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "24d0288322b6ed0d9ea4328290698e1db35a756ee0aacd33a402b234f6d6cb8a",
+        "comment": "SHA-256 of extension package for Prize Sniper (ldjihlcmjkbhhiegnafbledinmhflbje)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "7e9842bf-d583-58c0-9cfb-a0e16a3e6016",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "aolcifiipgfeldehbfghmfkdmhbfdjok",
+        "comment": "Roblox Tax & DevEx Calculator | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-19 | Version: 1.0.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "62f1e95a-61e4-555b-a402-240bf1d6bea2",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/aolcifiipgfeldehbfghmfkdmhbfdjok",
+        "comment": "Chrome Web Store entry for Roblox Tax & DevEx Calculator (aolcifiipgfeldehbfghmfkdmhbfdjok)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "84573433-68e9-55ff-b3a6-2b7ecc2697e1",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "87ab7f0fb496b1e0446acab68b03cd911f4bf1cc4de7464a7994f1245d5966ee",
+        "comment": "SHA-256 of extension package for Roblox Tax & DevEx Calculator (aolcifiipgfeldehbfghmfkdmhbfdjok)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "46e59655-33a3-56de-83a2-87c91c996108",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "pomldccnkihceopgafljpcndbblcalhk",
+        "comment": "AdKadabra \u2013 Ad Blocker for YouTube | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-19 | Version: 1.2.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.2.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "2251fbf5-0be3-54fa-87dd-938c12d19445",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/pomldccnkihceopgafljpcndbblcalhk",
+        "comment": "Chrome Web Store entry for AdKadabra \u2013 Ad Blocker for YouTube (pomldccnkihceopgafljpcndbblcalhk)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "fad80da3-177a-53ea-8307-f634a6e1c111",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "7f70a722a487aeeece23e3e5a20bc5ec2a70f646143f54ae49629b8292d9c6dd",
+        "comment": "SHA-256 of extension package for AdKadabra \u2013 Ad Blocker for YouTube (pomldccnkihceopgafljpcndbblcalhk)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "3d2dee4d-21c8-5395-8205-a82df12ca174",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "jpdmlcaiipmhfojgleidnjbbplaidebn",
+        "comment": "Xooma Intelligence Connector | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-19 | Version: 1.2.89",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.2.89\""
+          }
+        ]
+      },
+      {
+        "uuid": "a4c73b14-a050-5cc4-9405-d950ece5d70e",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/jpdmlcaiipmhfojgleidnjbbplaidebn",
+        "comment": "Chrome Web Store entry for Xooma Intelligence Connector (jpdmlcaiipmhfojgleidnjbbplaidebn)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "5057d0bc-f771-5bb3-86d7-3452f7953281",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "aa91d6f3d9cec6fc6c17d8fa638f27d259f853a8222d4214925fc9f22ebc0d4c",
+        "comment": "SHA-256 of extension package for Xooma Intelligence Connector (jpdmlcaiipmhfojgleidnjbbplaidebn)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
       {
         "uuid": "089c03ef-b9e4-5840-a1d6-6791626a0735",
         "type": "text",
