@@ -1,11 +1,21 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| achnhogamidkdaaemipoghpcacjdhfko | Robeon Wallet | Policy Violation | Store Monitoring | 19/12/26 | No | Google Chrome
+| dcnmgjohjgkclbinlbkobdamcpkogbhn | GreenChain Bank | Policy Violation | Store Monitoring | 19/12/26 | No | Google Chrome
+| hogmndjjbgkbpkjhednmmadjfkaacbbj | woodland.family | Policy Violation | Store Monitoring | 19/12/26 | No | Google Chrome
+| hgaiflemfofdlpgadfcnpaoplfcdikcm | Squarespace Google Pagespeed Booster & Site Speed Optimization Tool | Policy Violation | Store Monitoring | 19/12/26 | No | Google Chrome
+| micpniafejakjkkddbbafcplhakebhpd | Pianoic | Policy Violation | Store Monitoring | 19/12/26 | No | Google Chrome
+| bhdfmianknddedjhjokgepkhdodfmeni | Mentium — Твой ИИ-помощник в браузере | Policy Violation | Store Monitoring | 19/12/26 | No | Google Chrome
+| ldjihlcmjkbhhiegnafbledinmhflbje | Prize Sniper | Policy Violation | Store Monitoring | 19/12/26 | No | Google Chrome
+| aolcifiipgfeldehbfghmfkdmhbfdjok | Roblox Tax & DevEx Calculator | Policy Violation | Store Monitoring | 19/12/26 | No | Google Chrome
+| pomldccnkihceopgafljpcndbblcalhk | AdKadabra – Ad Blocker for YouTube | Policy Violation | Store Monitoring | 19/12/26 | No | Google Chrome
+| jpdmlcaiipmhfojgleidnjbbplaidebn | Xooma Intelligence Connector | Policy Violation | Store Monitoring | 19/12/26 | No | Google Chrome
 | jebcodjolkpffpgmkpnlnjhkjdpobnha | TubeAdFree: Auto Skip & Block Ads for YouTube | Malware | Store Monitoring | 18/12/26 | No | Google Chrome
 | plbbhamdiehmcpdchhibdhdambcbkfan | TrendWrapper - Keyword Generator - Keywordtalk | Policy Violation | Store Monitoring | 18/12/26 | No | Google Chrome
 | delnfaddfehffgbdgbhkikddflbnnfen | Rust+ Helper | Malware | Store Monitoring | 18/12/26 | No | Google Chrome
 | cheeofhhlmmbgcelmhkfagmaiglkajhi | Rust+ Helper | Malware | Store Monitoring | 18/12/26 | No | Google Chrome
-| bedhakfpcgajbdmmknebilfammkjbjje | Base App: Built to Trade | Malware | Store Monitoring | 18/12/26 | No | Google Chrome
-| ilmppblkobencjlekpfdgbehfgbhmcmd | ‮orP tellaW ybbaR | Malware | Store Monitoring | 18/12/26 | No | Google Chrome
+| bedhakfpcgajbdmmknebilfammkjbjje | Base App: Built to Trade | Malware | Store Monitoring | 18/12/26 | Yes | Google Chrome
+| ilmppblkobencjlekpfdgbehfgbhmcmd | ‮orP tellaW ybbaR | Malware | Store Monitoring | 18/12/26 | Yes | Google Chrome
 | abibheecpnkkdijalkmcdfcffaoniedi | Payout Detective for Amazon Sellers — Payout Reconcile, Fees, GST & Tally | Policy Violation | Store Monitoring | 18/12/26 | No | Google Chrome
 | cbmobnolgnmgppeffpddkfcaclpmkkim | Aether Radar – Solana Memecoin Scanner & Pump.fun Signals | Policy Violation | Store Monitoring | 18/12/26 | No | Google Chrome
 | hohaofjpaiceibinljcmgeaaeaeknold | Adaptive AI Tutor and Research Lab | Policy Violation | Store Monitoring | 18/12/26 | No | Google Chrome
@@ -16,9 +26,9 @@
 | iddfomgididbjilmmhannjkklpocjbdd | Trust-Wallet: Crypto & Bitcoin | Malware | Store Monitoring | 18/12/26 | No | Google Chrome
 | afggljmljgcjmlnplegonbfgoagdgjia | Zero Wallet | Bundling Unwanted Software | Store Monitoring | 18/12/26 | No | Google Chrome
 | djehokagfmpfmcmollcjbocjlcjocbgg | Deep Arctic – Privacy Minimal Theme | Bundling Unwanted Software | Store Monitoring | 18/12/26 | No | Google Chrome
-| poakpnnenpakgpegahppgegmakiocdek | Ultra Downloader for Instagram | Malware | Store Monitoring | 18/12/26 | No | Google Chrome
+| poakpnnenpakgpegahppgegmakiocdek | Ultra Downloader for Instagram | Malware | Store Monitoring | 18/12/26 | Yes | Google Chrome
 | jdnhojggpojobgbfddnhlhgfjaeopnmg | Logihelp | Policy Violation | Store Monitoring | 18/12/26 | No | Google Chrome
-| hfcbiobcicdmkjdaakaoablpodikihnc | Royal Passkey & 2FA | Malware | Store Monitoring | 18/12/26 | No | Google Chrome
+| hfcbiobcicdmkjdaakaoablpodikihnc | Royal Passkey & 2FA | Malware | Store Monitoring | 18/12/26 | Yes | Google Chrome
 | ibfbpkkkccodmhkkpamenigjibohapdf | Save The Tabs | Policy Violation | Store Monitoring | 18/12/26 | No | Google Chrome
 | cofkfpkdnmmafalhffccpbhfenhldbpa | Frosted Summit – Privacy Minimal Theme | Bundling Unwanted Software | Store Monitoring | 18/12/26 | No | Google Chrome
 | hoaeiffpghlpoadjgbanjefgfigldnam | Conntected Retail Extension | Policy Violation | Store Monitoring | 18/12/26 | No | Google Chrome
