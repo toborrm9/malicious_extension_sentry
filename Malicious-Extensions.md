@@ -1,5 +1,22 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| hbgbekianmmcbkenheennefojoemjaol | Iron Likes Automation | Malware | Store Monitoring | 21/12/26 | No | Google Chrome
+| gealmaldddpdpgfdnkfmiefhagjegbma | Bettercanvas | Bundling Unwanted Software | Store Monitoring | 21/12/26 | No | Google Chrome
+| pcegkcpcjhofmaenldcgbihehmdflbbo | DockYT Sync | Policy Violation | Store Monitoring | 21/12/26 | No | Google Chrome
+| pkjclggeodpkdgcjolnlbpcginmjpokm | Gimkit Hacker | Bundling Unwanted Software | Store Monitoring | 21/12/26 | No | Google Chrome
+| nddbfialklholdanelfjmnffhaenigdo | ESPN.com Dark Mode | Bundling Unwanted Software | Store Monitoring | 21/12/26 | No | Google Chrome
+| michmjmpmfkceionpbagbigdbcklphen | Kahoot Mod Menu | Bundling Unwanted Software | Store Monitoring | 21/12/26 | No | Google Chrome
+| dhiggndlgfgfcmaknankdjfkocbhephk | Classroom Dark Mode Pro | Bundling Unwanted Software | Store Monitoring | 21/12/26 | No | Google Chrome
+| aingliefhdmggonenjnlmcjlhkdnccbk | Numeo Spot | Malware | Store Monitoring | 21/12/26 | No | Google Chrome
+| kmlodnboompojbdkfbidhfnjggefmnpl | Zendesk Dark Mode | Bundling Unwanted Software | Store Monitoring | 21/12/26 | No | Google Chrome
+| licghpjhblhmpfjfhecehldoeoefoddh | Photopea | Bundling Unwanted Software | Store Monitoring | 21/12/26 | No | Google Chrome
+| kkpllbgjhchghjapjbinnoddmciocphm | Ninji Wallet | Policy Violation | Store Monitoring | 20/12/26 | No | Google Chrome
+| hjjcamkbbgnmffmkhdmdcaadgfllhjln | NeatRead - Clean Reader Mode & Read Aloud | Bundling Unwanted Software | Store Monitoring | 20/12/26 | No | Google Chrome
+| hoekoogjfoffklkhomcmjhdkgmfgemeh | ZIP Maker | Policy Violation | Store Monitoring | 20/12/26 | No | Google Chrome
+| aggligpboagoibidpafbffefecapidlc | Xooma Intelligence Messenger CRM | Policy Violation | Store Monitoring | 20/12/26 | No | Google Chrome
+| dfphfmoodedkggmkgijombjgopdlngff | Policy Access Control | Policy Violation | Store Monitoring | 20/12/26 | No | Google Chrome
+| ignccjildnkakkhhajdllppoppapmbhf | Gimkit Hacker | Bundling Unwanted Software | Store Monitoring | 20/12/26 | No | Google Chrome
+| ciddifbhffianbdpnnblagfdnkfgkepb | Open in PDF Reader - Fast PDF Viewer | Bundling Unwanted Software | Store Monitoring | 20/12/26 | No | Google Chrome
 | achnhogamidkdaaemipoghpcacjdhfko | Robeon Wallet | Policy Violation | Store Monitoring | 19/12/26 | No | Google Chrome
 | dcnmgjohjgkclbinlbkobdamcpkogbhn | GreenChain Bank | Policy Violation | Store Monitoring | 19/12/26 | No | Google Chrome
 | hogmndjjbgkbpkjhednmmadjfkaacbbj | woodland.family | Policy Violation | Store Monitoring | 19/12/26 | No | Google Chrome
