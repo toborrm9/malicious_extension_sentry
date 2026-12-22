@@ -1,5 +1,15 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| dbdfgdplbjbcenfciohgdokdggijkcop | Unlock with Adkar & Quran: Daily Dhikr Habit | Policy Violation | Store Monitoring | 22/12/26 | No | Google Chrome
+| mbfddpcdiichfnalnehbodmdjjakikpk | Typika | Policy Violation | Store Monitoring | 22/12/26 | No | Google Chrome
+| eiimnmioipafcokbfikbljfdeojpcgbh | BlockSite Block Websites & Stay Focused | Policy Violation | Store Monitoring | 22/12/26 | No | Google Chrome
+| jgbophmjnfcjnmlhokdkijhaomgoicnp | 一起看 · Sync Watch | Policy Violation | Store Monitoring | 22/12/26 | No | Google Chrome
+| ahlgknnahpmakeijpmkhjoajakoiefjl | WhatsApp Notes AI | Policy Violation | Store Monitoring | 22/12/26 | No | Google Chrome
+| pmdhnpopfcilfffnfnbpbadddnaabkkd | JoltEd Chrome Extension | Policy Violation | Store Monitoring | 22/12/26 | No | Google Chrome
+| phkphcgcnlnnjijmdihnijbleiicljld | MultiTabs Markdown Editor | Policy Violation | Store Monitoring | 22/12/26 | No | Google Chrome
+| khhpddbogincdnjcoajcdpmembkmopfc | Pocketclip | Policy Violation | Store Monitoring | 22/12/26 | No | Google Chrome
+| pkjkoeebhokmmfliickcjkidgdcddfhb | OpenClaw in Chrome | Policy Violation | Store Monitoring | 22/12/26 | No | Google Chrome
+| ejhbibmljocengmbfojheibfplmekhom | Comic & Manga AI Translator — Auto Webtoon & Raw Translator | Malware | Store Monitoring | 22/12/26 | No | Google Chrome
 | hbgbekianmmcbkenheennefojoemjaol | Iron Likes Automation | Malware | Store Monitoring | 21/12/26 | No | Google Chrome
 | gealmaldddpdpgfdnkfmiefhagjegbma | Bettercanvas | Bundling Unwanted Software | Store Monitoring | 21/12/26 | No | Google Chrome
 | pcegkcpcjhofmaenldcgbihehmdflbbo | DockYT Sync | Policy Violation | Store Monitoring | 21/12/26 | No | Google Chrome
