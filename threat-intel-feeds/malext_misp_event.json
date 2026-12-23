@@ -4,8 +4,8 @@
     "threat_level_id": "2",
     "analysis": "2",
     "distribution": "3",
-    "date": "2026-12-22",
-    "timestamp": "1797957203",
+    "date": "2026-12-23",
+    "timestamp": "1798024357",
     "published": false,
     "uuid": "9e2a5419-1124-5382-a39f-fd4332780413",
     "Orgc": {
@@ -27,6 +27,282 @@
       }
     ],
     "Attribute": [
+      {
+        "uuid": "8e8f179d-2427-5823-a086-cf226d9fa658",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "mahcgcpkjgjmocbiamgifgplmhcmafkg",
+        "comment": "Extension Metamask | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-23 | Version: 2.3.7",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"2.3.7\""
+          }
+        ]
+      },
+      {
+        "uuid": "43613ff2-6d4d-520b-b768-1535be9a96d6",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/mahcgcpkjgjmocbiamgifgplmhcmafkg",
+        "comment": "Chrome Web Store entry for Extension Metamask (mahcgcpkjgjmocbiamgifgplmhcmafkg)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "4978e4b7-d5ce-5242-8251-07a4ccf64d01",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "ec676da2590e0b4065ebaf7de13dbb51d224067978d79340851e2771ba9d22f7",
+        "comment": "SHA-256 of extension package for Extension Metamask (mahcgcpkjgjmocbiamgifgplmhcmafkg)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "76c606cd-8a47-5e31-adb7-9f7867a37578",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "lanchoggmnkmkehofmdonkbcdolfonmf",
+        "comment": "Calculator | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-23 | Version: 0.0.64",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.0.64\""
+          }
+        ]
+      },
+      {
+        "uuid": "c24d4adc-b741-54db-b7de-a3d3eb008fc2",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/lanchoggmnkmkehofmdonkbcdolfonmf",
+        "comment": "Chrome Web Store entry for Calculator (lanchoggmnkmkehofmdonkbcdolfonmf)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "92c872be-f6b7-532d-bfd3-33f0daf504c9",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "0a8cabbbe9245e1201cc497a09edbde740c9907789a72e00a94d0222f70bf7e8",
+        "comment": "SHA-256 of extension package for Calculator (lanchoggmnkmkehofmdonkbcdolfonmf)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "84c7b5ed-c445-51e6-ae0e-de03a097a9bb",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "hbaiomakbjdigmdbljjjoieoblddbohb",
+        "comment": "MCP-Tistory | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-23 | Version: 0.1.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.1.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "0f6e4c20-1f69-5114-a0e1-4b2d21c26d2b",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/hbaiomakbjdigmdbljjjoieoblddbohb",
+        "comment": "Chrome Web Store entry for MCP-Tistory (hbaiomakbjdigmdbljjjoieoblddbohb)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "e700469a-ef1c-5f0f-9d38-ad74a7618e69",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "6ea7f5ff07e86345dac182f16dedeb667c58aa420a5b5c90d75ed7792b6affa3",
+        "comment": "SHA-256 of extension package for MCP-Tistory (hbaiomakbjdigmdbljjjoieoblddbohb)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "baeb0934-9f2f-5303-81ce-2663069de2a0",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "cbmglodbgkemdjlmndiglmminokgmihc",
+        "comment": "Xpress | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-23 | Version: 1.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "ec76ccfa-8d37-5500-bd94-89f25a4c55b4",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/cbmglodbgkemdjlmndiglmminokgmihc",
+        "comment": "Chrome Web Store entry for Xpress (cbmglodbgkemdjlmndiglmminokgmihc)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "1900a67a-519b-5518-bc58-65f98a6d97f5",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "a8b973a15bc41640cd14109cd5eeeb85a1af618239029017853f8f96a998968a",
+        "comment": "SHA-256 of extension package for Xpress (cbmglodbgkemdjlmndiglmminokgmihc)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "374e917a-b4c7-5397-b5c8-cd9f007741ee",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "mhedjnlenajlhadpohabpomicppncjjl",
+        "comment": "Rust+ Helper | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-23 | Version: 1.9.13",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.9.13\""
+          }
+        ]
+      },
+      {
+        "uuid": "3b66fb68-db5a-5298-8567-80f054e1866d",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/mhedjnlenajlhadpohabpomicppncjjl",
+        "comment": "Chrome Web Store entry for Rust+ Helper (mhedjnlenajlhadpohabpomicppncjjl)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "e030e800-f46d-500f-a3b3-2f836b0abd94",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "8548a7c225043662698ece8397fca684f037674c6f0b1f02472769cc5b20d320",
+        "comment": "SHA-256 of extension package for Rust+ Helper (mhedjnlenajlhadpohabpomicppncjjl)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "394b965e-952f-5959-b8eb-f863601b960f",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ljlpgkamlpeknfcjmagmphnpkeokggmf",
+        "comment": "Painel SEI by Antonio | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-23 | Version: 1.35.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.35.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "d405047c-1676-59e3-9da4-7634eda10ff6",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ljlpgkamlpeknfcjmagmphnpkeokggmf",
+        "comment": "Chrome Web Store entry for Painel SEI by Antonio (ljlpgkamlpeknfcjmagmphnpkeokggmf)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "75e246e9-aaf1-53ce-986d-7df59600b896",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "fb49e5bcba493899f3ef7195e134bebf588c49396770cbe5d9a8a570f135b9e6",
+        "comment": "SHA-256 of extension package for Painel SEI by Antonio (ljlpgkamlpeknfcjmagmphnpkeokggmf)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
       {
         "uuid": "4368ecca-155d-5ba3-8835-1e8c17ab450b",
         "type": "text",
