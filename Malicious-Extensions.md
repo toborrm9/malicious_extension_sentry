@@ -1,5 +1,11 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| mahcgcpkjgjmocbiamgifgplmhcmafkg | Extension Metamask | Malware | Store Monitoring | 23/12/26 | No | Google Chrome
+| lanchoggmnkmkehofmdonkbcdolfonmf | Calculator | Malware | Store Monitoring | 23/12/26 | No | Google Chrome
+| hbaiomakbjdigmdbljjjoieoblddbohb | MCP-Tistory | Policy Violation | Store Monitoring | 23/12/26 | No | Google Chrome
+| cbmglodbgkemdjlmndiglmminokgmihc | Xpress | Malware | Store Monitoring | 23/12/26 | No | Google Chrome
+| mhedjnlenajlhadpohabpomicppncjjl | Rust+ Helper | Malware | Store Monitoring | 23/12/26 | No | Google Chrome
+| ljlpgkamlpeknfcjmagmphnpkeokggmf | Painel SEI by Antonio | Policy Violation | Store Monitoring | 23/12/26 | No | Google Chrome
 | dbdfgdplbjbcenfciohgdokdggijkcop | Unlock with Adkar & Quran: Daily Dhikr Habit | Policy Violation | Store Monitoring | 22/12/26 | No | Google Chrome
 | mbfddpcdiichfnalnehbodmdjjakikpk | Typika | Policy Violation | Store Monitoring | 22/12/26 | No | Google Chrome
 | eiimnmioipafcokbfikbljfdeojpcgbh | BlockSite Block Websites & Stay Focused | Policy Violation | Store Monitoring | 22/12/26 | No | Google Chrome
