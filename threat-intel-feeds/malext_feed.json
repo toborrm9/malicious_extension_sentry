@@ -1,12 +1,72 @@
 {
   "feed_name": "malext_ - Community & Automated browser Extensions sentry",
   "feed_version": "1.0",
-  "generated": "2026-12-22T16:33:21Z",
+  "generated": "2026-12-23T11:12:35Z",
   "source": "https://github.com/toborrm9/malicious_extension_sentry",
   "dashboard": "https://malext.toborrm.com",
   "license": "TLP:CLEAR",
-  "total_indicators": 9139,
+  "total_indicators": 9145,
   "indicators": [
+    {
+      "extension_id": "mahcgcpkjgjmocbiamgifgplmhcmafkg",
+      "name": "Extension Metamask",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-23",
+      "store_url": "https://chromewebstore.google.com/detail/mahcgcpkjgjmocbiamgifgplmhcmafkg",
+      "sha256": "ec676da2590e0b4065ebaf7de13dbb51d224067978d79340851e2771ba9d22f7",
+      "version": "2.3.7"
+    },
+    {
+      "extension_id": "lanchoggmnkmkehofmdonkbcdolfonmf",
+      "name": "Calculator",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-23",
+      "store_url": "https://chromewebstore.google.com/detail/lanchoggmnkmkehofmdonkbcdolfonmf",
+      "sha256": "0a8cabbbe9245e1201cc497a09edbde740c9907789a72e00a94d0222f70bf7e8",
+      "version": "0.0.64"
+    },
+    {
+      "extension_id": "hbaiomakbjdigmdbljjjoieoblddbohb",
+      "name": "MCP-Tistory",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-23",
+      "store_url": "https://chromewebstore.google.com/detail/hbaiomakbjdigmdbljjjoieoblddbohb",
+      "sha256": "6ea7f5ff07e86345dac182f16dedeb667c58aa420a5b5c90d75ed7792b6affa3",
+      "version": "0.1.1"
+    },
+    {
+      "extension_id": "cbmglodbgkemdjlmndiglmminokgmihc",
+      "name": "Xpress",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-23",
+      "store_url": "https://chromewebstore.google.com/detail/cbmglodbgkemdjlmndiglmminokgmihc",
+      "sha256": "a8b973a15bc41640cd14109cd5eeeb85a1af618239029017853f8f96a998968a",
+      "version": "1.0"
+    },
+    {
+      "extension_id": "mhedjnlenajlhadpohabpomicppncjjl",
+      "name": "Rust+ Helper",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-23",
+      "store_url": "https://chromewebstore.google.com/detail/mhedjnlenajlhadpohabpomicppncjjl",
+      "sha256": "8548a7c225043662698ece8397fca684f037674c6f0b1f02472769cc5b20d320",
+      "version": "1.9.13"
+    },
+    {
+      "extension_id": "ljlpgkamlpeknfcjmagmphnpkeokggmf",
+      "name": "Painel SEI by Antonio",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-23",
+      "store_url": "https://chromewebstore.google.com/detail/ljlpgkamlpeknfcjmagmphnpkeokggmf",
+      "sha256": "fb49e5bcba493899f3ef7195e134bebf588c49396770cbe5d9a8a570f135b9e6",
+      "version": "1.35.1"
+    },
     {
       "extension_id": "dbdfgdplbjbcenfciohgdokdggijkcop",
       "name": "Unlock with Adkar & Quran: Daily Dhikr Habit",
