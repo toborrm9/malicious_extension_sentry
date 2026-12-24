@@ -1,5 +1,14 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| dkhhnejepocephbbmempkgamoecoofmh | Image Catcher | Policy Violation | Store Monitoring | 24/12/26 | No | Google Chrome
+| dlkdpjeakdejonllegpgmjmeiohplhef | HAVIT Desktop Alerts | Policy Violation | Store Monitoring | 24/12/26 | No | Google Chrome
+| goffbcmffkoanmcmccgbpdjahgfhkdea | AAI Extension | Policy Violation | Store Monitoring | 24/12/26 | No | Google Chrome
+| jhdconbmbbefinocmnmpnokfilhmhplg | BestWallpaper NewTab Extension | Policy Violation | Store Monitoring | 24/12/26 | No | Google Chrome
+| mbopggmedddmneoefaoddhjgbegpihne | Paage Calendar | Policy Violation | Store Monitoring | 24/12/26 | No | Google Chrome
+| hflojemabgibmpfglkkplckighemammb | B站视频笔记 | Policy Violation | Store Monitoring | 24/12/26 | No | Google Chrome
+| pbcgbhjiijkcconamckbikgncddgbmgp | Easily Cache Cleaner | Policy Violation | Store Monitoring | 24/12/26 | No | Google Chrome
+| ljffhfmembgahfgfdcaaghjcipopgfbf | PolyFolio — Portfolio Analyzer for Polymarket | Policy Violation | Store Monitoring | 24/12/26 | No | Google Chrome
+| mjbephbfdlicfajingmgbbiojcgambpb | B站视频笔记 | Policy Violation | Store Monitoring | 24/12/26 | No | Google Chrome
 | mahcgcpkjgjmocbiamgifgplmhcmafkg | Extension Metamask | Malware | Store Monitoring | 23/12/26 | No | Google Chrome
 | lanchoggmnkmkehofmdonkbcdolfonmf | Calculator | Malware | Store Monitoring | 23/12/26 | No | Google Chrome
 | hbaiomakbjdigmdbljjjoieoblddbohb | MCP-Tistory | Policy Violation | Store Monitoring | 23/12/26 | No | Google Chrome
