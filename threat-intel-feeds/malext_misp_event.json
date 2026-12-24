@@ -4,8 +4,8 @@
     "threat_level_id": "2",
     "analysis": "2",
     "distribution": "3",
-    "date": "2026-12-23",
-    "timestamp": "1798024357",
+    "date": "2026-12-24",
+    "timestamp": "1798105822",
     "published": false,
     "uuid": "9e2a5419-1124-5382-a39f-fd4332780413",
     "Orgc": {
@@ -27,6 +27,420 @@
       }
     ],
     "Attribute": [
+      {
+        "uuid": "dcf69a59-0647-5181-aed0-f2524eabc7a6",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "dkhhnejepocephbbmempkgamoecoofmh",
+        "comment": "Image Catcher | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-24 | Version: 1.3.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.3.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "1668e163-6249-50bc-950a-2a8205174abd",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/dkhhnejepocephbbmempkgamoecoofmh",
+        "comment": "Chrome Web Store entry for Image Catcher (dkhhnejepocephbbmempkgamoecoofmh)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "b58d2ec0-71ef-5bee-9686-5e9be29faa09",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "0fb45c11c0b129b42e8560bba07d41baaae94ba8ba7f35af0ddcb7fbd46c714d",
+        "comment": "SHA-256 of extension package for Image Catcher (dkhhnejepocephbbmempkgamoecoofmh)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "f3be251d-ed47-5001-813d-0a174eea811e",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "dlkdpjeakdejonllegpgmjmeiohplhef",
+        "comment": "HAVIT Desktop Alerts | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-24 | Version: 1.2.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.2.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "38903ac1-0f8e-5d11-a95c-3b355c51fe99",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/dlkdpjeakdejonllegpgmjmeiohplhef",
+        "comment": "Chrome Web Store entry for HAVIT Desktop Alerts (dlkdpjeakdejonllegpgmjmeiohplhef)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "1bf3bda5-b475-5f0d-8c9e-f651cdfdfa86",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "9cea753714ddba8d6981b57875824f9ae482b3d6593cbb909b2a9b80e94ddb8f",
+        "comment": "SHA-256 of extension package for HAVIT Desktop Alerts (dlkdpjeakdejonllegpgmjmeiohplhef)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "e4d849ac-ce7c-51c7-8677-f7949347dc7a",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "goffbcmffkoanmcmccgbpdjahgfhkdea",
+        "comment": "AAI Extension | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-24 | Version: 0.0.18",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.0.18\""
+          }
+        ]
+      },
+      {
+        "uuid": "98f55e06-6368-57fa-8a32-fd19a6d8e74e",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/goffbcmffkoanmcmccgbpdjahgfhkdea",
+        "comment": "Chrome Web Store entry for AAI Extension (goffbcmffkoanmcmccgbpdjahgfhkdea)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "297a5124-4d5b-5dd5-8268-99c220cf5d78",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "5813f1c23e47b9aa18fc211d497e708691c3341aec55c56396e79ac9cfcd2022",
+        "comment": "SHA-256 of extension package for AAI Extension (goffbcmffkoanmcmccgbpdjahgfhkdea)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "ed028968-ab9b-5cca-acef-3b49305f72c1",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "jhdconbmbbefinocmnmpnokfilhmhplg",
+        "comment": "BestWallpaper NewTab Extension | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-24 | Version: 1.0.2",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.2\""
+          }
+        ]
+      },
+      {
+        "uuid": "b5eb6808-3a90-57d6-a686-820a8711edd8",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/jhdconbmbbefinocmnmpnokfilhmhplg",
+        "comment": "Chrome Web Store entry for BestWallpaper NewTab Extension (jhdconbmbbefinocmnmpnokfilhmhplg)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "15342301-aaaf-542b-9760-ad2fc31ffa44",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "65c3c3f89abe43b39e7339edc595d47b39182edd7872e46fc12e0f6c6df68549",
+        "comment": "SHA-256 of extension package for BestWallpaper NewTab Extension (jhdconbmbbefinocmnmpnokfilhmhplg)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "ba8195ca-88cf-51af-aab1-465860440ce8",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "mbopggmedddmneoefaoddhjgbegpihne",
+        "comment": "Paage Calendar | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-24 | Version: 0.2.2",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.2.2\""
+          }
+        ]
+      },
+      {
+        "uuid": "526c99e8-c56f-5f7a-ba48-fc862f79d098",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/mbopggmedddmneoefaoddhjgbegpihne",
+        "comment": "Chrome Web Store entry for Paage Calendar (mbopggmedddmneoefaoddhjgbegpihne)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "288e7020-d9b2-531c-acff-83dd4bd4b07f",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "a8267bbdc65644ff64116aa58f6c3f7dab532656cc55abefb5135fadc5f461e7",
+        "comment": "SHA-256 of extension package for Paage Calendar (mbopggmedddmneoefaoddhjgbegpihne)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "117debcd-b962-583b-bfc8-373ddffad947",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "hflojemabgibmpfglkkplckighemammb",
+        "comment": "B\u7ad9\u89c6\u9891\u7b14\u8bb0 | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-24 | Version: 0.5.3",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.5.3\""
+          }
+        ]
+      },
+      {
+        "uuid": "3ace3cfd-0f57-550d-9526-25e312cfa00e",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/hflojemabgibmpfglkkplckighemammb",
+        "comment": "Chrome Web Store entry for B\u7ad9\u89c6\u9891\u7b14\u8bb0 (hflojemabgibmpfglkkplckighemammb)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "5ee266e4-865b-5d15-b3c7-ef91aef580bb",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "98d4dec52ab52a35cbc90cc8f4a2325dcc2776d11e4680c01b5f3b43c9c9c6bc",
+        "comment": "SHA-256 of extension package for B\u7ad9\u89c6\u9891\u7b14\u8bb0 (hflojemabgibmpfglkkplckighemammb)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "41f7ffd9-1468-5095-a401-db259c210b17",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "pbcgbhjiijkcconamckbikgncddgbmgp",
+        "comment": "Easily Cache Cleaner | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-24 | Version: 0.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "e0455bad-5d6c-5394-ad78-0a926136dc98",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/pbcgbhjiijkcconamckbikgncddgbmgp",
+        "comment": "Chrome Web Store entry for Easily Cache Cleaner (pbcgbhjiijkcconamckbikgncddgbmgp)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "b045f416-41c9-5f48-a737-c9a9f377adf9",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "187620effd70ff92fd98fc35b4f194dd321a4a3b551c271987f6ae9b34341fa4",
+        "comment": "SHA-256 of extension package for Easily Cache Cleaner (pbcgbhjiijkcconamckbikgncddgbmgp)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "8827a362-4e83-523a-aa1b-b38300e26f42",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ljffhfmembgahfgfdcaaghjcipopgfbf",
+        "comment": "PolyFolio \u2014 Portfolio Analyzer for Polymarket | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-24 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "b36876cc-e838-53ac-bed0-b75fbf7525a5",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ljffhfmembgahfgfdcaaghjcipopgfbf",
+        "comment": "Chrome Web Store entry for PolyFolio \u2014 Portfolio Analyzer for Polymarket (ljffhfmembgahfgfdcaaghjcipopgfbf)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "244b223e-c11b-5dd2-b641-d036482f2755",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "a7dae57c27ad3d5a273f3a1f7275eb71de0bebfb8aa0e5cbc8a441df2df56ee1",
+        "comment": "SHA-256 of extension package for PolyFolio \u2014 Portfolio Analyzer for Polymarket (ljffhfmembgahfgfdcaaghjcipopgfbf)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "89ed1344-c85c-572b-bb09-2ecfa825d96d",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "mjbephbfdlicfajingmgbbiojcgambpb",
+        "comment": "B\u7ad9\u89c6\u9891\u7b14\u8bb0 | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-24 | Version: 0.5.4",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.5.4\""
+          }
+        ]
+      },
+      {
+        "uuid": "cc063f74-1f8a-5544-b5c1-cd847b24b467",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/mjbephbfdlicfajingmgbbiojcgambpb",
+        "comment": "Chrome Web Store entry for B\u7ad9\u89c6\u9891\u7b14\u8bb0 (mjbephbfdlicfajingmgbbiojcgambpb)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "f227ae77-e528-5804-b5d6-727e52749d4b",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "9d798617f114963c8b449fa5eabb1dffc3f78b3bcea86615970edf79ef97d7c7",
+        "comment": "SHA-256 of extension package for B\u7ad9\u89c6\u9891\u7b14\u8bb0 (mjbephbfdlicfajingmgbbiojcgambpb)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
       {
         "uuid": "8e8f179d-2427-5823-a086-cf226d9fa658",
         "type": "text",
