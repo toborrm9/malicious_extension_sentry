@@ -1,12 +1,102 @@
 {
   "feed_name": "malext_ - Community & Automated browser Extensions sentry",
   "feed_version": "1.0",
-  "generated": "2026-12-23T11:12:35Z",
+  "generated": "2026-12-24T09:50:20Z",
   "source": "https://github.com/toborrm9/malicious_extension_sentry",
   "dashboard": "https://malext.toborrm.com",
   "license": "TLP:CLEAR",
-  "total_indicators": 9145,
+  "total_indicators": 9154,
   "indicators": [
+    {
+      "extension_id": "dkhhnejepocephbbmempkgamoecoofmh",
+      "name": "Image Catcher",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-24",
+      "store_url": "https://chromewebstore.google.com/detail/dkhhnejepocephbbmempkgamoecoofmh",
+      "sha256": "0fb45c11c0b129b42e8560bba07d41baaae94ba8ba7f35af0ddcb7fbd46c714d",
+      "version": "1.3.0"
+    },
+    {
+      "extension_id": "dlkdpjeakdejonllegpgmjmeiohplhef",
+      "name": "HAVIT Desktop Alerts",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-24",
+      "store_url": "https://chromewebstore.google.com/detail/dlkdpjeakdejonllegpgmjmeiohplhef",
+      "sha256": "9cea753714ddba8d6981b57875824f9ae482b3d6593cbb909b2a9b80e94ddb8f",
+      "version": "1.2.0"
+    },
+    {
+      "extension_id": "goffbcmffkoanmcmccgbpdjahgfhkdea",
+      "name": "AAI Extension",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-24",
+      "store_url": "https://chromewebstore.google.com/detail/goffbcmffkoanmcmccgbpdjahgfhkdea",
+      "sha256": "5813f1c23e47b9aa18fc211d497e708691c3341aec55c56396e79ac9cfcd2022",
+      "version": "0.0.18"
+    },
+    {
+      "extension_id": "jhdconbmbbefinocmnmpnokfilhmhplg",
+      "name": "BestWallpaper NewTab Extension",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-24",
+      "store_url": "https://chromewebstore.google.com/detail/jhdconbmbbefinocmnmpnokfilhmhplg",
+      "sha256": "65c3c3f89abe43b39e7339edc595d47b39182edd7872e46fc12e0f6c6df68549",
+      "version": "1.0.2"
+    },
+    {
+      "extension_id": "mbopggmedddmneoefaoddhjgbegpihne",
+      "name": "Paage Calendar",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-24",
+      "store_url": "https://chromewebstore.google.com/detail/mbopggmedddmneoefaoddhjgbegpihne",
+      "sha256": "a8267bbdc65644ff64116aa58f6c3f7dab532656cc55abefb5135fadc5f461e7",
+      "version": "0.2.2"
+    },
+    {
+      "extension_id": "hflojemabgibmpfglkkplckighemammb",
+      "name": "B\u7ad9\u89c6\u9891\u7b14\u8bb0",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-24",
+      "store_url": "https://chromewebstore.google.com/detail/hflojemabgibmpfglkkplckighemammb",
+      "sha256": "98d4dec52ab52a35cbc90cc8f4a2325dcc2776d11e4680c01b5f3b43c9c9c6bc",
+      "version": "0.5.3"
+    },
+    {
+      "extension_id": "pbcgbhjiijkcconamckbikgncddgbmgp",
+      "name": "Easily Cache Cleaner",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-24",
+      "store_url": "https://chromewebstore.google.com/detail/pbcgbhjiijkcconamckbikgncddgbmgp",
+      "sha256": "187620effd70ff92fd98fc35b4f194dd321a4a3b551c271987f6ae9b34341fa4",
+      "version": "0.1"
+    },
+    {
+      "extension_id": "ljffhfmembgahfgfdcaaghjcipopgfbf",
+      "name": "PolyFolio \u2014 Portfolio Analyzer for Polymarket",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-24",
+      "store_url": "https://chromewebstore.google.com/detail/ljffhfmembgahfgfdcaaghjcipopgfbf",
+      "sha256": "a7dae57c27ad3d5a273f3a1f7275eb71de0bebfb8aa0e5cbc8a441df2df56ee1",
+      "version": "1.0.0"
+    },
+    {
+      "extension_id": "mjbephbfdlicfajingmgbbiojcgambpb",
+      "name": "B\u7ad9\u89c6\u9891\u7b14\u8bb0",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-24",
+      "store_url": "https://chromewebstore.google.com/detail/mjbephbfdlicfajingmgbbiojcgambpb",
+      "sha256": "9d798617f114963c8b449fa5eabb1dffc3f78b3bcea86615970edf79ef97d7c7",
+      "version": "0.5.4"
+    },
     {
       "extension_id": "mahcgcpkjgjmocbiamgifgplmhcmafkg",
       "name": "Extension Metamask",
