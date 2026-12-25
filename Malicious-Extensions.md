@@ -1,5 +1,29 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| dbmhljcacibnegghiijjoopcamaaiboo | PolyTracker – Smart Money Tracker for Polymarket | Policy Violation | Store Monitoring | 25/12/26 | No | Google Chrome
+| lmaaoejgcoaieeddmdpjpmhmbpepnckf | Haikyuu Wallpapers New Tab - Volleyball Anime Sports Backgrounds | Policy Violation | Store Monitoring | 25/12/26 | No | Google Chrome
+| njfdchnapomecaabnjccommkjocdklkg | Rewrite AI - Paraphrase & Rewrite Text | Malware | Store Monitoring | 25/12/26 | No | Google Chrome
+| jkbeggmpenineniihnhhabjgamcigoho | PolySmart — Smart Money Analyzer | Policy Violation | Store Monitoring | 25/12/26 | No | Google Chrome
+| cieojdhfggfnigdkglelnhkhbiaahdje | Axiom Memecoin Radar - Moguverse | Malware | Store Monitoring | 25/12/26 | No | Google Chrome
+| nchleijcifnaokeofekleikigcmeocaj | Tronflare Wallet | Bundling Unwanted Software | Store Monitoring | 25/12/26 | No | Google Chrome
+| badbkeijhncihdjkfapdifjlnlpdcdfn | Liberall OS — Connecteur LinkedIn | Policy Violation | Store Monitoring | 25/12/26 | No | Google Chrome
+| pjfnpejeheanhlachbipbagjiikchbjg | ReqRec | Policy Violation | Store Monitoring | 25/12/26 | No | Google Chrome
+| ilehdghopbppoghncaljabgaalneidia | CuponFY | Policy Violation | Store Monitoring | 25/12/26 | No | Google Chrome
+| fnpipcojmcnkacpopfaomgplijfckdkm | Datamask | Malware | Store Monitoring | 25/12/26 | No | Google Chrome
+| fhooimcmoljaidlgooibklaimlnpeppd | TaxPilot — UK Tax Return & Self Assessment | Policy Violation | Store Monitoring | 25/12/26 | No | Google Chrome
+| ockjgnfaggadgmckabdknpojiekjdboh | PolyPulse - Portfolio Analytics & Backtest for Polymarket | Policy Violation | Store Monitoring | 25/12/26 | No | Google Chrome
+| pnpigpjadcpmlfdldifmiieidldolikg | AlekLabs LinkedIn AI Comment | Policy Violation | Store Monitoring | 25/12/26 | No | Google Chrome
+| ngelnednbjinijfipdlcaaoeammlmofh | Stack Spy | Policy Violation | Store Monitoring | 25/12/26 | No | Google Chrome
+| fbogndmfpjjfebjalfnnmjcbadicoeil | Buzzmyear | Policy Violation | Store Monitoring | 25/12/26 | No | Google Chrome
+| ldjnippjinnbbapdphdcpfojmflpbhnc | Better Cursors – Custom Cursor for Chrome™ | Malware | Store Monitoring | 25/12/26 | No | Google Chrome
+| aipijodcegeonfbffkmlbajojjipfigl | GetToThePoint — YouTube | Policy Violation | Store Monitoring | 25/12/26 | No | Google Chrome
+| bogklllidldopmnegjobgklgndekehic | FlowVid: Batch Video Automation | Policy Violation | Store Monitoring | 25/12/26 | No | Google Chrome
+| benfiblmdipfooognnelmflpoleaanpb | Tollkit Wallet | Policy Violation | Store Monitoring | 25/12/26 | No | Google Chrome
+| feegolmjopkhabaiedegknjofkabmcph | Online math learning tool | Policy Violation | Store Monitoring | 25/12/26 | No | Google Chrome
+| hmmaegjidkkdcfcfhodcmfiepmdjkmcf | Lootbag by Planet-X | Policy Violation | Store Monitoring | 25/12/26 | No | Google Chrome
+| gnooopplnmndieoelbagclpobcppknbo | Neuralwriter — AI Text Paraphraser | Malware | Store Monitoring | 25/12/26 | No | Google Chrome
+| ogcpbhbjncimifeddnganmnenhmigkhe | Rust+ Helper | Malware | [socket.dev](https://socket.dev/blog/rust-steam-chrome-extensions#Indicators-of-Compromise-(IOCs)) | 24/12/26 | No | Google Chrome
+| opdgebcofolhljbpplokmaomdjeiinne | Rust+ Helper | Malware | [socket.dev](https://socket.dev/blog/rust-steam-chrome-extensions#Indicators-of-Compromise-(IOCs)) | 24/12/26 | No | Google Chrome
 | dkhhnejepocephbbmempkgamoecoofmh | Image Catcher | Policy Violation | Store Monitoring | 24/12/26 | No | Google Chrome
 | dlkdpjeakdejonllegpgmjmeiohplhef | HAVIT Desktop Alerts | Policy Violation | Store Monitoring | 24/12/26 | No | Google Chrome
 | goffbcmffkoanmcmccgbpdjahgfhkdea | AAI Extension | Policy Violation | Store Monitoring | 24/12/26 | No | Google Chrome
