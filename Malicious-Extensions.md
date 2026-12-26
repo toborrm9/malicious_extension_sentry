@@ -1,5 +1,17 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| cokaeiijnnpcfaoehijmdfcgbkpffgbh | BetterWASYA | Policy Violation | Store Monitoring | 26/12/26 | No | Google Chrome
+| gfmhndkkkmdphgkfgmfebmcjgdiepdbd | ACCA - Apty Client | Policy Violation | Store Monitoring | 26/12/26 | No | Google Chrome
+| flapijikbhkbdhnakpdkallbmhilepgg | CVM Wallet | Policy Violation | Store Monitoring | 26/12/26 | No | Google Chrome
+| kcckaflihlekjindlllpbmehicabceli | FlashFire BDA Attendance | Bundling Unwanted Software | Store Monitoring | 26/12/26 | No | Google Chrome
+| hablikklkgpgkhikhenkbfaclgcgdmmk | Tuff Media | Policy Violation | Store Monitoring | 26/12/26 | No | Google Chrome
+| fekfoekkdjongdpphnngadkcpahdpjpc | HubSpot Dark Mode | Policy Violation | Store Monitoring | 26/12/26 | No | Google Chrome
+| ahjdidippfegamnnooginglegkdkpkki | Video Downloader Flow | Policy Violation | Store Monitoring | 26/12/26 | No | Google Chrome
+| nomfoahdhfifogmpiliacojhcehabdod | Proxima Wallet (unofficial) | Policy Violation | Store Monitoring | 26/12/26 | No | Google Chrome
+| kfifhepnnnhmolpalobihagijhijbdfg | PolyAnalytics — PolyMarket Analytics | Policy Violation | Store Monitoring | 26/12/26 | No | Google Chrome
+| mnagkbcoljhgobcjgkohicggppgefibm | FlashFire Job Scraper → Dashboard Direct | Bundling Unwanted Software | Store Monitoring | 26/12/26 | No | Google Chrome
+| bgddejjmhilkdllbakkgddjodommlimc | Bitcoin Price Ticker | Bundling Unwanted Software | Store Monitoring | 26/12/26 | No | Google Chrome
+| llendblljmalpjakenfmllaajhblkcim | CareerOS Capture | Policy Violation | Store Monitoring | 25/12/26 | No | Google Chrome
 | dbmhljcacibnegghiijjoopcamaaiboo | PolyTracker – Smart Money Tracker for Polymarket | Policy Violation | Store Monitoring | 25/12/26 | No | Google Chrome
 | lmaaoejgcoaieeddmdpjpmhmbpepnckf | Haikyuu Wallpapers New Tab - Volleyball Anime Sports Backgrounds | Policy Violation | Store Monitoring | 25/12/26 | No | Google Chrome
 | njfdchnapomecaabnjccommkjocdklkg | Rewrite AI - Paraphrase & Rewrite Text | Malware | Store Monitoring | 25/12/26 | No | Google Chrome
@@ -1379,6 +1391,7 @@
 | njibjcjojblgkcoldniggljlokplbjhb | Land Automation Software | Policy Violation | Store Monitoring | 19/10/26 | No | Google Chrome
 | elnanopkpogbhmgppdoapkjlfigecncf | ChatGPT For Chrome - ChatGPT assistant | Policy Violation | Store Monitoring | 19/10/26 | No | Google Chrome
 | mllkpgcojiooenmengajhkailfjocond | Chatgpt For Gmail | Policy Violation | Store Monitoring | 19/10/26 | No | Google Chrome
+| lmkbacflmdfkdhcnbeaifnfmjmgcmcla | EML to PDF | Policy Violation | Store Monitoring | 18/10/26 | No | Google Chrome
 | cboecflpcgaclbfohkdenpfobnjmipnd | Fodder Flow | Policy Violation | Store Monitoring | 18/10/26 | No | Google Chrome
 | fgmddiabkenakmceobcpjmkpkklljgig | ClassJoner — Автопроходження тестів (На Урок, Всеосвіта) | Policy Violation | Store Monitoring | 18/10/26 | No | Google Chrome
 | iphaoiabjcdamkamohhjchkbppceklip | Jev Tab Groups | Policy Violation | Store Monitoring | 18/10/26 | No | Google Chrome
