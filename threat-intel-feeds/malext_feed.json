@@ -1,12 +1,162 @@
 {
   "feed_name": "malext_ - Community & Automated browser Extensions sentry",
   "feed_version": "1.0",
-  "generated": "2026-12-26T13:39:01Z",
+  "generated": "2026-12-27T17:40:17Z",
   "source": "https://github.com/toborrm9/malicious_extension_sentry",
   "dashboard": "https://malext.toborrm.com",
   "license": "TLP:CLEAR",
-  "total_indicators": 9191,
+  "total_indicators": 9206,
   "indicators": [
+    {
+      "extension_id": "cgaghnpgecpbcjclbggfboeplfkbodfk",
+      "name": "Wallpapers - New Tab",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-27",
+      "store_url": "https://chromewebstore.google.com/detail/cgaghnpgecpbcjclbggfboeplfkbodfk",
+      "sha256": "c7bcb1210d4bba3df87458d97dab6c7537b24b8d7db0b09d8e777b46aac64ceb",
+      "version": "1.0.7"
+    },
+    {
+      "extension_id": "camehnmblaepddkpmenfhhgjcfepnljm",
+      "name": "Sell Seva Command Center",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-27",
+      "store_url": "https://chromewebstore.google.com/detail/camehnmblaepddkpmenfhhgjcfepnljm",
+      "sha256": "2628634a328e36e5faa4972ffa10e0bcbe4a738d1d0c842ddaf6c286a7702621",
+      "version": "0.4.26"
+    },
+    {
+      "extension_id": "nkfogjbcmkopjdkaagfalbkonmglampd",
+      "name": "Venci \u2014 Mapeamento de Processo",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-27",
+      "store_url": "https://chromewebstore.google.com/detail/nkfogjbcmkopjdkaagfalbkonmglampd",
+      "sha256": "3abd79a7a59804badbdf77a8db1eff5e4ad9eddc8bdad3bb12a6419ef9bc0786",
+      "version": "0.8.0"
+    },
+    {
+      "extension_id": "giaemfimhgjgbdmppnkhjaklemanbdba",
+      "name": "ALLPARTS \u2014 \u043f\u0440\u043e\u0440\u0430\u0445\u0443\u043d\u043e\u043a \u0442\u043e\u0432\u0430\u0440\u0443",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-27",
+      "store_url": "https://chromewebstore.google.com/detail/giaemfimhgjgbdmppnkhjaklemanbdba",
+      "sha256": "fec2050b062dc5fd5b39e0605cda52d516b922d4eb44df3d17512a8901295047",
+      "version": "2.0.50"
+    },
+    {
+      "extension_id": "hhcfonmapcabjmaghpapehegbmhdceim",
+      "name": "ShopeeStatX",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-27",
+      "store_url": "https://chromewebstore.google.com/detail/hhcfonmapcabjmaghpapehegbmhdceim",
+      "sha256": "41b71ed65c8de6482a03a39e5168b376cd6a921df29b7d183e4d873e36dd26ae",
+      "version": "3.5.0"
+    },
+    {
+      "extension_id": "dfheiakliedokngdbccpnlliiagfdepe",
+      "name": "Pixel Fixer: Pixel Perfect Design Overlay & Visual QA",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-27",
+      "store_url": "https://chromewebstore.google.com/detail/dfheiakliedokngdbccpnlliiagfdepe",
+      "sha256": "76a8027fde3f8b2108eaf5b5efa5bed45de0d0b231a1f0c5f24dbbbc8bbcafb2",
+      "version": "0.4.1"
+    },
+    {
+      "extension_id": "ljacnejhkdgiohocknpppdinooeppgfi",
+      "name": "Bright Flow Tab",
+      "source": "MalExt Analysis",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-26",
+      "store_url": "https://chromewebstore.google.com/detail/ljacnejhkdgiohocknpppdinooeppgfi",
+      "sha256": "e53bb56e15b100d0b3f9dae92b3c7b1b3020f6f5931e1f2d49c8fa68e121b7bd",
+      "version": "3.0.47"
+    },
+    {
+      "extension_id": "pinapjolhmhnobfhcpdlfgldnpdpepga",
+      "name": "Sakura Zen Tab",
+      "source": "MalExt Analysis",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-26",
+      "store_url": "https://chromewebstore.google.com/detail/pinapjolhmhnobfhcpdlfgldnpdpepga",
+      "sha256": "d746723f3799df386e3b1584029de2d0c40cb6b98792b26fc6de3be915a4c74a",
+      "version": "3.0.47"
+    },
+    {
+      "extension_id": "nnmphnoclgiiafimdklilgkifgbonele",
+      "name": "Bright Winter Magic \u2013 Live Winter Wallpapers",
+      "source": "MalExt Analysis",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-26",
+      "store_url": "https://chromewebstore.google.com/detail/nnmphnoclgiiafimdklilgkifgbonele",
+      "sha256": "cad55d24e00743144d8481cd1996050aaf9d80aa29b3b501509b6a34ff414f5e",
+      "version": "3.0.49"
+    },
+    {
+      "extension_id": "hnainedkimenbjdfhkmjbnkhoemmmpfl",
+      "name": "Caribbean Beach Retreat New Tab",
+      "source": "MalExt Analysis",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-26",
+      "store_url": "https://chromewebstore.google.com/detail/hnainedkimenbjdfhkmjbnkhoemmmpfl",
+      "sha256": "d6fdd4c6adeac27c239cbebadd2c947f9f081bafec2a1f5a0d9c47c97d8b3d51",
+      "version": "3.0.47"
+    },
+    {
+      "extension_id": "ekdfoccbpilaoleahfhddgaofaeojclo",
+      "name": "Cozy Cottage Interactive New Tab",
+      "source": "MalExt Analysis",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-26",
+      "store_url": "https://chromewebstore.google.com/detail/ekdfoccbpilaoleahfhddgaofaeojclo",
+      "sha256": "49e3eb76212a7b341575f7ee309e2206a61bf1b7f32ee74516bc08658847dacb",
+      "version": "3.0.49"
+    },
+    {
+      "extension_id": "jcfgdehfikglmikcdaiddmimpfeenedd",
+      "name": "Searchin' Private Secure Browsing",
+      "source": "MalExt Analysis",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-26",
+      "store_url": "https://chromewebstore.google.com/detail/jcfgdehfikglmikcdaiddmimpfeenedd",
+      "sha256": "719acccd3aa4084a7a1b7c53eb7e1f4693ad5f0cdceaeae4fc90f46fb4d7ede1",
+      "version": "2.0.7"
+    },
+    {
+      "extension_id": "gfpbibcndeamlknpijfmdbjamfibiaib",
+      "name": "My Search Tab",
+      "source": "MalExt Analysis",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-26",
+      "store_url": "https://chromewebstore.google.com/detail/gfpbibcndeamlknpijfmdbjamfibiaib",
+      "sha256": "ee7bfbbb6907db032a262daea7772f65d50244049dc8ab3cb45b62a70fc36d92",
+      "version": "1.0.1"
+    },
+    {
+      "extension_id": "nlbfanikbacnomblihilpfmfebmgjlfo",
+      "name": "ELIA IA CRM",
+      "source": "https://malext.io/reports/WaSteal/",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-26",
+      "store_url": "https://chromewebstore.google.com/detail/nlbfanikbacnomblihilpfmfebmgjlfo",
+      "sha256": "d30d086a2a599c6eed0d5f27b83b66a32cb812455429f422013147617b2b963e",
+      "version": "9.5.3.96"
+    },
+    {
+      "extension_id": "ogbnfiglnhiobeclplhefpenfibmhcbj",
+      "name": "Zapium CRM",
+      "source": "https://malext.io/reports/WaSteal/",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-26",
+      "store_url": "https://chromewebstore.google.com/detail/ogbnfiglnhiobeclplhefpenfibmhcbj",
+      "sha256": "6bab4e38f8dac1ae61f9a502c700bc9a6640baf148eb2c7c5749573049a72a6c",
+      "version": "7.4.3.82"
+    },
     {
       "extension_id": "cokaeiijnnpcfaoehijmdfcgbkpffgbh",
       "name": "BetterWASYA",
