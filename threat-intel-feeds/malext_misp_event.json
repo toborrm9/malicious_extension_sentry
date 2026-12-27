@@ -4,8 +4,8 @@
     "threat_level_id": "2",
     "analysis": "2",
     "distribution": "3",
-    "date": "2026-12-26",
-    "timestamp": "1798292343",
+    "date": "2026-12-27",
+    "timestamp": "1798393218",
     "published": false,
     "uuid": "9e2a5419-1124-5382-a39f-fd4332780413",
     "Orgc": {
@@ -27,6 +27,696 @@
       }
     ],
     "Attribute": [
+      {
+        "uuid": "513b4c5c-9a2f-5cb6-939a-776da0ef9f9f",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "cgaghnpgecpbcjclbggfboeplfkbodfk",
+        "comment": "Wallpapers - New Tab | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-27 | Version: 1.0.7",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.7\""
+          }
+        ]
+      },
+      {
+        "uuid": "8209dd0e-c86c-5c8e-aec8-e74ef2509e59",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/cgaghnpgecpbcjclbggfboeplfkbodfk",
+        "comment": "Chrome Web Store entry for Wallpapers - New Tab (cgaghnpgecpbcjclbggfboeplfkbodfk)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "bf9a5e86-e65e-5164-bc51-78e6a01e820a",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "c7bcb1210d4bba3df87458d97dab6c7537b24b8d7db0b09d8e777b46aac64ceb",
+        "comment": "SHA-256 of extension package for Wallpapers - New Tab (cgaghnpgecpbcjclbggfboeplfkbodfk)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "259d5717-49d5-59e8-844a-d11f3cf8ef6a",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "camehnmblaepddkpmenfhhgjcfepnljm",
+        "comment": "Sell Seva Command Center | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-27 | Version: 0.4.26",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.4.26\""
+          }
+        ]
+      },
+      {
+        "uuid": "67baa3f4-b767-5fbd-922f-f49cb67fd811",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/camehnmblaepddkpmenfhhgjcfepnljm",
+        "comment": "Chrome Web Store entry for Sell Seva Command Center (camehnmblaepddkpmenfhhgjcfepnljm)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "f905b253-7321-5a4a-81e2-6581e9a2979e",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "2628634a328e36e5faa4972ffa10e0bcbe4a738d1d0c842ddaf6c286a7702621",
+        "comment": "SHA-256 of extension package for Sell Seva Command Center (camehnmblaepddkpmenfhhgjcfepnljm)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "8d6ee4a7-c4ef-567a-8199-d0633d4382f1",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "nkfogjbcmkopjdkaagfalbkonmglampd",
+        "comment": "Venci \u2014 Mapeamento de Processo | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-27 | Version: 0.8.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.8.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "283f1c06-6776-56ec-bb6c-aee476cd9e1a",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/nkfogjbcmkopjdkaagfalbkonmglampd",
+        "comment": "Chrome Web Store entry for Venci \u2014 Mapeamento de Processo (nkfogjbcmkopjdkaagfalbkonmglampd)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "369137d6-c11c-5036-b5bc-fc5bafa4002b",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "3abd79a7a59804badbdf77a8db1eff5e4ad9eddc8bdad3bb12a6419ef9bc0786",
+        "comment": "SHA-256 of extension package for Venci \u2014 Mapeamento de Processo (nkfogjbcmkopjdkaagfalbkonmglampd)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "901371f1-73f4-5c91-9f1d-cd9641644de2",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "giaemfimhgjgbdmppnkhjaklemanbdba",
+        "comment": "ALLPARTS \u2014 \u043f\u0440\u043e\u0440\u0430\u0445\u0443\u043d\u043e\u043a \u0442\u043e\u0432\u0430\u0440\u0443 | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-27 | Version: 2.0.50",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"2.0.50\""
+          }
+        ]
+      },
+      {
+        "uuid": "e8e2208d-3eff-54bc-ad03-b5aed9729395",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/giaemfimhgjgbdmppnkhjaklemanbdba",
+        "comment": "Chrome Web Store entry for ALLPARTS \u2014 \u043f\u0440\u043e\u0440\u0430\u0445\u0443\u043d\u043e\u043a \u0442\u043e\u0432\u0430\u0440\u0443 (giaemfimhgjgbdmppnkhjaklemanbdba)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "d58cc55c-e41b-5c8a-b767-afa5613f2d2f",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "fec2050b062dc5fd5b39e0605cda52d516b922d4eb44df3d17512a8901295047",
+        "comment": "SHA-256 of extension package for ALLPARTS \u2014 \u043f\u0440\u043e\u0440\u0430\u0445\u0443\u043d\u043e\u043a \u0442\u043e\u0432\u0430\u0440\u0443 (giaemfimhgjgbdmppnkhjaklemanbdba)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "9aebca43-860b-52e3-93a8-d069471c370e",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "hhcfonmapcabjmaghpapehegbmhdceim",
+        "comment": "ShopeeStatX | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-27 | Version: 3.5.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"3.5.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "653e8c2b-ca1e-586f-bf05-9dfe730ac995",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/hhcfonmapcabjmaghpapehegbmhdceim",
+        "comment": "Chrome Web Store entry for ShopeeStatX (hhcfonmapcabjmaghpapehegbmhdceim)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "fa30f3f5-8963-502d-9d7f-c12a6132f0ed",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "41b71ed65c8de6482a03a39e5168b376cd6a921df29b7d183e4d873e36dd26ae",
+        "comment": "SHA-256 of extension package for ShopeeStatX (hhcfonmapcabjmaghpapehegbmhdceim)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "a58ad2d4-3246-5aca-83d4-e65830cd1c1a",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "dfheiakliedokngdbccpnlliiagfdepe",
+        "comment": "Pixel Fixer: Pixel Perfect Design Overlay & Visual QA | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-27 | Version: 0.4.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.4.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "5d42b323-3eb3-5a82-bd52-87e5d194ae8f",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/dfheiakliedokngdbccpnlliiagfdepe",
+        "comment": "Chrome Web Store entry for Pixel Fixer: Pixel Perfect Design Overlay & Visual QA (dfheiakliedokngdbccpnlliiagfdepe)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "42a9d87a-e688-5a0a-87b9-6a6ba156a7f1",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "76a8027fde3f8b2108eaf5b5efa5bed45de0d0b231a1f0c5f24dbbbc8bbcafb2",
+        "comment": "SHA-256 of extension package for Pixel Fixer: Pixel Perfect Design Overlay & Visual QA (dfheiakliedokngdbccpnlliiagfdepe)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "ef535f7a-ad3b-51ff-8658-6e0d5dd365ab",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ljacnejhkdgiohocknpppdinooeppgfi",
+        "comment": "Bright Flow Tab | Source: MalExt Analysis | Store: Google Chrome | Added: 2026-12-26 | Version: 3.0.47",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"MalExt Analysis\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"3.0.47\""
+          }
+        ]
+      },
+      {
+        "uuid": "093df88b-2c30-597c-9bb8-5c61ce147aa6",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ljacnejhkdgiohocknpppdinooeppgfi",
+        "comment": "Chrome Web Store entry for Bright Flow Tab (ljacnejhkdgiohocknpppdinooeppgfi)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "cffc41d7-9c35-5595-81c9-14e7152383c0",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "e53bb56e15b100d0b3f9dae92b3c7b1b3020f6f5931e1f2d49c8fa68e121b7bd",
+        "comment": "SHA-256 of extension package for Bright Flow Tab (ljacnejhkdgiohocknpppdinooeppgfi)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "e21d2fc7-f8e2-5ca0-b22c-ab3c980b3139",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "pinapjolhmhnobfhcpdlfgldnpdpepga",
+        "comment": "Sakura Zen Tab | Source: MalExt Analysis | Store: Google Chrome | Added: 2026-12-26 | Version: 3.0.47",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"MalExt Analysis\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"3.0.47\""
+          }
+        ]
+      },
+      {
+        "uuid": "faaf604f-d423-5257-b9e7-aee07d2d4505",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/pinapjolhmhnobfhcpdlfgldnpdpepga",
+        "comment": "Chrome Web Store entry for Sakura Zen Tab (pinapjolhmhnobfhcpdlfgldnpdpepga)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "e64b9030-6d1c-52aa-8f49-b4fed9d7c04f",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "d746723f3799df386e3b1584029de2d0c40cb6b98792b26fc6de3be915a4c74a",
+        "comment": "SHA-256 of extension package for Sakura Zen Tab (pinapjolhmhnobfhcpdlfgldnpdpepga)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "1c2de049-1437-55d6-87d3-033fce146cdc",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "nnmphnoclgiiafimdklilgkifgbonele",
+        "comment": "Bright Winter Magic \u2013 Live Winter Wallpapers | Source: MalExt Analysis | Store: Google Chrome | Added: 2026-12-26 | Version: 3.0.49",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"MalExt Analysis\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"3.0.49\""
+          }
+        ]
+      },
+      {
+        "uuid": "b5d74c07-e475-52a5-812f-af4ec195f668",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/nnmphnoclgiiafimdklilgkifgbonele",
+        "comment": "Chrome Web Store entry for Bright Winter Magic \u2013 Live Winter Wallpapers (nnmphnoclgiiafimdklilgkifgbonele)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "55c2eabd-4bb9-5210-8fbd-4f823e8d4aa0",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "cad55d24e00743144d8481cd1996050aaf9d80aa29b3b501509b6a34ff414f5e",
+        "comment": "SHA-256 of extension package for Bright Winter Magic \u2013 Live Winter Wallpapers (nnmphnoclgiiafimdklilgkifgbonele)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "81fd8257-3f05-5d28-a2e9-b39c06f61308",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "hnainedkimenbjdfhkmjbnkhoemmmpfl",
+        "comment": "Caribbean Beach Retreat New Tab | Source: MalExt Analysis | Store: Google Chrome | Added: 2026-12-26 | Version: 3.0.47",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"MalExt Analysis\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"3.0.47\""
+          }
+        ]
+      },
+      {
+        "uuid": "b60161d7-49f2-5ded-a82e-acf418c73adc",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/hnainedkimenbjdfhkmjbnkhoemmmpfl",
+        "comment": "Chrome Web Store entry for Caribbean Beach Retreat New Tab (hnainedkimenbjdfhkmjbnkhoemmmpfl)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "cb23a8b0-5f06-51aa-8a68-160bd33d4a29",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "d6fdd4c6adeac27c239cbebadd2c947f9f081bafec2a1f5a0d9c47c97d8b3d51",
+        "comment": "SHA-256 of extension package for Caribbean Beach Retreat New Tab (hnainedkimenbjdfhkmjbnkhoemmmpfl)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "30f503f3-65c2-5fce-a7b6-49c953cae97a",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ekdfoccbpilaoleahfhddgaofaeojclo",
+        "comment": "Cozy Cottage Interactive New Tab | Source: MalExt Analysis | Store: Google Chrome | Added: 2026-12-26 | Version: 3.0.49",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"MalExt Analysis\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"3.0.49\""
+          }
+        ]
+      },
+      {
+        "uuid": "164ee4c6-b301-5265-a91e-c83eca570031",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ekdfoccbpilaoleahfhddgaofaeojclo",
+        "comment": "Chrome Web Store entry for Cozy Cottage Interactive New Tab (ekdfoccbpilaoleahfhddgaofaeojclo)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "c9da3db7-20e5-5a5c-bab0-cb0a7f603fe0",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "49e3eb76212a7b341575f7ee309e2206a61bf1b7f32ee74516bc08658847dacb",
+        "comment": "SHA-256 of extension package for Cozy Cottage Interactive New Tab (ekdfoccbpilaoleahfhddgaofaeojclo)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "964ae5ee-2115-5879-a2be-1a47652577dc",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "jcfgdehfikglmikcdaiddmimpfeenedd",
+        "comment": "Searchin' Private Secure Browsing | Source: MalExt Analysis | Store: Google Chrome | Added: 2026-12-26 | Version: 2.0.7",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"MalExt Analysis\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"2.0.7\""
+          }
+        ]
+      },
+      {
+        "uuid": "43512b11-1f46-57ee-a173-8872a7cdcb08",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/jcfgdehfikglmikcdaiddmimpfeenedd",
+        "comment": "Chrome Web Store entry for Searchin' Private Secure Browsing (jcfgdehfikglmikcdaiddmimpfeenedd)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "4afcf732-a07e-55c5-9f7d-642b6d8a1274",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "719acccd3aa4084a7a1b7c53eb7e1f4693ad5f0cdceaeae4fc90f46fb4d7ede1",
+        "comment": "SHA-256 of extension package for Searchin' Private Secure Browsing (jcfgdehfikglmikcdaiddmimpfeenedd)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "6c95109d-a59b-58df-93ae-9bf07c5de50d",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "gfpbibcndeamlknpijfmdbjamfibiaib",
+        "comment": "My Search Tab | Source: MalExt Analysis | Store: Google Chrome | Added: 2026-12-26 | Version: 1.0.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"MalExt Analysis\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "4b0679b4-c40e-553f-95f9-bcdaddf9ab08",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/gfpbibcndeamlknpijfmdbjamfibiaib",
+        "comment": "Chrome Web Store entry for My Search Tab (gfpbibcndeamlknpijfmdbjamfibiaib)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "62c0b2a0-728a-58cf-b2da-77d6875577a6",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "ee7bfbbb6907db032a262daea7772f65d50244049dc8ab3cb45b62a70fc36d92",
+        "comment": "SHA-256 of extension package for My Search Tab (gfpbibcndeamlknpijfmdbjamfibiaib)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "41895600-ebd7-5ac2-a216-44ce7d112aba",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "nlbfanikbacnomblihilpfmfebmgjlfo",
+        "comment": "ELIA IA CRM | Source: https://malext.io/reports/WaSteal/ | Store: Google Chrome | Added: 2026-12-26 | Version: 9.5.3.96",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://malext.io/reports/WaSteal/\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"9.5.3.96\""
+          }
+        ]
+      },
+      {
+        "uuid": "8b36970b-8e48-5e2a-a9a7-89b4b6cebe94",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/nlbfanikbacnomblihilpfmfebmgjlfo",
+        "comment": "Chrome Web Store entry for ELIA IA CRM (nlbfanikbacnomblihilpfmfebmgjlfo)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "9a2f4958-4d34-52de-bd1c-554e5ad9aa00",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "d30d086a2a599c6eed0d5f27b83b66a32cb812455429f422013147617b2b963e",
+        "comment": "SHA-256 of extension package for ELIA IA CRM (nlbfanikbacnomblihilpfmfebmgjlfo)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "f154cc30-007b-5bea-bc4e-d50f8a042ff7",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ogbnfiglnhiobeclplhefpenfibmhcbj",
+        "comment": "Zapium CRM | Source: https://malext.io/reports/WaSteal/ | Store: Google Chrome | Added: 2026-12-26 | Version: 7.4.3.82",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"https://malext.io/reports/WaSteal/\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"7.4.3.82\""
+          }
+        ]
+      },
+      {
+        "uuid": "03498ca4-5485-59dc-a0b3-ed238975459d",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ogbnfiglnhiobeclplhefpenfibmhcbj",
+        "comment": "Chrome Web Store entry for Zapium CRM (ogbnfiglnhiobeclplhefpenfibmhcbj)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "fdd5c07f-2543-5951-8d19-032e6d2cbc7c",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "6bab4e38f8dac1ae61f9a502c700bc9a6640baf148eb2c7c5749573049a72a6c",
+        "comment": "SHA-256 of extension package for Zapium CRM (ogbnfiglnhiobeclplhefpenfibmhcbj)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
       {
         "uuid": "cef9cbdb-0e53-54e6-a4c6-20546f096f25",
         "type": "text",
