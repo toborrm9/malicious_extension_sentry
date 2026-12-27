@@ -1,5 +1,20 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| cgaghnpgecpbcjclbggfboeplfkbodfk | Wallpapers - New Tab | Policy Violation | Store Monitoring | 27/12/26 | No | Google Chrome
+| camehnmblaepddkpmenfhhgjcfepnljm | Sell Seva Command Center | Policy Violation | Store Monitoring | 27/12/26 | No | Google Chrome
+| nkfogjbcmkopjdkaagfalbkonmglampd | Venci — Mapeamento de Processo | Policy Violation | Store Monitoring | 27/12/26 | No | Google Chrome
+| giaemfimhgjgbdmppnkhjaklemanbdba | ALLPARTS — прорахунок товару | Policy Violation | Store Monitoring | 27/12/26 | No | Google Chrome
+| hhcfonmapcabjmaghpapehegbmhdceim | ShopeeStatX | Potentially Unwanted | Store Monitoring | 27/12/26 | No | Google Chrome
+| dfheiakliedokngdbccpnlliiagfdepe | Pixel Fixer: Pixel Perfect Design Overlay & Visual QA | Potentially Unwanted | Store Monitoring | 27/12/26 | No | Google Chrome
+| ljacnejhkdgiohocknpppdinooeppgfi | Bright Flow Tab | Search Hijacking | MalExt Analysis | 26/12/26 | No | Google Chrome
+| pinapjolhmhnobfhcpdlfgldnpdpepga | Sakura Zen Tab | Search Hijacking | MalExt Analysis | 26/12/26 | No | Google Chrome
+| nnmphnoclgiiafimdklilgkifgbonele | Bright Winter Magic – Live Winter Wallpapers | Search Hijacking | MalExt Analysis | 26/12/26 | No | Google Chrome
+| hnainedkimenbjdfhkmjbnkhoemmmpfl | Caribbean Beach Retreat New Tab | Search Hijacking | MalExt Analysis | 26/12/26 | No | Google Chrome
+| ekdfoccbpilaoleahfhddgaofaeojclo | Cozy Cottage Interactive New Tab | Search Hijacking | MalExt Analysis | 26/12/26 | No | Google Chrome
+| jcfgdehfikglmikcdaiddmimpfeenedd | Searchin' Private Secure Browsing | Search Hijacking | MalExt Analysis | 26/12/26 | No | Google Chrome
+| gfpbibcndeamlknpijfmdbjamfibiaib | My Search Tab | Search Hijacking | MalExt Analysis | 26/12/26 | No | Google Chrome
+| nlbfanikbacnomblihilpfmfebmgjlfo | ELIA IA CRM | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 26/12/26 | No | Google Chrome
+| ogbnfiglnhiobeclplhefpenfibmhcbj | Zapium CRM | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 26/12/26 | No | Google Chrome
 | cokaeiijnnpcfaoehijmdfcgbkpffgbh | BetterWASYA | Policy Violation | Store Monitoring | 26/12/26 | No | Google Chrome
 | gfmhndkkkmdphgkfgmfebmcjgdiepdbd | ACCA - Apty Client | Policy Violation | Store Monitoring | 26/12/26 | No | Google Chrome
 | flapijikbhkbdhnakpdkallbmhilepgg | CVM Wallet | Policy Violation | Store Monitoring | 26/12/26 | No | Google Chrome
