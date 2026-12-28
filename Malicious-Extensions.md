@@ -1,5 +1,21 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| oabhbcfohadbdpobnhmgkdckffimmoma | Ovo (Variant) | Adware | MalExt Analysis | 28/12/26 | No | Google Chrome
+| ndikjkfklighbbbhdgpljhnpkpoecegc | Drift Boss | Adware | MalExt Analysis | 28/12/26 | No | Google Chrome
+| ldljekjgknnaminklaimfkojkjkcjmfd | Ovo | Adware | MalExt Analysis | 28/12/26 | No | Google Chrome
+| klohpimcfoigacfmpjphphkefgjabina | Cookie Clicker 2 | Adware | MalExt Analysis | 28/12/26 | No | Google Chrome
+| kgilhoiaknpcfdalfkiplmnipgmandon | Minesweeper | Adware | MalExt Analysis | 28/12/26 | No | Google Chrome
+| jkhbpdpgladnpclnojlbgmgfmdgmgihl | Papa's Pizzeria | Adware | MalExt Analysis | 28/12/26 | No | Google Chrome
+| jccglcagokmijdafppchmkmfcbbgodjo | Slope Unblocked | Adware | MalExt Analysis | 28/12/26 | No | Google Chrome
+| hajeicfiocmnejgkjgoikhoaegabjdaf | Sudoku | Adware | MalExt Analysis | 28/12/26 | No | Google Chrome
+| hnenholdmdhkloffpghjlpnlakmfanfk | Drifting Games | Adware | MalExt Analysis | 28/12/26 | No | Google Chrome
+| dahcmbkpnhdaghjbbbmbjjgkkgfkbmfg | Kick the Buddy | Adware | MalExt Analysis | 28/12/26 | No | Google Chrome
+| gmnefdebaalbmodgidfgfldlchochdkf | Getaway Shootout | Adware | MalExt Analysis | 28/12/26 | No | Google Chrome
+| gjlgjikmnodohlpoknhpdleacfpbaedb | World's Hardest Game | Adware | MalExt Analysis | 28/12/26 | No | Google Chrome
+| cjanbkhjipdmeihkomnpmbogbjcielck | Ragdoll Hit | Adware | MalExt Analysis | 28/12/26 | No | Google Chrome
+| ceemofbalgobkafgdpaifldgbhdjkjon | Plants vs Zombies | Adware | MalExt Analysis | 28/12/26 | No | Google Chrome
+| bicfhlopppnemhkpfljgoaiphpeceijh | Stickman Hook | Adware | MalExt Analysis | 28/12/26 | No | Google Chrome
+| iaknchmmdhcppiphfpagkeadlpagiael | Deep Fishing | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2#Indicators-of-Compromise-(IOCs)) | 28/12/26 | No | Google Chrome
 | hgoacnagoneapppdjmamhbeelgncojfj | Squid Game Cursors | Bundling Unwanted Software | Store Monitoring | 28/12/26 | No | Google Chrome
 | maoplbhnknejaihbpgpjkgmfgdgcakia | gTab Manager | Policy Violation | Store Monitoring | 28/12/26 | No | Google Chrome
 | gaeoekabahfpnfpoplbhjmgdbbekmana | Among Us Squid Game Cursors | Bundling Unwanted Software | Store Monitoring | 28/12/26 | No | Google Chrome
@@ -18,8 +34,8 @@
 | camehnmblaepddkpmenfhhgjcfepnljm | Sell Seva Command Center | Policy Violation | Store Monitoring | 27/12/26 | No | Google Chrome
 | nkfogjbcmkopjdkaagfalbkonmglampd | Venci — Mapeamento de Processo | Policy Violation | Store Monitoring | 27/12/26 | No | Google Chrome
 | giaemfimhgjgbdmppnkhjaklemanbdba | ALLPARTS — прорахунок товару | Policy Violation | Store Monitoring | 27/12/26 | No | Google Chrome
-| hhcfonmapcabjmaghpapehegbmhdceim | ShopeeStatX | Potentially Unwanted | Store Monitoring | 27/12/26 | No | Google Chrome
-| dfheiakliedokngdbccpnlliiagfdepe | Pixel Fixer: Pixel Perfect Design Overlay & Visual QA | Potentially Unwanted | Store Monitoring | 27/12/26 | No | Google Chrome
+| hhcfonmapcabjmaghpapehegbmhdceim | ShopeeStatX | Potentially Unwanted Software | Store Monitoring | 27/12/26 | No | Google Chrome
+| dfheiakliedokngdbccpnlliiagfdepe | Pixel Fixer: Pixel Perfect Design Overlay & Visual QA | Potentially Unwanted Software | Store Monitoring | 27/12/26 | No | Google Chrome
 | ljacnejhkdgiohocknpppdinooeppgfi | Bright Flow Tab | Search Hijacking | MalExt Analysis | 26/12/26 | No | Google Chrome
 | pinapjolhmhnobfhcpdlfgldnpdpepga | Sakura Zen Tab | Search Hijacking | MalExt Analysis | 26/12/26 | No | Google Chrome
 | nnmphnoclgiiafimdklilgkifgbonele | Bright Winter Magic – Live Winter Wallpapers | Search Hijacking | MalExt Analysis | 26/12/26 | No | Google Chrome
@@ -162,7 +178,7 @@
 | nneanjednflmonpcmembdbhloghbbjhe | Stopclock | Bundling Unwanted Software | Store Monitoring | 17/12/26 | No | Google Chrome
 | apnobjjcdijagdidgbhkedcoalpipdck | Puente SIGN devpronotario | Policy Violation | Store Monitoring | 17/12/26 | No | Google Chrome
 | pldiabmflonkkgojjhacdblhemcpfggh | Link Price Viewer \| LINK ticker | Malware | Store Monitoring | 17/12/26 | Yes | Google Chrome
-| gcapcgcninfkjabkmcmbnlmgfmgjpkkd | Live Earth Satellite | Search Hijacking |  | 16/12/26 | No | Google Chrome
+| gcapcgcninfkjabkmcmbnlmgfmgjpkkd | Live Earth Satellite | Search Hijacking | MalExt Analysis | 16/12/26 | No | Google Chrome
 | pmpklfpmdhjefcdgdajeplahennjhecf | Light QRcode | Policy Violation | Store Monitoring | 16/12/26 | No | Google Chrome
 | kdmbafaocpiefikhjmnpihojglfaiocn | Appkiro Mobile Simulator | Policy Violation | Store Monitoring | 16/12/26 | No | Google Chrome
 | olejimcjikeollilnoncliiobdecmpin | Responsive Viewer — Mobile & Tablet Simulator | Policy Violation | Store Monitoring | 16/12/26 | No | Google Chrome
@@ -249,10 +265,10 @@
 | bdemepbkhaepopaealambahfnbnhlfpc | Tokomask - Web3 Wallet | Bundling Unwanted Software | Store Monitoring | 07/12/26 | No | Google Chrome
 | pohjdmofkgcgbihdhiegnhghklhieadc | News Article Summarizer | Policy Violation | Store Monitoring | 07/12/26 | No | Google Chrome
 | jlckpgneidbdnmdgbiehjceddjjdlfnn | Download Music from VK | Bundling Unwanted Software | Store Monitoring | 07/12/26 | No | Google Chrome
-| cklbnbkpolajgdnbnolifhndmjihocgo | Remover | Search Hijacking | MalExt | 06/12/26 | No | Google Chrome
-| lmljkchkohpeioagbblclclbefehniaf | Remover | Search Hijacking | MalExt | 06/12/26 | No | Google Chrome
-| diocplhbopconlojegclklkndekekaki | Initial | Search Hijacking | MalExt | 06/12/26 | No | Google Chrome
-| indkpcjdonlhakljicagikchdooafijm | Initial | Search Hijacking | MalExt | 06/12/26 | No | Google Chrome
+| cklbnbkpolajgdnbnolifhndmjihocgo | Remover | Search Hijacking | MalExt Analysis | 06/12/26 | No | Google Chrome
+| lmljkchkohpeioagbblclclbefehniaf | Remover | Search Hijacking | MalExt Analysis | 06/12/26 | No | Google Chrome
+| diocplhbopconlojegclklkndekekaki | Initial | Search Hijacking | MalExt Analysis | 06/12/26 | No | Google Chrome
+| indkpcjdonlhakljicagikchdooafijm | Initial | Search Hijacking | MalExt Analysis | 06/12/26 | No | Google Chrome
 | hbaoiigghlbgnigbgehpiikkgiefgaga | YouTube Summary & Transcript Generator, Mind Map Generation | Policy Violation | Store Monitoring | 06/12/26 | No | Google Chrome
 | jeiffogppnpnefphgpglagmgbcnifnhj | Verdict Helper | Policy Violation | Store Monitoring | 06/12/26 | No | Google Chrome
 | pdnggcdndfeneadkdimgfhcoojigmaee | Enode - Proxy Switcher and Manager | Policy Violation | Store Monitoring | 06/12/26 | No | Google Chrome
@@ -270,7 +286,7 @@
 | mapjgeachilmcbbokkgcbgpbakaaeehi | Omni Bookmark History Tab | Policy Violation | Store Monitoring | 05/12/26 | No | Google Chrome
 | clibklmljhdmbeaecodkmgekknnocllj | 朕知道了 知乎拒绝废话 | Policy Violation | Store Monitoring | 05/12/26 | No | Google Chrome
 | bhlefjeiebjipahhfnmdicmeeehohaec | Brezel | Policy Violation | Store Monitoring | 05/12/26 | No | Google Chrome
-| bbopdmfipekijodcmhpnnmioalgnnnhp | Aster Clean | Policy Violation | Store Monitoring | 05/12/26 | No | Google Chrome
+| bbopdmfipekijodcmhpnnmioalgnnnhp | Aster — Offline Authenticator | Policy Violation | Store Monitoring | 05/12/26 | No | Google Chrome
 | lkabbmdknccomhhhfhnljhfpofnhhifm | Monero Wallet · Standalone | Bundling Unwanted Software | Store Monitoring | 04/12/26 | Yes | Google Chrome
 | cmlbhpfainfogkklhbkjdmonpfadgnfn | Pingu Pal | Policy Violation | Store Monitoring | 04/12/26 | No | Google Chrome
 | fdchdcpieegfofnofhgdombfckhbcokj | Puzzle Wallet | Policy Violation | Store Monitoring | 04/12/26 | No | Google Chrome
@@ -771,65 +787,65 @@
 | hlnidnjgkdpkofkeigdggkhijhcjiled | 100 Metres | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 12/11/26 | No | Google Chrome
 | cnblehjgpoiakhojhjhppokdpfphfood | Dream Vacations Tab | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
 | aplckcdlefbijcaocjeeepbagcpckodk | SearchFX Animated Backgrounds New Tab | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
-| fndlcliphgdpknhnaliccgmankbphokp | Kratos Dragon Slayer God of War Live Wallpaper | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| pfkellbobklkkfamhgnnoejebjhgjcec | Itachi Uchiha Raven Storm Live Wallpaper New Tab | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| pfaackafglodjjcogaamhmnedndpndmi | CR7 Ronaldo Crimson Storm Live Wallpaper New Tab | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| peeipaeapdlfdcfohennjbbpnhbkdfdg | Alucard Dark Magic Hellsing Live Wallpaper | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| olkfbnembiieinliojginnfmnkiflnia | Toyota Supra MK4 JDM Drift Garage Live Wallpaper | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| omjokcfkigdfdjoboboefplpoepnhhbp | Lamine Yamal Amazing Skills Live Wallpaper New tab | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| ohlplnjjaegdjagigcmhioofeobmfima | Itachi Uchiha Crimson Eye Live Wallpaper | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| ohjpnedhbahelaeecnmbdoldeobohpep | Obito Uchiha Live Wallpaper New Version Available! | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| ofgalgdjoaphldabjgbmkddopjjakjao | Itachi Uchiha Crimson Moon Live Wallpaper | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| odniiflhhjighdfhphacimgdigoacnfd | Satoru Gojou Jujutsu Kaisen Live Wallpaper | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| odbplincgakajcfgkpcngbkemodjhldn | Bmw M4 | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| nnngbpoiablebkoabnfaeoikmhchmnpd | Dark muscle car with glowing pink neon wheels | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| njlmelkjpgepbbpkoplflecmokkdcpgm | Spiderman | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| nfhdddijoojciohkiahfkcpdgjhjnlci | One Piece Zoro Green Night Drive Live Wallpaper | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| nclglhcgihikehejnchlgmgjhdcecefn | God of War Kratos Dragon Fury Live Wallpaper | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| nbnjcbdopobmhoglhnfbcgolhncajcfg | Red-Eyed Anime Girl Winking | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| mfohllnmhlcmaecjlfhlkjageocabaci | Cristiano Ronaldo CR7 : Mesmerizing Stance Live Wallpaper | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| midhipdjmaajjfmjieoedpcdjnjohhnn | Michael Jackson Live Wallpaper | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| lmmfgfmhdongnhokjkcgncokepekkaeo | Naruto playing guitar in the cafe | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| llplckedkpcinnlmnmffcojnblloadfh | Silent Warrior ⚔️ \| Anime Girl Eyes Edit | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| lmbgpfgbcoopgedcoiekgifhhagallkh | Cristiano Ronaldo CR7 Iconic Gaze with Red Backdrop Live Wallpaper | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| lleenoilpbnecndpckdcoebeehkgdmik | BMW M4 Blue Drift Live Wallpaper New Tab | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| lffhpcbbghljnnfmgbiomdmhebplcjbi | The Thing VS Hulk Live Wallpaper | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| lfhaoaplepcgbpkofdnhhdlclpfmkelb | Blood Moon Bloodborne Live Wallpaper | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| kpaaciicelcbmidjemepbmomgkmffoki | Nissan and Supra JDM Street Racers Live Wallpaper New Tab | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| knkopdlkgcfaaloipobbglmkikhaknpc | Jujutsu Kaisen Gojo Nike Live Wallpaper | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| kbjcemehaffcmnneieadhpljpkgmeacg | Japanese Night Lake – Red Moon, Pagoda & Falling Maple Leaves | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| kdiipllpfmgocjjeejlghnbiaknkpkmi | Abstract Fast Moving Relaxing Sci-fi Light Tunnel | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| kbddbcefkigpcohcpoehibbmfloljflp | Ferrari vision | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| kappflooimlddfaickanoimmjpfafbad | One Piece anime Nami Queen Night Drive Live Wallpaper | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| jhkmcckfboiaeoondenihgnoaellokdi | Nissan r34 in the neon japan city at rainy night | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| jgloibidhdpkpobaojmeafddaaakdieb | One Piece Luffy King of Pirates Night Drive Live Wallpaper | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| imjikjkbimjoombmhdhmenmhcpnibmdk | Michael Jackson Spotlight Live Wallpaper New Tab | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| iledfdbchnibnjkcfekiibbcgagncklg | Satoru Gojo Jujutsu Kaisen 3D Live Wallpaper | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| ildlljiieebcmeciijmfgcjedigednch | Jake Listening Live Wallpaper | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| ijcplamlohemlhleebiembpninbkofbf | Michael Jackson Moonlight Show Live Wallpaper New Tab | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| ihngnhgflifbljpcgclaodidfimegjmo | Luffy Supra JDM Underground Live Wallpaper | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| ianalinjgmfnjajecbnpolmdppbhdnfg | McLaren P1 Night Rain Car Live Wallpaper | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| hokcncelajkoiibhblechpaadjkkgkho | Itachi Uchiha | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| hkehammfmolkneepgpiagbphppdjmdlp | Ocean wave loop | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| hcjhlalgfnbfhkfbgcnbjehbjjcjemnk | Itachi and Sasuke Uchiha Crimson Legacy Live Wallpaper | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| gmkppallnbphmbdclglkagfhpmcnhojd | Revenge in Her Eyes \| Anime Red Eye Live Wallpaper | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| gllinbmjikeefbohofhmgoajnkjgbmgk | Beautiful anime girl | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| ffblbdabcacjbhhaidbijmnacomgcakg | Michael Jackson Eternal Melody Live Wallpaper New Tab | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| eoicdjionkpfckneahmpkmmjeeohiohb | Cristiano ronaldo | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| eijecjmnakppmkfnlhegjepnbkaiaoje | Anime ninja 4k | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| clailejneniabpdmondnibgcfibbchcd | CR7 Ronaldo GOAT Live Wallpaper | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| djiogfflignbilmleiobidkncdbiimcf | Glowing Heart Eyes Anime Aesthetic \| 1 Hour Live Wallpaper Loop | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| djacogoplmcjckmidmkpdoefeaagkpni | Lamine Yamal Skill Show Live Wallpaper New Tab | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| chfjkpiegaaekehojmlpgkcfbodeifin | Fire Fist Ace One Piece Live Wallpaper | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| cgmpgbcogapglnbjebbcfdplnmcldgma | Michael Jackson Red Jacket Live Wallpaper New Tab | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| bmneoelfempkcdbgdmhikcnncgiiekoj | Obito Uchiha Tobi Akatsuki Moonlit Legend Live Wallpaper | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| bicmfckpienjddifeecokopgkeojigkf | Goku Power Live Wallpaper | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| bmjddlekhncelcgbbomohamjnjdaaelk | Hearts in her eyes live wallpaper | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| blpmmdndbpoepclldlgoeaemadmpkedo | Anime Girl With Ruby Eyes Live Wallpaper | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| bicbdgbnplgdadhmmndknojplncnngca | Monkey D. Luffy Live Wallpaper New version | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| aplpfigdaplgnflapmommfenabedpngd | Blue Galaxy Stars & Nebulae | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| ainfilkpdgiafebomaoljijlobbcapak | BMW M4 Neon Rain Night Drift Live Wallpaper | Search Hijacking |  | 12/11/26 | No | Google Chrome
-| enppghjcblldgigemljohkgpcompnjgh | McAfee® Secure Search | Search Hijacking |  | 12/11/26 | No | Google Chrome
+| fndlcliphgdpknhnaliccgmankbphokp | Kratos Dragon Slayer God of War Live Wallpaper | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| pfkellbobklkkfamhgnnoejebjhgjcec | Itachi Uchiha Raven Storm Live Wallpaper New Tab | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| pfaackafglodjjcogaamhmnedndpndmi | CR7 Ronaldo Crimson Storm Live Wallpaper New Tab | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| peeipaeapdlfdcfohennjbbpnhbkdfdg | Alucard Dark Magic Hellsing Live Wallpaper | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| olkfbnembiieinliojginnfmnkiflnia | Toyota Supra MK4 JDM Drift Garage Live Wallpaper | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| omjokcfkigdfdjoboboefplpoepnhhbp | Lamine Yamal Amazing Skills Live Wallpaper New tab | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| ohlplnjjaegdjagigcmhioofeobmfima | Itachi Uchiha Crimson Eye Live Wallpaper | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| ohjpnedhbahelaeecnmbdoldeobohpep | Obito Uchiha Live Wallpaper New Version Available! | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| ofgalgdjoaphldabjgbmkddopjjakjao | Itachi Uchiha Crimson Moon Live Wallpaper | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| odniiflhhjighdfhphacimgdigoacnfd | Satoru Gojou Jujutsu Kaisen Live Wallpaper | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| odbplincgakajcfgkpcngbkemodjhldn | Bmw M4 | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| nnngbpoiablebkoabnfaeoikmhchmnpd | Dark muscle car with glowing pink neon wheels | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| njlmelkjpgepbbpkoplflecmokkdcpgm | Spiderman | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| nfhdddijoojciohkiahfkcpdgjhjnlci | One Piece Zoro Green Night Drive Live Wallpaper | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| nclglhcgihikehejnchlgmgjhdcecefn | God of War Kratos Dragon Fury Live Wallpaper | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| nbnjcbdopobmhoglhnfbcgolhncajcfg | Red-Eyed Anime Girl Winking | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| mfohllnmhlcmaecjlfhlkjageocabaci | Cristiano Ronaldo CR7 : Mesmerizing Stance Live Wallpaper | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| midhipdjmaajjfmjieoedpcdjnjohhnn | Michael Jackson Live Wallpaper | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| lmmfgfmhdongnhokjkcgncokepekkaeo | Naruto playing guitar in the cafe | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| llplckedkpcinnlmnmffcojnblloadfh | Silent Warrior ⚔️ \| Anime Girl Eyes Edit | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| lmbgpfgbcoopgedcoiekgifhhagallkh | Cristiano Ronaldo CR7 Iconic Gaze with Red Backdrop Live Wallpaper | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| lleenoilpbnecndpckdcoebeehkgdmik | BMW M4 Blue Drift Live Wallpaper New Tab | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| lffhpcbbghljnnfmgbiomdmhebplcjbi | The Thing VS Hulk Live Wallpaper | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| lfhaoaplepcgbpkofdnhhdlclpfmkelb | Blood Moon Bloodborne Live Wallpaper | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| kpaaciicelcbmidjemepbmomgkmffoki | Nissan and Supra JDM Street Racers Live Wallpaper New Tab | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| knkopdlkgcfaaloipobbglmkikhaknpc | Jujutsu Kaisen Gojo Nike Live Wallpaper | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| kbjcemehaffcmnneieadhpljpkgmeacg | Japanese Night Lake – Red Moon, Pagoda & Falling Maple Leaves | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| kdiipllpfmgocjjeejlghnbiaknkpkmi | Abstract Fast Moving Relaxing Sci-fi Light Tunnel | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| kbddbcefkigpcohcpoehibbmfloljflp | Ferrari vision | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| kappflooimlddfaickanoimmjpfafbad | One Piece anime Nami Queen Night Drive Live Wallpaper | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| jhkmcckfboiaeoondenihgnoaellokdi | Nissan r34 in the neon japan city at rainy night | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| jgloibidhdpkpobaojmeafddaaakdieb | One Piece Luffy King of Pirates Night Drive Live Wallpaper | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| imjikjkbimjoombmhdhmenmhcpnibmdk | Michael Jackson Spotlight Live Wallpaper New Tab | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| iledfdbchnibnjkcfekiibbcgagncklg | Satoru Gojo Jujutsu Kaisen 3D Live Wallpaper | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| ildlljiieebcmeciijmfgcjedigednch | Jake Listening Live Wallpaper | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| ijcplamlohemlhleebiembpninbkofbf | Michael Jackson Moonlight Show Live Wallpaper New Tab | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| ihngnhgflifbljpcgclaodidfimegjmo | Luffy Supra JDM Underground Live Wallpaper | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| ianalinjgmfnjajecbnpolmdppbhdnfg | McLaren P1 Night Rain Car Live Wallpaper | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| hokcncelajkoiibhblechpaadjkkgkho | Itachi Uchiha | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| hkehammfmolkneepgpiagbphppdjmdlp | Ocean wave loop | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| hcjhlalgfnbfhkfbgcnbjehbjjcjemnk | Itachi and Sasuke Uchiha Crimson Legacy Live Wallpaper | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| gmkppallnbphmbdclglkagfhpmcnhojd | Revenge in Her Eyes \| Anime Red Eye Live Wallpaper | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| gllinbmjikeefbohofhmgoajnkjgbmgk | Beautiful anime girl | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| ffblbdabcacjbhhaidbijmnacomgcakg | Michael Jackson Eternal Melody Live Wallpaper New Tab | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| eoicdjionkpfckneahmpkmmjeeohiohb | Cristiano ronaldo | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| eijecjmnakppmkfnlhegjepnbkaiaoje | Anime ninja 4k | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| clailejneniabpdmondnibgcfibbchcd | CR7 Ronaldo GOAT Live Wallpaper | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| djiogfflignbilmleiobidkncdbiimcf | Glowing Heart Eyes Anime Aesthetic \| 1 Hour Live Wallpaper Loop | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| djacogoplmcjckmidmkpdoefeaagkpni | Lamine Yamal Skill Show Live Wallpaper New Tab | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| chfjkpiegaaekehojmlpgkcfbodeifin | Fire Fist Ace One Piece Live Wallpaper | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| cgmpgbcogapglnbjebbcfdplnmcldgma | Michael Jackson Red Jacket Live Wallpaper New Tab | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| bmneoelfempkcdbgdmhikcnncgiiekoj | Obito Uchiha Tobi Akatsuki Moonlit Legend Live Wallpaper | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| bicmfckpienjddifeecokopgkeojigkf | Goku Power Live Wallpaper | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| bmjddlekhncelcgbbomohamjnjdaaelk | Hearts in her eyes live wallpaper | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| blpmmdndbpoepclldlgoeaemadmpkedo | Anime Girl With Ruby Eyes Live Wallpaper | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| bicbdgbnplgdadhmmndknojplncnngca | Monkey D. Luffy Live Wallpaper New version | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| aplpfigdaplgnflapmommfenabedpngd | Blue Galaxy Stars & Nebulae | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| ainfilkpdgiafebomaoljijlobbcapak | BMW M4 Neon Rain Night Drift Live Wallpaper | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
+| enppghjcblldgigemljohkgpcompnjgh | McAfee® Secure Search | Search Hijacking | MalExt Analysis | 12/11/26 | No | Google Chrome
 | mbidcmlcbgbphpoacojjbmfpohcimjji | Falcon C2 | Malware | [unit42.paloaltonetworks.com](https://unit42.paloaltonetworks.com/falcon-c2-browser-compromise/) | 12/11/26 | No | Sideloaded
 | peeagnchlnjkmjiofbkhdfbidmmblial | Comment Exporter For YouTube | Bundling Unwanted Software | Store Monitoring | 12/11/26 | No | Google Chrome
 | odpnelndaffkgecjcjggjendamgddcbf | Subscription Importer & Exporter For YouTube | Bundling Unwanted Software | Store Monitoring | 12/11/26 | No | Google Chrome
@@ -988,9 +1004,9 @@
 | fbddilioagdlbcnhaenjmelhjhcliklj | Hotstar Party | Malware | MalExt Analysis | 01/11/26 | No | Google Chrome
 | adclcmodpeeklopaodeecllejlhadjom | Peacock Watch Party | Malware | MalExt Analysis | 01/11/26 | No | Google Chrome
 | oefplfbngjofeopadnggnnpbmeapgdjf | Crunchyroll Watch Party | Malware | MalExt Analysis | 01/11/26 | No | Google Chrome
-| jlnnfhokbgoooafhfmhpbjbmibcljbai | Crmking | Malware | [malext.io](http://malext.io/reports/WaSteal/) | 01/11/26 | No | Google Chrome
-| okhimboohogihbieeeabfddppoplangj | Boravender | Malware | [malext.io](http://malext.io/reports/WaSteal/) | 01/11/26 | No | Google Chrome
-| inledlgddonejojfmomjinbiimheijhl | Mi Crm ExtensióN | Malware | [malext.io](http://malext.io/reports/WaSteal/) | 01/11/26 | No | Google Chrome
+| jlnnfhokbgoooafhfmhpbjbmibcljbai | crmKing | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 01/11/26 | No | Google Chrome
+| okhimboohogihbieeeabfddppoplangj | Boravender | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 01/11/26 | No | Google Chrome
+| inledlgddonejojfmomjinbiimheijhl | Mi CRM Extensión | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 01/11/26 | No | Google Chrome
 | jonjaboejpmpdfmmeoiffiolcbecajdm | Export eBay reviews to CSV | Adware | MalExt Analysis | 01/11/26 | No | Google Chrome
 | knophimfkaibabcfplkdnhkbefhdpiig | Christie's Image Downloader | Adware | MalExt Analysis | 01/11/26 | No | Google Chrome
 | pmnfoemmmiieplhpcidijngibcgbjkpk | Etsy.com Media Downloader | Adware | MalExt Analysis | 01/11/26 | No | Google Chrome
@@ -1011,10 +1027,10 @@
 | nchjggjcbhnacoiicajclkejbocpgaen | Adjustable size webpage screenshots | Adware | MalExt Analysis | 01/11/26 | No | Google Chrome
 | ocndacophphjgobfdeacpfcbbajdiifl | Ask Fusion | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 31/10/26 | No | Google Chrome
 | cbekmdihgdjedeoincgnaecpbonekjjk | WorkFaze | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
-| almiecjechfhjopihlipdhcpadldkkpf | Unknown Name | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
+| almiecjechfhjopihlipdhcpadldkkpf | Fact Spring | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
 | bmnnglbgmnnjhippjmfnjaeobglaolog | Browse Aware | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
 | gldpnpmlkpcinnknajhaickmnebnhilo | Clearline – Search Safety Signals | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
-| hjflmcpnddmankddpidnlfiepmfkpaha | Unknown Name | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
+| hjflmcpnddmankddpidnlfiepmfkpaha | Mindful Search | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
 | ehgfjieigkcpojmbppemipdfnmepllcb | TruGuard Search | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
 | eolfbebdobomepakenadhbnjijdkdode | VaultSearch Pro | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
 | lihnhjjcdlfdomjliljlommppbfacmbj | Quick Search | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
@@ -1024,7 +1040,7 @@
 | djelajdknpmlognpefjgpbdbdcphhicf | Safe Search Pilot | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
 | dfbkbcgpckcfommnnmefjbaoeamffobl | Web Shield | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
 | cfafikaacikhkfiifmgaeanabnnjhhlc | Parent Peace Search | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
-| hnalilpmcibmaohfmmoigfogdfkhebba | Unknown Name | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
+| hnalilpmcibmaohfmmoigfogdfkhebba | CapRedirect | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
 | hlncjpadcnkfbcibocanmolifcgpnbjj | Wise Seekers Shield | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
 | hibjgomfkkkhcgplianpgafikekjdnhb | Halo | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
 | bgpklhocbdchnkafgommfcgnnmfbnkbm | Trusted Sources | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
@@ -1052,7 +1068,7 @@
 | nkkpdpjlmljehmbicahhelhfccfbcngg | Quick Recipes | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
 | ioiojcimhalijmomdjgdcmkbbmepiekc | Seekurix | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
 | ihhmgndbmcfecoceanpihidflcicjlmn | Quick News | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
-| ibpdomakbekdiokhhpdjjhcmdaegibgi | Unknown Name | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
+| ibpdomakbekdiokhhpdjjhcmdaegibgi | Smart Filter | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
 | hhklkcjohkghamggjbmegacncjecfkdj | Smart AI Search | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
 | hcbgldclabghhmkeehkegncgigoaonca | Trusted Networks | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
 | haggfpoaoklhkfkbllgmlmcfgfaokipn | Secure Input Guard | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
@@ -1099,7 +1115,7 @@
 | gldgbmlcelcgklancplfmdhpmlpndieg | Site Search | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
 | kpjidbahapknjmfdiojdniohcelepilb | Search Trends | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
 | modhhobelbbgoenpfljnmacjggjkbiif | Safe Smart Shopping | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
-| ljhbjhfffocjijnkaffjmgloandklkno | Unknown Name | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
+| ljhbjhfffocjijnkaffjmgloandklkno | Safe Search by Securo | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
 | hafopimgnfgldhglebdnjjdbckahalmo | AI Search | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
 | mgmpakomeppbmknphjgndnniobcamjab | Secured Sites | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
 | hmcoleflbbkogepngbbcobmjeieejlje | Safe Search Surf | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
@@ -1128,7 +1144,7 @@
 | nkgkcoickdkcanpcagjcoikcenlkebac | Explore News | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
 | mepcegjolholpjggdikkgdkkofednhop | Fresh View Search | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
 | odcghonlbhgdidcpnalibbafopglelec | Search Pro | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
-| eagfemkfdjaelmfdpgmbihkipdbmjfge | Unknown Name | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
+| eagfemkfdjaelmfdpgmbihkipdbmjfge | Easy Switch Search | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
 | ljocfgbodlhbdiiojpdnimkomffghman | MapQuest Directions | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
 | ciodpknkhmiihflfchkmomenkolkdibk | PDF Convert | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
 | ipgfebbljebgjchcpnpdcejgddmeadbn | Multilingual Search Assistant | Search Hijacking | [socket.dev](https://socket.dev/blog/searchjacked) | 31/10/26 | No | Google Chrome
@@ -1363,13 +1379,13 @@
 | aanejgmmpenpmocplmghhfdillnhokhh | Hello Kitty Live Wallpape | Adware | [raw.githubusercontent.com](https://raw.githubusercontent.com/PaloAltoNetworks/Unit42-timely-threat-intel/refs/heads/main/2026-06-01-Adware-Wallpaper-Chrome-Extension-Campaign.txt) | 25/10/26 | No | Google Chrome
 | aalpfbnlannkkdpaabpdegnmmmjpddke | Hello Kitty Live Wallpape | Adware | [raw.githubusercontent.com](https://raw.githubusercontent.com/PaloAltoNetworks/Unit42-timely-threat-intel/refs/heads/main/2026-06-01-Adware-Wallpaper-Chrome-Extension-Campaign.txt) | 25/10/26 | No | Google Chrome
 | pgpmdjaocahggfhomdfajcohnlbhnhpo | Magnet Crm El ImáN Que At | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 25/10/26 | No | Google Chrome
-| ligiofbbakinpkkoiloajfmfimkncnam | Sellzap – Transforme Conv | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 25/10/26 | No | Google Chrome
+| ligiofbbakinpkkoiloajfmfimkncnam | Sellzap – Transforme conversas em conversões | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 25/10/26 | No | Google Chrome
 | objiahgghaccoclnkbnepbbinpnbkjfe | Porfiriocrm | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 25/10/26 | No | Google Chrome
-| gohhcnipceaifphjiimnlmaajjlnoofk | Infichat | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 25/10/26 | No | Google Chrome
-| jbpdhibifgllfndekgencefaabgbneoa | Whatstime Crm | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 25/10/26 | No | Google Chrome
-| hegalnahbmbhbhmlaefjaoimoihaegdl | Wisender Crm | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 25/10/26 | No | Google Chrome
+| gohhcnipceaifphjiimnlmaajjlnoofk | InfiChat | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 25/10/26 | No | Google Chrome
+| jbpdhibifgllfndekgencefaabgbneoa | WhatsTime CRM | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 25/10/26 | No | Google Chrome
+| hegalnahbmbhbhmlaefjaoimoihaegdl | Wisender CRM: Transforma tu WhatsApp en una potente herramienta de ventas. | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 25/10/26 | No | Google Chrome
 | folpjlonglgghnogonmfnlbkgkapplga | Black Crm The Ultimate Ka | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 25/10/26 | No | Google Chrome
-| oipokicjomfiggemigbnpklckljjgoid | Yacrm Turbo El Mejor Crm | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 25/10/26 | No | Google Chrome
+| oipokicjomfiggemigbnpklckljjgoid | Ya!CRM Turbo: EL Mejor CRM para VENDER MÁS por WhatsApp Web | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 25/10/26 | No | Google Chrome
 | hogpoafgoocfcjocnhkipegncachadeo | Vende+ | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 25/10/26 | No | Google Chrome
 | eoelgaofbidelodkeihlpfeclnggclic | JTOOL | Bundling Unwanted Software | Store Monitoring | 25/10/26 | No | Google Chrome
 | glkcaggihaconldhkmmjibjdjojckkfj | Okiff | Policy Violation | Store Monitoring | 25/10/26 | No | Google Chrome
@@ -1897,12 +1913,12 @@
 | nllgcmmepbpamdcbmikmlflnljifghlg | Chatgpt Download For Pc M | Policy Violation | Store Monitoring | 16/10/26 | No | Google Chrome
 | kafinnamcamcmkeellbfbicmheeohick | Amazon Dark Mode | Bundling Unwanted Software | Store Monitoring | 16/10/26 | No | Google Chrome
 | jhjfjagjiggiihadimhlmbchlddadfcn | Bubbly Search | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 16/10/26 | No | Google Chrome
-| oihjieiibjllbdekajbemijmdaoehnpe | Quick Engine Switch | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 16/10/26 | No | Google Chrome
-| djnfcoijjepkbaljippjeifbmjdcpeno | Search Toggler | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 16/10/26 | No | Google Chrome
-| bbnjhnlnhdpahgiimbcaoegafogfmmin | Happy Wild Cats | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 16/10/26 | No | Google Chrome
-| nkgcppdnohpaioggceekcgcooacmpfjh | Explore My Fitness | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 16/10/26 | No | Google Chrome
-| gadfkpbjhlleamgiodolgecpcafalgcj | News Searcher Pro | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 16/10/26 | No | Google Chrome
-| llepaccgikjnlofhkgidobmmngedgejd | llepaccgikjnlofhkgidobmmngedgejd | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 16/10/26 | No | Google Chrome
+| oihjieiibjllbdekajbemijmdaoehnpe | Quick Engine Switch | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 16/10/26 | No | Google Chrome
+| djnfcoijjepkbaljippjeifbmjdcpeno | Search Toggler | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 16/10/26 | No | Google Chrome
+| bbnjhnlnhdpahgiimbcaoegafogfmmin | Happy Wild Cats | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 16/10/26 | No | Google Chrome
+| nkgcppdnohpaioggceekcgcooacmpfjh | Explore My Fitness | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 16/10/26 | No | Google Chrome
+| gadfkpbjhlleamgiodolgecpcafalgcj | News Searcher Pro | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 16/10/26 | No | Google Chrome
+| llepaccgikjnlofhkgidobmmngedgejd | OrbitFind Search | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 16/10/26 | No | Google Chrome
 | pjbkppdckhokepdfnlfmljjgnbnjfabg | View Maps & Directions | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 16/10/26 | No | Google Chrome
 | nkeddnodkkdijfghdeilhnjodlgjceaj | nkeddnodkkdijfghdeilhnjodlgjceaj | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 16/10/26 | No | Google Chrome
 | dbgccacohbfpiagdmlgbomeniedaciec | Maps Driving Directions | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 16/10/26 | No | Google Chrome
@@ -2225,7 +2241,6 @@
 | ndgimibanhlabgdgjcpbbndiehljcpfh | Selectorshub | Adware | [malext.io](https://malext.io/reports/RedirectorsHub/) | 05/10/26 | No | Google Chrome
 | neadealkfeligebmmolcibhbcdfplhhg | Github Wiki Search | Policy Violation | Store Monitoring | 05/10/26 | No | Google Chrome
 | hfbgkihicidcdhldjagbgojpiogmglnk | Microsoft Teams Status Manager with Weekly Scheduling | Policy Violation | Store Monitoring | 05/10/26 | No | Google Chrome
-| hlnijgamhhjgdlchhfbpkgfgdkpifghl | RBX Multiple Account | Malware | MalExt Analysis | 05/10/26 | No | Sideloaded
 | akopacbpfbbmmneakppnblmpcnbibapl | Pomodoro Timer | Bundling Unwanted Software | Store Monitoring | 04/10/26 | No | Google Chrome
 | kdicdaagghojkopcbbmnkopgcafmfpkl | Tab Manager - Organize & Search Tabs | Bundling Unwanted Software | Store Monitoring | 04/10/26 | No | Google Chrome
 | mpkhcmfllidldnccpljofholbpinffgp | Link Preview - Hover to Preview Any Link | Bundling Unwanted Software | Store Monitoring | 04/10/26 | No | Google Chrome
@@ -2261,7 +2276,7 @@
 | npnpaeaokmghimmdkkmccgnkmeonbajk | Gmn Image Captioner | Bundling Unwanted Software | Store Monitoring | 04/10/26 | No | Google Chrome
 | ihkahonemdakgeolnfemflljeopokgni | YouTube Enhancer | Bundling Unwanted Software | Store Monitoring | 04/10/26 | No | Google Chrome
 | fkddfdhkgfneiibakfdhgpbkkcnnlook | GitHub 한국어 (GitHub Korean) | Bundling Unwanted Software | Store Monitoring | 04/10/26 | Yes | Google Chrome
-| idljngaiennojhhjpdlhlmgdhepkdoid | Uyap çOklu Giriş | Malware |  | 04/10/26 | No | Google Chrome
+| idljngaiennojhhjpdlhlmgdhepkdoid | Uyap çoklu giriş | Malware | MalExt Analysis | 04/10/26 | No | Google Chrome
 | bffdhafoiokheeldgggplbflmppjebcl | Dopamodoro Adhd Pomodoro | Policy Violation | Store Monitoring | 03/10/26 | No | Google Chrome
 | ldhlnkgkhfbcaalhiapgnfbiaoknlcfl | I2Canada Form Filler | Policy Violation | Store Monitoring | 03/10/26 | No | Google Chrome
 | pinoohfkdmpdbjnailmgpjmmdbfmfmfn | Super Video Popup | Policy Violation | Store Monitoring | 03/10/26 | No | Google Chrome
@@ -2336,7 +2351,7 @@
 | mpdhbebandcpmhidddlgkjjnkadhaemf | Youcare The Charitable Se | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 02/10/26 | No | Google Chrome
 | kcolfknbiiflcnighkobmmleifimapee | נגן שירים פלוס | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 02/10/26 | No | Google Chrome
 | iaddnieblncoaceemlhlbaegajapbcmi | Goodsearch Search Earn Mo | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 02/10/26 | No | Google Chrome
-| gopekdefbcehhdiejdiaijhojgbepgec | поиск и стартовая — яндек | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 02/10/26 | No | Google Chrome
+| gopekdefbcehhdiejdiaijhojgbepgec | Search and Start page — Yandex | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 02/10/26 | No | Google Chrome
 | poechimcablfflpdhiamobbkgjpbgmnp | Bing Search For Chrome | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 02/10/26 | No | Google Chrome
 | pofncackllobleibkanhlbiaagjbgeao | Searchbits | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 02/10/26 | No | Google Chrome
 | agnahncoeolioalccjpgbnkecogkjaef | Enterprise Policy Sync | Bundling Unwanted Software | Store Monitoring | 02/10/26 | No | Google Chrome
@@ -2582,41 +2597,41 @@
 | cimelnkhnffcenamjdjhjdieknlcbeaj | Video Downloader & AI Transcriber — Save & Transcribe Videos | Malware | Store Monitoring | 14/09/26 | Yes | Google Chrome
 | nbklbljfgmpkblljbbedkhkhamejdmce | Personalization Campaign Auditor | Policy Violation | Store Monitoring | 14/09/26 | No | Google Chrome
 | kgaanolpnilipfmglgfmgfohpcboabic | Google Chrome Password lock | Policy Violation | Store Monitoring | 14/09/26 | No | Google Chrome
-| amlielhlgedcjnbkilihjhoheammcbgm | Best Free Maps | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 14/09/26 | No | Google Chrome
-| mocjldcbnkegopdodplogkdpbfmoeclk | QuickSearch - חיפוש בטוח | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 14/09/26 | No | Google Chrome
-| goabeeekdabpokgoieonknlecpaoejon | Great Start - Homepage | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 14/09/26 | No | Google Chrome
-| mmnblnfnhconhbbpjknoakhplambgpph | Private Search Online — Auto History Wipe | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 14/09/26 | No | Google Chrome
-| hloblpeplfiajnfdengendhdnpmdgagn | Amazon Search Pro: Right-Click, Popup & Omnibox (ALL COUNTRIES!) | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 14/09/26 | No | Google Chrome
-| jmohgmfebpfpdbkaincmlcaelinlnggn | Search My News | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 14/09/26 | No | Google Chrome
-| npjojkbooocnpdhchmambjgfbgmbfmde | Web Shield | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 14/09/26 | No | Google Chrome
-| pddhaidhhdahnkihcboedbjneiplfdko | Beautiful Beaches Tab | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 14/09/26 | No | Google Chrome
+| amlielhlgedcjnbkilihjhoheammcbgm | Best Free Maps | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 14/09/26 | No | Google Chrome
+| mocjldcbnkegopdodplogkdpbfmoeclk | QuickSearch - חיפוש בטוח | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 14/09/26 | No | Google Chrome
+| goabeeekdabpokgoieonknlecpaoejon | Great Start - Homepage | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 14/09/26 | No | Google Chrome
+| mmnblnfnhconhbbpjknoakhplambgpph | Private Search Online — Auto History Wipe | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 14/09/26 | No | Google Chrome
+| hloblpeplfiajnfdengendhdnpmdgagn | Amazon Search Pro: Right-Click, Popup & Omnibox (ALL COUNTRIES!) | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 14/09/26 | No | Google Chrome
+| jmohgmfebpfpdbkaincmlcaelinlnggn | Search My News | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 14/09/26 | No | Google Chrome
+| npjojkbooocnpdhchmambjgfbgmbfmde | Web Shield | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 14/09/26 | No | Google Chrome
+| pddhaidhhdahnkihcboedbjneiplfdko | Beautiful Beaches Tab | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 14/09/26 | No | Google Chrome
 | hchgpickaccllllieicdgolcickgbbgn | Unriddle | Policy Violation | Store Monitoring | 14/09/26 | No | Google Chrome
 | ekchdpohdefapomdafjaaancoklocjgg | Adsift | Bundling Unwanted Software | Store Monitoring | 14/09/26 | No | Google Chrome
 | ppemikmneckkgmmbedecgnclmcgfhemf | 360Airo LinkedIn Automation | Malware | [chromewebstore.google.com](https://chromewebstore.google.com/detail/ppemikmneckkgmmbedecgnclmcgfhemf) | 14/09/26 | No | Google Chrome
 | hkobeinmfiiihegbcflpmpnpdgdcciga | TikTok View Bot | Policy Violation | Store Monitoring | 13/09/26 | No | Google Chrome
-| agaikmbaghikkfofnphbglihkieeadnb | Newtabtvds | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 13/09/26 | No | Google Chrome
-| achlokfmjbnihekifloifoepmhhphink | Quick Engine Switch | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 13/09/26 | No | Google Chrome
-| apjmjgfkklgfmpmgajijdhheipjekfpa | Stunning Search | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 13/09/26 | No | Google Chrome
-| ahkignkldeflomkicncnfhbekadngpjc | PureFind | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 13/09/26 | No | Google Chrome
-| ajocmikohomfihkikmkioefffifcmhem | Playtime: Games, Movies & Anime Wallpapers | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 13/09/26 | No | Google Chrome
-| hdgadgplbbdjlbjgdociahdlmbglfeen | Quick Spotify Search: Instant Music & Podcast Finder | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 13/09/26 | No | Google Chrome
-| hckckfcmmebhhdmmijemjopbpabgcjbn | Fast Search | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 13/09/26 | No | Google Chrome
-| hafjjpdeoiaipmfgchhjkgbnhgbjjlam | Searcheira - Search Engine | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 13/09/26 | No | Google Chrome
-| gbjffmkncjkpnkhjdigbigahdkiccmhd | Snap Search | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 13/09/26 | No | Google Chrome
-| eljpaanodclgcpecgiiobnbbfnihnblj | FindIt-All | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 13/09/26 | No | Google Chrome
-| ekjeihglfgjljniionjdlifffekmgkjf | Animal Search Now | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 13/09/26 | No | Google Chrome
-| eimgmoipajakfkbcpchdlfhhkdjhilnn | Deal Search Plus | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 13/09/26 | No | Google Chrome
+| agaikmbaghikkfofnphbglihkieeadnb | Newtabtvds | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 13/09/26 | No | Google Chrome
+| achlokfmjbnihekifloifoepmhhphink | Quick Engine Switch | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 13/09/26 | No | Google Chrome
+| apjmjgfkklgfmpmgajijdhheipjekfpa | Stunning Search | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 13/09/26 | No | Google Chrome
+| ahkignkldeflomkicncnfhbekadngpjc | PureFind | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 13/09/26 | No | Google Chrome
+| ajocmikohomfihkikmkioefffifcmhem | Playtime: Games, Movies & Anime Wallpapers | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 13/09/26 | No | Google Chrome
+| hdgadgplbbdjlbjgdociahdlmbglfeen | Quick Spotify Search: Instant Music & Podcast Finder | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 13/09/26 | No | Google Chrome
+| hckckfcmmebhhdmmijemjopbpabgcjbn | Fast Search | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 13/09/26 | No | Google Chrome
+| hafjjpdeoiaipmfgchhjkgbnhgbjjlam | Searcheira - Search Engine | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 13/09/26 | No | Google Chrome
+| gbjffmkncjkpnkhjdigbigahdkiccmhd | Snap Search | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 13/09/26 | No | Google Chrome
+| eljpaanodclgcpecgiiobnbbfnihnblj | FindIt-All | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 13/09/26 | No | Google Chrome
+| ekjeihglfgjljniionjdlifffekmgkjf | Animal Search Now | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 13/09/26 | No | Google Chrome
+| eimgmoipajakfkbcpchdlfhhkdjhilnn | Deal Search Plus | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 13/09/26 | No | Google Chrome
 | pchanhmaapdlmdlgoiplnegjlffeomml | DisExtension | Policy Violation | Store Monitoring | 13/09/26 | No | Google Chrome
-| domfglpmfjkgemkmkabhccodfbbpfofm | Yahoo!簡単セットアップ | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 13/09/26 | No | Google Chrome
-| eaedgkaaeapgmndpfdhljpfknmmmklaf | oWebster Search | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 13/09/26 | No | Google Chrome
-| bcbophdefccgmbbmfcmgjgkchfoghodo | City Scapes | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 13/09/26 | No | Google Chrome
-| amelaaifnhgegallekdnnfndlilhhmde | Active8 | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 13/09/26 | No | Google Chrome
-| ahmjnhhjmlbndpklcekkbkkdoehlledk | AI Search | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 13/09/26 | No | Google Chrome
-| ofodifcbehjpefnhgclcgaedblbnjije | SoloSearch | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 13/09/26 | No | Google Chrome
-| olfbkhppebggpboiafdnhklaccadhmkm | DogDog - feed dogs with every search from your browser bar | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 13/09/26 | No | Google Chrome
-| ggjakfijchdkbmmhbfemjciidhnipgoe | Search Commands | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 13/09/26 | No | Google Chrome
-| lbmokfklpmlklngnbmfiafnaoncadldc | Secure Shield by Secure Shell | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 13/09/26 | No | Google Chrome
-| depnaiojakmmjcdpccbffphcgjghniol | Get Weather Today | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 13/09/26 | No | Google Chrome
+| domfglpmfjkgemkmkabhccodfbbpfofm | Yahoo!簡単セットアップ | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 13/09/26 | No | Google Chrome
+| eaedgkaaeapgmndpfdhljpfknmmmklaf | oWebster Search | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 13/09/26 | No | Google Chrome
+| bcbophdefccgmbbmfcmgjgkchfoghodo | City Scapes | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 13/09/26 | No | Google Chrome
+| amelaaifnhgegallekdnnfndlilhhmde | Active8 | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 13/09/26 | No | Google Chrome
+| ahmjnhhjmlbndpklcekkbkkdoehlledk | AI Search | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 13/09/26 | No | Google Chrome
+| ofodifcbehjpefnhgclcgaedblbnjije | SoloSearch | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 13/09/26 | No | Google Chrome
+| olfbkhppebggpboiafdnhklaccadhmkm | DogDog - feed dogs with every search from your browser bar | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 13/09/26 | No | Google Chrome
+| ggjakfijchdkbmmhbfemjciidhnipgoe | Search Commands | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 13/09/26 | No | Google Chrome
+| lbmokfklpmlklngnbmfiafnaoncadldc | Secure Shield by Secure Shell | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 13/09/26 | No | Google Chrome
+| depnaiojakmmjcdpccbffphcgjghniol | Get Weather Today | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 13/09/26 | No | Google Chrome
 | jmnjgeldahmfkeljhhndomacjdfebikl | LinkedIn Profile Notes - Tags & CRM | Bundling Unwanted Software | Store Monitoring | 12/09/26 | No | Google Chrome
 | jpiaoabdahimfmchfipanmhoemnpkfnp | GitHub Unfollowers & Un-stars Tracker | Bundling Unwanted Software | Store Monitoring | 12/09/26 | No | Google Chrome
 | bipfmfenklfkpcndlabflmabipnbnfif | Hide Seen Reddit Posts - Auto Dim & Scroll | Bundling Unwanted Software | Store Monitoring | 12/09/26 | No | Google Chrome
@@ -2715,7 +2730,7 @@
 | llocongcggofebnijjhhkmdcccbcnlga | Github Roadmap Weekend Ho | Policy Violation | Store Monitoring | 07/09/26 | No | Google Chrome
 | ncmbmhhgfbmdcopgnpmjpjpicjoeflbi | Github Tree Downloader | Policy Violation | Store Monitoring | 07/09/26 | No | Google Chrome
 | hoemclmeahebepfmbfpgmfddiomgopfg | Hashhunter Blockchain Sea | Malware | Store Monitoring | 07/09/26 | No | Google Chrome
-| igmblpicjfppdloljoabpiafdlokogno | Fallout Cursor - Custom Game Cursor for Chrome | Policy Violation | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 07/09/26 | No | Google Chrome
+| igmblpicjfppdloljoabpiafdlokogno | Fallout Cursor - Custom Game Cursor for Chrome | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 07/09/26 | No | Google Chrome
 | ipihfpalipjpdoboegoemfhfldcpdeke | Zmetrics – Crypto Price Tracker | Policy Violation | Store Monitoring | 06/09/26 | No | Google Chrome
 | goocncdclobemgahjikidjomjmbffabg | Skyrimbmw | Policy Violation | Store Monitoring | 06/09/26 | No | Google Chrome
 | nmpojdflbpoepmmchmffpiccbhncpllf | Github Pr Pretty Link | Policy Violation | Store Monitoring | 06/09/26 | No | Google Chrome
@@ -2824,114 +2839,114 @@
 | cehkmlepjinalhjhlkppoileadmajock | Flux Vpn быстрый и безопа | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | faonfojplcmgmfbkadiieckplaomhokf | русский впн обход блокиро | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | cmhmgmmecakmjeaeepdbfibbbjeaedgm | Titanium Forge Vpn — мета | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| pnechfmigooncmkdmckeploenpdokime | Vpn Для Любых Сайтов Sock | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| pnechfmigooncmkdmckeploenpdokime | VPN для любых сайтов \| SOCKS5 \| VPN | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | paeoffpheflnflpfndnilajhpefmjcnn | Molecule Vpn безопастност | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | aajbepboefmlklnahoafabgojcokghmo | Proton Vpn — работает в р | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| cldgjlliipplmoklpacoofkklpndabkh | Vpn в один клик | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| jjoddljddjincadlndpmnoaacgllaipa | Vpn Go Socks5 Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| eijnopbblcamoajmmbckabkipchdigfe | Бесплатный Vpn Защита При | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| cldgjlliipplmoklpacoofkklpndabkh | VPN в один клик | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| jjoddljddjincadlndpmnoaacgllaipa | VPN GO \| SOCKS5 \| VPN | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| eijnopbblcamoajmmbckabkipchdigfe | Бесплатный VPN - Защита \| Приватность \| SOCKS5 | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | lijgemmbhlnihojhoeklihcknjejibfo | бесплатный Vpn для Chrome | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| bdpfmpoapobjpijdfkailkdemofoikpl | впн 2026 рабочий бесплатн | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| bdpfmpoapobjpijdfkailkdemofoikpl | ВПН 2026 - Рабочий бесплатный ВПН в РФ | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | bfpjacpjaefmamliiigaegaljkoamkkp | Argon Vpn безопасный Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| lcnmlhniagjijgfeeipblmiiojagiheo | Happ Vpn — Vpn для браузе | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| ipkabodgngmeokkpacepebghbpcofkjh | русский впн — Vpn с макси | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| japjkbohafabgoobdjopbgogcaojghjn | Rain Vpn надежный впн | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| lcnmlhniagjijgfeeipblmiiojagiheo | Happ VPN — VPN для браузера, YouTube и Telegram | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| ipkabodgngmeokkpacepebghbpcofkjh | Русский ВПН — VPN с максимальной защитой конфиденциальности | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| japjkbohafabgoobdjopbgogcaojghjn | Rain VPN - Надежный ВПН | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | agnmhhebllipfgbjapeaokbmookepach | Veepn — надежный Vpn для | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| ihngndofkobdmakeialhcpdicpcjinkb | Adguard Vpn — защита брау | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| hkbpbikcldilobnafmlkloejlphbeljl | бесплатный Zyvex Vpn обхо | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| nibloijlhkpmdafbanpddodlnpcnndcl | Happ Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| gjfonhlbpjdkcokeobblldkpeemjllca | Турбо Vpn Socks5 Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| gofjijbknelcgffpjpamegogemggjjeb | 1Click Vpn рабочий в 2026 | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| ihngndofkobdmakeialhcpdicpcjinkb | Adguard VPN — Защита браузера | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| hkbpbikcldilobnafmlkloejlphbeljl | Бесплатный Zyvex VPN - обход блокировок в РФ | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| nibloijlhkpmdafbanpddodlnpcnndcl | Happ VPN | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| gjfonhlbpjdkcokeobblldkpeemjllca | Турбо VPN \| SOCKS5 \| VPN | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| gofjijbknelcgffpjpamegogemggjjeb | 1click VPN - Рабочий В 2026 году | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | ibpnpknojlejkaegimefdkecipcandcb | Hola Vpn — бесплатный Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| hljadnobdcoimbiaghlnfdmjokplinlc | Nova Vpn бесплатный Vpn P | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| kffbbgficaappmbiinbgdhokgkdkfldc | Express Vpn Защита Данных | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| epomjcecehacbbjccgongnebjfjipmmb | авокадо впн – всегда рабо | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| fkpnnabbhkejdpndhgldipdpigdjmbeb | Veepn Vpn рабочий в рф Vp | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| hljadnobdcoimbiaghlnfdmjokplinlc | Nova VPN - Бесплатный VPN Proxy | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| kffbbgficaappmbiinbgdhokgkdkfldc | Express VPN - Защита данных \| SOCKS5 \| VPN | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| epomjcecehacbbjccgongnebjfjipmmb | Авокадо ВПН – всегда работает | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| fkpnnabbhkejdpndhgldipdpigdjmbeb | veepn VPN - Рабочий в РФ VPN Для ютуба | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | dgkglcdncbenpdookdibjmigcdpkebne | Adguard Vpn — чистый Prox | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | phppjeldhmgpnflcpocffehdngadapga | Hola Vpn обход блокировок | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | bofmkebieoeaegmmffifmecgjldmaekm | Happ Vpn — бесплатный впн | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| fjnddclkfikoaonclkhkjnnmajagdmik | Veepn Vpn — стабильный Vp | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| aboofcahcihoedlompahehhmhccnlcfo | Kobra Vpn безлимитный Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| jfclhhofknapokajceninppfiabelmdh | Turbo Vpn Бесплатный Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| fjnddclkfikoaonclkhkjnnmajagdmik | VeePN VPN — Стабильный VPN для браузера Chrome | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| aboofcahcihoedlompahehhmhccnlcfo | Kobra VPN - безлимитный VPN без лишних настроек | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| jfclhhofknapokajceninppfiabelmdh | Turbo VPN - Бесплатный VPN \| Защита данных \| SOCKS5 | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | kpdlnkhkeimpdceckackhniadlcohafj | Hola Vpn рабочий впн в рф | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | degmdmlofncekmdnhbdmllmeplbdjbpg | Lava Vpn скоростной Vpn P | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| npcnnofohpfchgkbeodcodnkgekmhhkh | амнезия впн работает в рф | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| igjafbnnlnnfgbbpophaplngbojdgcfa | Liberty Vpn Защита Данных | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| anacdbdlkjgjnnncdpdddkblmfkmhaho | Vpnly Vpn бесплатный впн | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| kcabgepgapangjagpjgolfeblajcfpkb | Purevpn Бесплатный Vpn За | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| bndhdgbeijlcafhahbgdlgpmhnkgkfoa | бесплатный Vyron Vpn Prox | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| ljgfpgpbhlajkgbaahgijkhjndmlppjb | Vpnly Vpn — удобное подкл | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| ojhonkmgcejnaffpemjbofkkkdhdnnac | комар Vpn стабильный и бы | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| kcplchjjdpgehfdlggggoohdeoaikcan | Amnezia Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| npcnnofohpfchgkbeodcodnkgekmhhkh | Амнезия ВПН - Работает в РФ | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| igjafbnnlnnfgbbpophaplngbojdgcfa | LIBERTY VPN - Защита данных \| SOCKS5 \| VPN | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| anacdbdlkjgjnnncdpdddkblmfkmhaho | Vpnly Vpn - Бесплатный впн обход блокировок РФ | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| kcabgepgapangjagpjgolfeblajcfpkb | PureVPN - Бесплатный VPN \| Защита данных \| SOCKS5 | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| bndhdgbeijlcafhahbgdlgpmhnkgkfoa | Бесплатный Vyron VPN PROXY - для браузера и Chrome | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| ljgfpgpbhlajkgbaahgijkhjndmlppjb | VPNly VPN — Удобное подключение без возни | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| ojhonkmgcejnaffpemjbofkkkdhdnnac | Комар VPN - Стабильный и быстрый VPN | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| kcplchjjdpgehfdlggggoohdeoaikcan | Amnezia VPN | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | ochjiaiabmbgpfhaedapjelkjehdmlhf | турбо впн впн бесплатный | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| pnnnbaaepebgmfpmdlgimhmeebocidfp | пушкин Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| pnnnbaaepebgmfpmdlgimhmeebocidfp | Пушкин VPN | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | jgdefbohamhjckdlhioadifmhfdahenl | Veepn — работает в рф в 2 | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | jhllngjdkkaafogfbdejbjninfpelioc | хит впн безопасный впн пр | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| kpcdokjedaaifnfllokegepgnlcpkklb | экспресс впн работает в р | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| lgockjpddodkeapdpbfpnjhkccjegimf | Myxa Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| kpcdokjedaaifnfllokegepgnlcpkklb | Экспресс ВПН - Работает в РФ | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| lgockjpddodkeapdpbfpnjhkccjegimf | myxa vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | pfhglhpielmhnngeddhfalohbbjmplhj | ваня Vpn бесплатный Vpn д | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| fdcfiefccdfljecdjghilliibohmmkeg | Aerovix впн Proxy для бра | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| hkmkmdclalcgejfcfdofopapkhofjeee | Vpn Proxy — впн расширени | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| nikpeaidfekloonojddhohblnmieibgm | Vpn Proxy Master Бесплатн | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| obndikgdcbhidpgmpbjkbhnbadglpicg | Smart Vpn Socks5 Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| fdcfiefccdfljecdjghilliibohmmkeg | Aerovix ВПН PROXY - для браузера | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| hkmkmdclalcgejfcfdofopapkhofjeee | VPN Proxy — ВПН расширение для браузера и ПК | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| nikpeaidfekloonojddhohblnmieibgm | VPN Proxy Master - Бесплатный VPN \| Защита данных \| SOCKS5 | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| obndikgdcbhidpgmpbjkbhnbadglpicg | Smart VPN \| SOCKS5 \| VPN | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | hemkjgalnnhdiacemkhonncplohclfgh | Frog Vpn сверхбыстрый и б | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| geogodfmhkaiekeklnjadpepbhjgiaib | Red Shield Vpn — чистый т | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| hhojkcckcdmhophjjlaiemnmjpgfghif | Hola Vpn — работает в рф | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| npfkabpehmibmabggjhmfiklibimjoml | Vpn Plus надежный Vpn раб | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| cbagbihfhjpkglhcfhcjcepcififfcah | Vpn Для Youtube Бесплатны | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| affkhnifjpajdeknlemiaiaeholimlfc | Happ Vpn — один клик | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| geogodfmhkaiekeklnjadpepbhjgiaib | Red Shield VPN — чистый трафик | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| hhojkcckcdmhophjjlaiemnmjpgfghif | Hola VPN — Работает в РФ 2026, свободный доступ к YouTube и Telegram | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| npfkabpehmibmabggjhmfiklibimjoml | VPN Plus - Надежный VPN, работает в РФ в 2026 | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| cbagbihfhjpkglhcfhcjcepcififfcah | VPN для YouTube - Бесплатный VPN \| Доступ к YouTube \| SOCKS5 | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| affkhnifjpajdeknlemiaiaeholimlfc | Happ VPN — один клик | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | hfnmoobiadidoeadkbloimoecjpdmkaf | Vpn для телеграм — впн дл | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| jmiocmbgghjlgoadmhbeclfhgmmhckfi | Vpn Satoshi Бесплатный Vp | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| jpkjmbgojfamdbanomiieehgaejbnmpa | Bezlimit Krug Vpn — беспл | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| ekmamlikpgcmmgdfjhhollfkpjpmbghc | Лучший Vpn Для Chrome Soc | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| ieakmendicildlohomencafbopnfjnfi | Vpnly Защита Данных Socks | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| phcbejgnlpffeablnkodialchkebmaji | Ютуб Впн Бесплатный Vpn З | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| demlogledllmlgcjcecjedkiodimijhm | батя Vpn — крепкое подклю | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| lelmgpieoedkgcenoafkmoebjdipjoeo | мухабойка Vpn быстрый Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| ddfjffoohifbhplmnnjkficekfccigoe | Пуля Впн Защита Данных So | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| afojjlffdijdnlkiklimoidgfngeekif | Free Avelon Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| jmiocmbgghjlgoadmhbeclfhgmmhckfi | VPN Satoshi - Бесплатный VPN \| Защита данных \| SOCKS5 | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| jpkjmbgojfamdbanomiieehgaejbnmpa | Bezlimit Krug VPN — бесплатный доступ для видео и мессенджеров без лимитов | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| ekmamlikpgcmmgdfjhhollfkpjpmbghc | Лучший VPN для Chrome \| SOCKS5 \| VPN | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| ieakmendicildlohomencafbopnfjnfi | VPNLY - Защита данных \| SOCKS5 \| VPN | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| phcbejgnlpffeablnkodialchkebmaji | ЮТУБ ВПН - Бесплатный VPN \| Защита данных \| SOCKS5 | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| demlogledllmlgcjcecjedkiodimijhm | Батя VPN — Крепкое подключение | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| lelmgpieoedkgcenoafkmoebjdipjoeo | Мухабойка VPN - быстрый VPN для браузера | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| ddfjffoohifbhplmnnjkficekfccigoe | Пуля ВПН - Защита данных \| SOCKS5 \| VPN | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| afojjlffdijdnlkiklimoidgfngeekif | Free Avelon VPN | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | hbfhpoipegdohbncnmlofdhnjhdfpfnc | Dance Vpn бесплатный Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| jaaghpailoflnimfgomjnfeildgjadkj | Okeanis Vpn удобный досту | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| cgoacdpjaonbgieejeehfopdmelddihe | Power Vpn Socks5 Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| bmcehedoeallkhbpoofmddbobkpaahjj | Впн Сила Socks5 Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| jaaghpailoflnimfgomjnfeildgjadkj | Okeanis VPN - удобный доступ к сайтам и сервисам | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| cgoacdpjaonbgieejeehfopdmelddihe | Power VPN \| SOCKS5 \| VPN | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| bmcehedoeallkhbpoofmddbobkpaahjj | ВПН СИЛА \| SOCKS5 \| VPN | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | ngifmjfbjmccpgimmacbffmgfiinhnhd | Adguard Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| gghjjgcimdomeglmedjhofaohghcpbdc | авокадо впн – быстрый Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| gghjjgcimdomeglmedjhofaohghcpbdc | Авокадо ВПН – быстрый VPN который не подводит | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | bkdllhlbldecgmcimfcicakgngljbpfe | прокси Verion Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| ninfkbdcdjcmcmojpbcdgclnoniaieoo | Мгновенный Vpn Для Браузе | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| hmdghemjacnhbjofonbglimhgnfedacn | Grom Vpn Защита Данных So | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| hmcljpdjclhmgblfjfpjokaihholojcp | Flash Vpn быстрый Vpn Pro | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| cbfkebmkdjdedfmcknjedeacanplkjcc | Vpn Для Chrome — Быстрый | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| gemjckjcdfgghenfdjhpblcjmjhkkmpc | Avo Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| ninfkbdcdjcmcmojpbcdgclnoniaieoo | Мгновенный VPN для браузера \| SOCKS5 \| VPN | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| hmdghemjacnhbjofonbglimhgnfedacn | GROM VPN - Защита данных \| SOCKS5 \| VPN | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| hmcljpdjclhmgblfjfpjokaihholojcp | Flash VPN - Быстрый VPN Proxy | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| cbfkebmkdjdedfmcknjedeacanplkjcc | VPN для Chrome — быстрый и безопасный \| SOCKS5 \| VPN | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| gemjckjcdfgghenfdjhpblcjmjhkkmpc | avo VPN | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | cnbobchecopaifnmeklajjcpofdhabno | Adguard Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | oafjplehbjmeifojdgckdbpekomjfjpo | ядро Vpn рабочий впн прок | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | pdmbiifafihjjbmlcifgghdghcgjjeed | Norelix Vpn бесплатный дл | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| amcnahbkiglggdhhmiocpopjgachbhmg | Hit Vpn Бесплатный Vpn За | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| ikndhfnfolklghjimliafikaiohcmmgl | Skylin Most Vpn — открыты | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| fhenajbcenenhfkoblaakgnidkiakjfg | Jump Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| pagmdkoblmmabonnpafnbgfpgkimfcbf | Vpn Расширение Для Google | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| odgofcinnahbfjglcjkekbgoccgecklg | Expressvpn Рабочий Впн Дл | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| ghdmdhniajjkfjgldgimnhdljalebbbo | Adguard Vpn — Зайди Как Н | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| jecaifjjekmanblbaoemmabopjcbagln | Stars Vpn скоростной Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| llgfjlihggbnidedpjgdenpflhoiaaji | Vpn без лагов Socks5 Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| namblbcaacdfeeglaklbfbdpjmndcobf | Бесплатный Впн Защита Дан | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| akohckgogcbjjmdmcddhfdhldbcbhehe | Veepn Бесплатный Vpn Защи | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| amcnahbkiglggdhhmiocpopjgachbhmg | HIT VPN - Бесплатный VPN \| Защита данных \| SOCKS5 | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| ikndhfnfolklghjimliafikaiohcmmgl | Skylin Most VPN — открытый доступ к интернету и стабильная скорость | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| fhenajbcenenhfkoblaakgnidkiakjfg | Jump VPN | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| pagmdkoblmmabonnpafnbgfpgkimfcbf | VPN расширение для Google Chrome \| SOCKS5 \| VPN | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| odgofcinnahbfjglcjkekbgoccgecklg | ExpressVPN - Рабочий ВПН для браузера | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| ghdmdhniajjkfjgldgimnhdljalebbbo | AdGuard VPN — Зайди как ниндзя на любой сайт | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| jecaifjjekmanblbaoemmabopjcbagln | Stars VPN - Скоростной VPN Proxy | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| llgfjlihggbnidedpjgdenpflhoiaaji | VPN без лагов \| SOCKS5 \| VPN | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| namblbcaacdfeeglaklbfbdpjmndcobf | Бесплатный ВПН - Защита данных \| SOCKS5 \| VPN | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| akohckgogcbjjmdmcddhfdhldbcbhehe | VeePN - Бесплатный VPN \| Защита данных \| SOCKS5 | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | bfgoepnoenodpgmcficdjlajnlbmadlc | Sun Vpn скоростной впн | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | aalfhjflaokihbediiadmohipjlpbjpg | Adguard Vpn — защита траф | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| ihdkpgmmappgdkngloldeiicfpkhgdml | Amnezia Vpn Бесплатный Vp | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| ihdkpgmmappgdkngloldeiicfpkhgdml | Amnezia VPN - Бесплатный VPN \| Защита данных \| SOCKS5 | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | ejnnmgcdapkgoejlccbmiegopfbdabal | Smile Vpn надежная защита | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| ofkmkjdcfpeiojhjifkpcjkfcpbkgpme | батя Vpn — крепкий прокси | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| nbnkhmjmofiemgifcmhcoiahjilmhbhl | бесплатный Orelan Vpn для | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| acfbcpibnbofjabglaeojkpafablikmi | Русский Vpn Бесплатный Vp | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| eefkagdcgphioglegkcmfiflkgfjlegc | Iskra Vpn бесплатный Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| ofkmkjdcfpeiojhjifkpcjkfcpbkgpme | Батя VPN — Крепкий прокси | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| nbnkhmjmofiemgifcmhcoiahjilmhbhl | Бесплатный Orelan VPN - для Chrome | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| acfbcpibnbofjabglaeojkpafablikmi | Русский VPN - Бесплатный VPN \| Защита данных \| SOCKS5 | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| eefkagdcgphioglegkcmfiflkgfjlegc | Iskra VPN - Бесплатный VPN Proxy | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | bbjoeckmegkklkmlgihgebeiocmjhfpf | Amnezia Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | eomimmpkgdmeckpghogemcmkimcpigeg | оса Vpn быстрый Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| bkngojapplbfdkipgbkhecljdfbfffim | Rocket Vpn быстрый Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| bkngojapplbfdkipgbkhecljdfbfffim | Rocket VPN - Быстрый VPN | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | kacnibbepalcolkjnokkmmcdojdhcknp | Hola Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| ehmnoicopemjglampffnmjiakdgejfil | Hola Vpn обход интернет ц | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| ehmnoicopemjglampffnmjiakdgejfil | Hola Vpn - Обход интернет-цензуры в России | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | glbekfbbkgblkncmkifamiflbeegmleh | Proton Vpn — быстрый Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| bgnccpihdpphnhcoadbmmpcngdfjhhip | ркнофф впн рабочий впн в | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| nfihjleaabaeabfakcieaekddodhknop | Free Vpn Бесплатный Vpn З | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
-| ibofhejeaghdadihdjicnpbokhlbmina | Frost Vpn бесплатный и бы | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| bgnccpihdpphnhcoadbmmpcngdfjhhip | РКНОФФ ВПН - Рабочий ВПН в РФ | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| nfihjleaabaeabfakcieaekddodhknop | Free VPN - Бесплатный VPN \| Защита данных \| SOCKS5 | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
+| ibofhejeaghdadihdjicnpbokhlbmina | Frost VPN - Бесплатный и быстрый ВПН | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | bediijfgephcioldkpemhpeefinafdmd | Astar Vpn — стабильный Vp | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | knamdoehgbapikbpadplghakheaainfn | Urban Vpn — рабочий Vpn д | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
 | paifkghgecedjhpiffccboiopabfkilj | Windscribe Vpn | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 03/09/26 | No | Google Chrome
@@ -3328,11 +3343,11 @@
 | ppjedbgpnnimhinhhlbgnkncffnofdcb | Stairoids Extension | Policy Violation | Store Monitoring | 23/08/26 | No | Google Chrome
 | lefcpjbffalgdcdgidjdnmabfenecjdf | Github Code Folding | Policy Violation | Store Monitoring | 23/08/26 | No | Google Chrome
 | fkkaapfaieengllkkhmennbfkjajeoel | Ig Export Pro Instagram F | Policy Violation | Store Monitoring | 23/08/26 | No | Google Chrome
-| eheokfekdhicohflnahpfmifnlnbkfoj | Games Search | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 23/08/26 | No | Google Chrome
-| cgdelbjbpigakkmnampgkeigekpacodn | UPS Tracking | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 23/08/26 | No | Google Chrome
-| aajmeahnoefldipnjgodkobfdcpmapno | 青柠起始页 | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 23/08/26 | No | Google Chrome
-| jgkjicglapnoiojomfhcgchmckpgfmag | Majestic Mountain Views | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 23/08/26 | No | Google Chrome
-| inpoelmimmiplkcldmdljiboidfkcfbh | Presearch.com Search With Us | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack) | 23/08/26 | No | Google Chrome
+| eheokfekdhicohflnahpfmifnlnbkfoj | Games Search | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 23/08/26 | No | Google Chrome
+| cgdelbjbpigakkmnampgkeigekpacodn | UPS Tracking | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 23/08/26 | No | Google Chrome
+| aajmeahnoefldipnjgodkobfdcpmapno | 青柠起始页 | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 23/08/26 | No | Google Chrome
+| jgkjicglapnoiojomfhcgchmckpgfmag | Majestic Mountain Views | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 23/08/26 | No | Google Chrome
+| inpoelmimmiplkcldmdljiboidfkcfbh | Presearch.com Search With Us | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 23/08/26 | No | Google Chrome
 | mpbjfchndgabpbglafphfphelhffelkg | GmCrm | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 23/08/26 | No | Google Chrome
 | klhdlmakggjklhafembcfpopdoideecl | Botzaper Premium | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 23/08/26 | No | Google Chrome
 | jeejphgepchmchdfihkceoleejbohmaj | MDU Voice | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 23/08/26 | No | Google Chrome
@@ -3550,7 +3565,7 @@
 | copnaadapceaedmofpjahmjpinbnkeeh | FQ Sales CRM | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 13/08/26 | No | Google Chrome
 | ejneoebfkhbnoojphdpbijbpaabplmhj | Nexus CRM | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 13/08/26 | No | Google Chrome
 | dedjgblojekhdhcoilnidmjedicmojao | ChatBlink - CRM no WhatsApp, Automações e Ferramentas. Piscou, vendeu! | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 13/08/26 | No | Google Chrome
-| ckknpnhlibplhgffgchcgjadedcmkecb | WaveZap CRM | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 13/08/26 | No | Google Chrome
+| ckknpnhlibplhgffgchcgjadedcmkecb | WaveZap CRM | Policy Violation | [malext.io](https://malext.io/reports/WaSteal/) | 13/08/26 | No | Google Chrome
 | jdihogecojffhidcdpcnpgbbegaeofnj | IMPAR CRM | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 13/08/26 | No | Google Chrome
 | kcenbgdhbonmleimiamngcdfflinldpf | Discord Exporter Chat Att | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 13/08/26 | No | Google Chrome
 | fmjcdfedpdpgegomehbbdakblcdnkdfj | Whatsapp Contacts Exporte | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 13/08/26 | No | Google Chrome
@@ -3565,7 +3580,7 @@
 | hcbmhiibnoenkpgmihciloccgpmjaieb | Uai Leads | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 13/08/26 | No | Google Chrome
 | mipfmofneacpfhohdhnhckeicnckiocp | Zaply Seller | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 13/08/26 | No | Google Chrome
 | njmdodlbgdmkbohhamcpjfkmkognedbb | Wazio | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 13/08/26 | No | Google Chrome
-| hpfmfjmhhkfpcedjikogphkfacokfagh | Agência Do Vale | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 13/08/26 | No | Google Chrome
+| hpfmfjmhhkfpcedjikogphkfacokfagh | Agência do Vale | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 13/08/26 | No | Google Chrome
 | jhkglpiffjbeanebmbbceoajfinekgom | Dazcheck | Policy Violation | Store Monitoring | 13/08/26 | No | Google Chrome
 | bmkapdbmhpmkfpcdcmghcbjilkkodlbd | Bridge In The Clouds | Bundling Unwanted Software | Store Monitoring | 13/08/26 | No | Google Chrome
 | ebfcgecofpmmgaclknhonkakgebljkop | Forkwallet | Policy Violation | Store Monitoring | 13/08/26 | No | Google Chrome
@@ -3802,10 +3817,10 @@
 | lheoimoajhepjacnhipifocadbmfgkdn | 1Vpn — бесплатный Vpn для | Policy Violation | Store Monitoring | 11/08/26 | No | Google Chrome
 | hnjimlofpddkhkjdobibpoakphdnjpkb | Nexhiro Connector | Policy Violation | Store Monitoring | 11/08/26 | No | Google Chrome
 | mhakfkgnolealbadpcfjghmjlbiflhnb | Mullvad Vpn — конфиденциа | Policy Violation | Store Monitoring | 11/08/26 | No | Google Chrome
-| kdjodnmaccmgolnafplcmcffcdkblhhe | ELIA IA CRM PREMIUN | Policy Violation |  | 10/08/26 | No | Google Chrome
-| lbcbfghekmmilfgcppgedjnojdpnnecg | ELIA IA CRM | Policy Violation |  | 10/08/26 | No | Google Chrome
-| lgioohiljciagplmndfbdcgknagpjomn | ELIA IA CRM | Policy Violation |  | 10/08/26 | No | Google Chrome
-| fcifijhhhnnefenhamclpleebppemjko | ELIA IA CRM PRO | Policy Violation |  | 10/08/26 | No | Google Chrome
+| kdjodnmaccmgolnafplcmcffcdkblhhe | ELIA IA CRM PREMIUN | Policy Violation | MalExt Analysis | 10/08/26 | No | Google Chrome
+| lbcbfghekmmilfgcppgedjnojdpnnecg | ELIA IA CRM | Policy Violation | MalExt Analysis | 10/08/26 | No | Google Chrome
+| lgioohiljciagplmndfbdcgknagpjomn | ELIA IA CRM | Policy Violation | MalExt Analysis | 10/08/26 | No | Google Chrome
+| fcifijhhhnnefenhamclpleebppemjko | ELIA IA CRM PRO | Policy Violation | MalExt Analysis | 10/08/26 | No | Google Chrome
 | bbpaidcnfhlinfklpfnjgcklncjhdddf | ELIA IA CRM | Policy Violation | Store Monitoring | 10/08/26 | No | Google Chrome
 | iencnldooelegncobmkkcdnkdaijkjob | beIN SPORTS Türkiye | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 10/08/26 | No | Google Chrome
 | emiklbjioldhimlgpcembkhdabhjbehh | Fenerbahçe SK Anasayfa | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 10/08/26 | No | Google Chrome
@@ -3832,9 +3847,9 @@
 | blnhcpofmmanegogkkphjfpjmphcpgco | Fia World Rally Champions | Policy Violation | Store Monitoring | 08/08/26 | No | Google Chrome
 | kbbdhaecpjfhaldddljnlkdlcephkank | Aah Wallet | Bundling Unwanted Software | Store Monitoring | 08/08/26 | No | Google Chrome
 | nkfjkhganbbeojpnldcjkonjpbkegmal | Meofb Extension | Malware | Store Monitoring | 08/08/26 | No | Google Chrome
-| lccgnidendnmpffhnhkccobkglpnpeib | FocusTube: YouTube Focus & Distraction Blocker | Malware |  | 08/08/26 | No | Google Chrome
-| abicfpphjeemamnjpklkbgkdpcijpnhb | YouTube Row Fixer: Grid & Layout Customizer | Malware |  | 08/08/26 | No | Google Chrome
-| cfnhahioojicbgpmbdikklcalbkdkcfk | Word Replacer Max: Auto Text Swapper | Malware |  | 08/08/26 | No | Google Chrome
+| lccgnidendnmpffhnhkccobkglpnpeib | FocusTube: YouTube Focus & Distraction Blocker | Malware | MalExt Analysis | 08/08/26 | No | Google Chrome
+| abicfpphjeemamnjpklkbgkdpcijpnhb | YouTube Row Fixer: Grid & Layout Customizer | Malware | MalExt Analysis | 08/08/26 | No | Google Chrome
+| cfnhahioojicbgpmbdikklcalbkdkcfk | Word Replacer Max: Auto Text Swapper | Malware | MalExt Analysis | 08/08/26 | No | Google Chrome
 | gbkicngmnoedeajgodbbokjadbfbbpng | Canvas Blocker & Fingerprint Protect | Malware | Store Monitoring | 08/08/26 | No | Google Chrome
 | pckplpilogoidhnjnjphjnabhgiiamjn | 500px Image Download | Malware | MalExt Analysis | 08/08/26 | No | Google Chrome
 | ooekhnjjjikljkmddooialcfedpjbldm | System Monitor & Cleaner CPU / RAM usage | Malware | MalExt Analysis | 08/08/26 | No | Google Chrome
@@ -5175,7 +5190,7 @@
 | doplglkpkpemageaiidedckcoanddhja | Naruto Uzumaki Winter Live Wallpaper | Adware | [raw.githubusercontent.com](https://raw.githubusercontent.com/PaloAltoNetworks/Unit42-timely-threat-intel/refs/heads/main/2026-06-01-Adware-Wallpaper-Chrome-Extension-Campaign.txt) | 31/07/26 | No | Google Chrome
 | debgcnneiollomgkemfgmcpfamggcggm | Black Hole Live Wallpaper | Adware | [raw.githubusercontent.com](https://raw.githubusercontent.com/PaloAltoNetworks/Unit42-timely-threat-intel/refs/heads/main/2026-06-01-Adware-Wallpaper-Chrome-Extension-Campaign.txt) | 31/07/26 | No | Google Chrome
 | cjbechdfefcpmcinnbgpaboogibfmaip | Manchester City Wallpaper | Adware | [raw.githubusercontent.com](https://raw.githubusercontent.com/PaloAltoNetworks/Unit42-timely-threat-intel/refs/heads/main/2026-06-01-Adware-Wallpaper-Chrome-Extension-Campaign.txt) | 31/07/26 | No | Google Chrome
-| ghdklnnldpldjlpegaoopllkjpphkmed | Begranda Conciliador Dian | In store but not whitelisted | Store Monitoring | 31/07/26 | No | Google Chrome
+| ghdklnnldpldjlpegaoopllkjpphkmed | Begranda Conciliador DIAN | In store but not whitelisted | Store Monitoring | 31/07/26 | No | Google Chrome
 | dbnngchelodbpaoiiompmldlfnakeicd | Flipside | Policy Violation | Store Monitoring | 31/07/26 | No | Google Chrome
 | keeekgaadlheenmapmkleijldebjbiip | Rabbi PassGen Pro: Extension for browser | Malware | Store Monitoring | 31/07/26 | Yes | Google Chrome
 | cnfjdphapmldplmhklenopclmmgcnkal | Tiktok Video Downloader | Policy Violation | Store Monitoring | 31/07/26 | No | Google Chrome
@@ -6319,7 +6334,7 @@
 | plfpmnmmhipddofapdklpiaamofleaed | Aston Villa | Policy Violation | Store Monitoring | 09/07/26 | No | Google Chrome
 | oeifegedbdbjcmooefolmnchojjihaap | Eztoolvn | In store but Suspicious | Store Monitoring | 09/07/26 | No | Google Chrome
 | gmfjbmpifcjimcemhndeblgeklaignim | Focusflow | Malware | Store Monitoring | 09/07/26 | No | Google Chrome
-| ahnodepgohgadphglicgomegibmhiffb | Autoflow — Bulk Ai Image | In store but not whitelisted | Store Monitoring | 09/07/26 | No | Google Chrome
+| ahnodepgohgadphglicgomegibmhiffb | AutoFlow PRO — Google Flow Automation | In store but not whitelisted | Store Monitoring | 09/07/26 | No | Google Chrome
 | enhccgfadgcpinpjlndlaknnfibedafm | T‮gnidar‬v‮wei‬ A‮spp‬ | Policy Violation | Store Monitoring | 08/07/26 | No | Google Chrome
 | fcbnoaggpcbininjeoejnmgjclfmpaif | Github Status Monitor | Policy Violation | Store Monitoring | 08/07/26 | No | Google Chrome
 | blelcpofmadkopeeglgjpammmnnkjpag | Raaye | Policy Violation | Store Monitoring | 08/07/26 | No | Google Chrome
@@ -6350,7 +6365,7 @@
 | dfenkhmeopgbbdeidfenplgimikkgchn | Afiliado Dash | Policy Violation | Store Monitoring | 04/07/26 | No | Google Chrome
 | bkanalgjbfghmhemodhhdfnfbekiepem | Contactlayer | Policy Violation | Store Monitoring | 04/07/26 | No | Google Chrome
 | jlpelaiooegmlkmpgkcilapfpmplbnio | 拿拿龙跨境智选 Cross Border Product Selector | Policy Violation | Store Monitoring | 04/07/26 | No | Google Chrome
-| pianklkjanhlafllfjljmjhknlohpeim | Browse Safely (in Chrome) | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 03/07/26 | No | Google Chrome
+| pianklkjanhlafllfjljmjhknlohpeim | Glimpulsive Go | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 03/07/26 | No | Google Chrome
 | abdiehdjhihijpamilcmfgobhggddgkk | UrbanTabs | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 03/07/26 | No | Google Chrome
 | neecnojgdjbkphlalgfgegmhkhakgkob | Thir - Intelligent ChatGPT AI Assistant (Gemini, Grok, Claude, DeepSeek) | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 03/07/26 | No | Google Chrome
 | ggfpkajpmdihdfmdecfdflpmdoaegcpa | AerateFinder | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 03/07/26 | No | Google Chrome
@@ -6404,7 +6419,7 @@
 | pjopechaafjcfmkloklfibjaplacjkcg | Kawaak | Policy Violation | Store Monitoring | 30/06/26 | No | Google Chrome
 | pfoooimebemiebfhllemjellhafmeigh | Forge Prototype | Policy Violation | Store Monitoring | 30/06/26 | No | Google Chrome
 | hldplblidcbjfbdhpiegmgimhkcfhakm | Ivpn | Policy Violation | Store Monitoring | 30/06/26 | No | Google Chrome
-| dmgmeikmlhmmannflgejmdonbefmkiif | Search Control for Chrome. | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 30/06/26 | No | Google Chrome
+| dmgmeikmlhmmannflgejmdonbefmkiif | Breeezy Find | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 30/06/26 | No | Google Chrome
 | pogifpdbhckbplbmkbcanocicellkghc | TurtleWave Search | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 30/06/26 | No | Google Chrome
 | higdalghhdbfffdjdiaenminajlmmldb | Downloader for Instagram | Malware | [microsoftedge.github.io](https://microsoftedge.github.io/edgevr/assets/files/stego_ad/Microsoft_Edge_Security_StegoAd.pdf) | 29/06/26 | No | Microsoft Edge
 | hffpfdhdjpbnaddaidajedimmpckekkl | Language Reactor | Malware | [microsoftedge.github.io](https://microsoftedge.github.io/edgevr/assets/files/stego_ad/Microsoft_Edge_Security_StegoAd.pdf) | 29/06/26 | No | Microsoft Edge
@@ -6630,7 +6645,7 @@
 | lajilhjggagbmlbkhllkeobbpgkghdmb | SearchVPN | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 24/06/26 | No | Google Chrome
 | kfpgdllicalahckijjnlidfejgfenghp | Best House Search | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 24/06/26 | No | Google Chrome
 | klkckidpelgokgleimknappemeclljlk | FedEx Tracking | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 24/06/26 | No | Google Chrome
-| jgagnmeahcjljcckcgedgkacbblogmld | Online AntiVirus Protection | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 24/06/26 | Yes | Google Chrome
+| jgagnmeahcjljcckcgedgkacbblogmld | Online AntiVirus Protection | Malware | [malext.io](https://malext.io/reports/SearchJack/) | 24/06/26 | Yes | Google Chrome
 | ebgcanfjipfcdnjgpbagblmgebkpbhoo | Print Easily | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 24/06/26 | No | Google Chrome
 | eoocajkneconnfeilldjbnemnlbckfef | Bing Search Microsoft Rewards | Search Hijacking | [malext.io](https://malext.io/reports/SearchJack/) | 24/06/26 | No | Google Chrome
 | chkcigcgceapplbpikclbgalhpiakafg | WA | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 24/06/26 | No | Google Chrome
@@ -6889,7 +6904,7 @@
 | jcbjcocinigpbgfpnhlpagidbmlngnnn | Adblock for Browser | Malware | [malext.io](https://malext.io/reports/PromptSnatcher/) | 13/06/26 | No | Google Chrome
 | iojpcjjdfhlcbgjnpngcmaojmlokmeii | Smart Adblocker | Malware | [malext.io](https://malext.io/reports/PromptSnatcher/) | 13/06/26 | No | Google Chrome
 | lfmanjgjccjkajbppaccimngmgfkoplf | lfmanjgjccjkajbppaccimngmgfkoplf | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 13/06/26 | No | Google Chrome
-| leoaecjkfkmbnapicngpoohkbohmhjki | leoaecjkfkmbnapicngpoohkbohmhjki | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 13/06/26 | No | Google Chrome
+| leoaecjkfkmbnapicngpoohkbohmhjki | GD CRM the World’s No.1 WhatsApp CRM for WhatsApp Web | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 13/06/26 | No | Google Chrome
 | ggoojmbpgncbjcehelnanojmolioicap | Lightiius CRM tu plataforma de ventas con IA para WhatsApp | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 13/06/26 | No | Google Chrome
 | fjckkchgapdcemoanlejgcjbpopagele | Jinx League of Legends Live Wallpaper - New Tab Theme | Adware | [raw.githubusercontent.com](https://raw.githubusercontent.com/PaloAltoNetworks/Unit42-timely-threat-intel/refs/heads/main/2026-06-01-Adware-Wallpaper-Chrome-Extension-Campaign.txt) | 13/06/26 | No | Google Chrome
 | fgmhpffechpchailmccphheolkbppafh | Spider-Man Live Wallpaper New Tab | Adware | [raw.githubusercontent.com](https://raw.githubusercontent.com/PaloAltoNetworks/Unit42-timely-threat-intel/refs/heads/main/2026-06-01-Adware-Wallpaper-Chrome-Extension-Campaign.txt) | 13/06/26 | No | Google Chrome
@@ -7054,7 +7069,7 @@
 | oondabmhecdagnndhjhgnhhhnninpagc | Gemini Studio App | Policy Violation | Store Monitoring | 08/06/26 | No | Google Chrome
 | kkncndflgbbnkghpcgfffocholgapjdn | Cherry Quartz – Crisp Min | Bundling Unwanted Software | Store Monitoring | 08/06/26 | No | Google Chrome
 | jbchggkplbejdkfjmjmljlennabobicd | Arctic Light – Privacy Mi | Bundling Unwanted Software | Store Monitoring | 08/06/26 | No | Google Chrome
-| ohkakacjaddkccagpciddgcjjbbpcgfl | Lightiius CRM una herramienta que los equipos de ventas aman usar | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 08/06/26 | No | Google Chrome
+| ohkakacjaddkccagpciddgcjjbbpcgfl | Lightiius CRM | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 08/06/26 | No | Google Chrome
 | kpmanggilaiabhnclachbaiichkmefgd | waCluster : Organize, automatize e decole nas vendas | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 08/06/26 | No | Google Chrome
 | nomiidbifingbifefkjcincfomeijnpd | Whastup AutomaçãO Crm | Policy Violation | Store Monitoring | 07/06/26 | No | Google Chrome
 | gmiabmjbibonhgpdbgoinabillaeonpk | Meshy Downloader | Policy Violation | Store Monitoring | 07/06/26 | No | Google Chrome
@@ -7097,7 +7112,7 @@
 | gbdamjbjihmdfifjnpinooofipibgahj | Call of Duty: Black Ops 6 Stitch Live Wallpaper | Adware | [raw.githubusercontent.com](https://raw.githubusercontent.com/PaloAltoNetworks/Unit42-timely-threat-intel/refs/heads/main/2026-06-01-Adware-Wallpaper-Chrome-Extension-Campaign.txt) | 04/06/26 | No | Google Chrome
 | knjlljcpgcmcgaamhgcihkfcglgdmpfp | WhatsApp CRM with AI Sales Agents | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 04/06/26 | No | Google Chrome
 | lobljgjhoaceknahaaijoelcebpchmii | BotPlugin | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 04/06/26 | No | Google Chrome
-| khfmfdepnleebhonomgihppncahojfig | WA Self Sender & Easy Sender - Personalized WhatsApp Messages & Group Tools | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 04/06/26 | No | Google Chrome
+| khfmfdepnleebhonomgihppncahojfig | WA Self Sender & Easy Sender - Personalized WA Messages & Group Tools | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 04/06/26 | No | Google Chrome
 | affifnliolaibgojgliojpifcebcopla | Rise Zap | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 04/06/26 | No | Google Chrome
 | mcbbpdlminhbedndepodljlmfohoekgo | Watchcartoononline Minion | Policy Violation | Store Monitoring | 04/06/26 | No | Google Chrome
 | iclfkbamijaanemcmoaahfkhfbpmmdhj | Instagram Downloader Down | Policy Violation | Store Monitoring | 04/06/26 | No | Google Chrome
@@ -7211,7 +7226,7 @@
 | gncblcnmhnfgfbbkhlppaagagclgcbng | Oh Mago CRM para Whatsapp | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 02/06/26 | No | Google Chrome
 | giinnpfogdnpckecjdcobinfjcdnhbbg | Sistema ZapPlus | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 02/06/26 | No | Google Chrome
 | glpjihohaedmlggmhpicpecpjnkdmndp | HBS CONNECT | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 02/06/26 | No | Google Chrome
-| gbofnmhbadjcjmhknjamkagckgnpbdgb | MiqueCRM PRO | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 02/06/26 | No | Google Chrome
+| gbofnmhbadjcjmhknjamkagckgnpbdgb | Betmichat CRM para WhatsApp Web | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 02/06/26 | No | Google Chrome
 | ieinlppbiopehpocmjjkkemalajklfel | DragonChat - Potencia tu WhatsApp | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 02/06/26 | No | Google Chrome
 | oehggdajkadeihebdokeglnofplebcde | SOFTZAPP | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 02/06/26 | No | Google Chrome
 | glcnfenofhiojbncadgjocladkdeacep | MagisAtende | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 02/06/26 | No | Google Chrome
@@ -7221,8 +7236,8 @@
 | pjlcincdocmbnfjhgbklmagilpmdefdo | WAPremium MultiWeb | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 02/06/26 | No | Google Chrome
 | fpeeookideimkcgcaodgekbgomnbkdkk | WhatsApp Contacts Downloader — Free & Unlimited | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 02/06/26 | No | Google Chrome
 | hhphfjpehbkbgcgbhnlbdndcmaaapgdi | WATools Hub | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 02/06/26 | No | Google Chrome
-| hcpnjfcfcmnapbikeclkplnnacgbmeee | Transcribe by FabriScribe: áudio WhatsApp em texto | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 02/06/26 | No | Google Chrome
-| ockelnmgipmhmcjedaekchaodpdegneb | Wapes - CRM & Marketing para WhatsApp | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 02/06/26 | No | Google Chrome
+| hcpnjfcfcmnapbikeclkplnnacgbmeee | Transcribe by FabriScribe: WhatsApp audio to text | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 02/06/26 | No | Google Chrome
+| ockelnmgipmhmcjedaekchaodpdegneb | Wapes - AI CRM & Marketing for WhatsApp | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 02/06/26 | No | Google Chrome
 | cijobdncciemcimkomiehfanikkldjej | WAPI PREMIUM - Jaguar | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 02/06/26 | No | Google Chrome
 | ioimkgpmigbhaddpgmbjjddoaagialah | InfinyZap | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 02/06/26 | No | Google Chrome
 | injehaoimkkdminimmmcmbfhcmppjpdf | Topease - AI Assistant for Foreign Trade Client Development | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 02/06/26 | No | Google Chrome
@@ -7234,7 +7249,7 @@
 | ioeplhdifdmcgooibcibjlaoacbldocc | WA Media Saver | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 02/06/26 | No | Google Chrome
 | iofcjnefopghplghojjpglnjakejkein | Comunidade ZDG FREE | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 02/06/26 | No | Google Chrome
 | bgpkfameamammnookomiamhokkhcihjd | Easy WhatsApp contact export | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 02/06/26 | No | Google Chrome
-| hfdhodfhhlplgghhjbphhehaaglbacom | Bot Fenix - Chatbot - Marketing - Conversation Flows | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 02/06/26 | No | Google Chrome
+| hfdhodfhhlplgghhjbphhehaaglbacom | Bot OnFire PRO - WhatsApp Marketing Inmobiliario | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 02/06/26 | No | Google Chrome
 | micbejknmlmdembjamkhplmdnfccfihk | Izza Bot | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 02/06/26 | No | Google Chrome
 | bhdkkcffcbililblmbhhgbalkilpgjnn | ChatSac Whats | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 02/06/26 | No | Google Chrome
 | kcdlihaidnmkenhlnofkjfoachidbnif | WTF | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 02/06/26 | No | Google Chrome
@@ -7424,7 +7439,7 @@
 | pladablfphgjljebkeomhjcjdkohcnen | Nilai | Policy Violation | Store Monitoring | 19/05/26 | No | Google Chrome
 | mnkdcfdccjmcflbmlfhnfhjhhchfhpma | Linkedin Ai Automation | Policy Violation | Store Monitoring | 19/05/26 | No | Google Chrome
 | idnanafggnifgcdleabgkhknojpbkgbf | Tiktok Video Downloader H | Policy Violation | Store Monitoring | 19/05/26 | No | Google Chrome
-| hnppehcgmflfkcdkbkaeemjfngffmeag | AI Agent | Malware |  | 18/05/26 | No | 
+| hnppehcgmflfkcdkbkaeemjfngffmeag | AI Agent | Malware | MalExt Analysis | 18/05/26 | No | 
 | gekkidfpdpfnbdndcomgknkohnpihooh | Agentai Extension | Policy Violation | Store Monitoring | 18/05/26 | No | Google Chrome
 | ongnnmpfdodpfjapmfecfibjighhhnek | Ai Assistant | Policy Violation | Store Monitoring | 18/05/26 | No | Google Chrome
 | khbhbpogabkcfkbjmpenbejldoeciioe | Cubegpt With Gpt 40 | Policy Violation | Store Monitoring | 18/05/26 | No | Google Chrome
@@ -7496,7 +7511,7 @@
 | balbfiejpjgneifaaidphbjikcagbmci | ZAPSUPREMO | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 13/05/26 | No | Google Chrome
 | ebnoicngibkinocfemedifbollfpficb | Escale Chat | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 13/05/26 | No | Google Chrome
 | ebbhncadikjgpblegighhmfkecimfioa | Z Turbinado | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 13/05/26 | No | Google Chrome
-| kagkfihfjjijllckobgjgklgabaabipd | guruwa | Malware |  | 13/05/26 | No | 
+| kagkfihfjjijllckobgjgklgabaabipd | guruwa | Malware | MalExt Analysis | 13/05/26 | No | 
 | kafolfcddfckcjockfmahogjkfeoibdf | TALKNEXUS | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 13/05/26 | No | Google Chrome
 | jngekpmpoljpeflhnobadfokbmmoflfg | W10X | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 13/05/26 | No | Google Chrome
 | jlplnjdjnhkdigmpooonjmjppdkahljh | EaseZap | Malware | [malext.io](https://malext.io/reports/WaSteal/) | 13/05/26 | No | Google Chrome
@@ -7653,6 +7668,7 @@
 | inhiciabodleebpfchicllicbijcefhg | Chatgpt Conversation Mana | Policy Violation | Store Monitoring | 11/05/26 | No | Google Chrome
 | pdepablkdfgdadoleeghhajaapcbilio | Gitlab Mr Vulnerability W | Policy Violation | Store Monitoring | 11/05/26 | No | Google Chrome
 | clfocgpnamchmalmdlcacllaembakhob | Base Coinbase Wallet | Bundling Unwanted Software | Store Monitoring | 11/05/26 | No | Google Chrome
+| hlnijgamhhjgdlchhfbpkgfgdkpifghl | RBX Multiple Account | Malware | MalExt Analysis | 10/05/26 | No | Sideloaded
 | hainageelgfgkahipebbjeefhjnaopkh | Cat Gatekeeper | Policy Violation | Store Monitoring | 10/05/26 | No | Google Chrome
 | clehpjldcdennhphcfihphbeoihllbki | ‮tеLlаW TеոKrаTs ոіосTів | Malware | Store Monitoring | 10/05/26 | No | Google Chrome
 | opfppjjpcgojicomghpdjanjpeobaajo | Image To Prompt | Bundling Unwanted Software | Store Monitoring | 10/05/26 | No | Google Chrome
@@ -7874,12 +7890,12 @@
 | jdhlmbbkcnblagpianmgafolcpmlmbfa | L‮regde‬ L‮evi‬ Vault Swa | Malware | Store Monitoring | 15/04/26 | No | Google Chrome
 | hanfebikglcfkkeoelhdkpiamjmahjen | Tiktok Liker | Policy Violation | Store Monitoring | 15/04/26 | No | Google Chrome
 | ogogpebnagniggbnkbpjioobomdbmdcj | Text Translation | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | 
-| cbfhnceafaenchbefokkngcbnejached | Web Client for TikTok | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | 
+| cbfhnceafaenchbefokkngcbnejached | Web Client for TikTok™ - TikSide | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | 
 | jedaibnliemmghjomdaejniddjcdbhom | Tiktok Emojis Helper | Policy Violation | Store Monitoring | 14/04/26 | No | Google Chrome
 | cbnekafldflkmngbgmbnfmchjaelnhem | Game Skyspeedster | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | clpgopiimdjcilllcjncdkoeikkkcfbi | ﻿billiards Pro | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | jodocbbdcdclkhjkibnlfhbmllcpfkfo | ﻿﻿slot Machine The Fruits | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
-| phfkdailnomcbcknpdmokejhellbecjb | ﻿swimming Pro | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
+| phfkdailnomcbcknpdmokejhellbecjb | Swimming Pro | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | akkkopcadaalekbdgpdikhdablkgjagd | ﻿﻿slot Arabian | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | gbaoddbbpompjhmilbgiaapkkakldlpc | Dice King – Classic Craps | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | klglejfbdeipgklgaepnodpjcnhaihkd | ﻿﻿Premium Horse Racing | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
@@ -7890,13 +7906,13 @@
 | odeccdcabdffpebnfancpkepjeecempn | ﻿﻿slot Machine Mr Chicken | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | eljfpgehlncincemdmmnebmnlcmfamhm | Asia Slot | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | ijfmkphjcogaealhjgijjfjlkpdhhojk | ﻿﻿goalkeeper Challenge | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
-| lfkknbmaifjomagejflmjklcmpadmmdg | Aqua Slot Machine | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
+| lfkknbmaifjomagejflmjklcmpadmmdg | Aqua - Slot Machine | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | lmcpbhamfpbonaenickjclacodolkbdl | Sherwood Forest Slot Mach | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | lcijkepobdokkgmefebkiejhealgblle | Caribbean Stud Poker | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | dbohcpohlgnhgjmfkakoniiplglpfhcb | Bingo | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | flkdjodmoefccepdihipjdlianmkmhgc | Best Blackjack | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | kmiidcaojgeepjlccoalkdimgpfnbagj | Tanks Game | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
-| ijpgccpmogehkjhdmomckpkfcpbjlmnj | Tropical Beach Slot Machi | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
+| ijpgccpmogehkjhdmomckpkfcpbjlmnj | Tropical Beach - Slot Machine | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | hbobdcfpgonejphpemijgjddanoipbkj | ﻿Flicking Soccer | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | alkfljfjkpiccfgbeocbbjjladigcleg | ﻿﻿Frogtastic | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | nelbpdjegmhhgpfcjclhdmkcglimkjpp | Rail Maze Puzzle | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
@@ -7908,10 +7924,10 @@
 | hiofkndodabpioiheinoiojjobadpgmj | ﻿﻿Master Checkers | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | oanpifaoclmgmflmddlgkikfaggejobn | Pyramid Solitaire | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | kblomapfkjidbbbdllmofkcakcenkmec | ﻿mini Golf World | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
-| kjnakdbpijigdbfepipnbafnhbcfdkga | 40 Imperial Crown Slot Ma | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
+| kjnakdbpijigdbfepipnbafnhbcfdkga | 40 Imperial Crown - Slot Machine | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | medkneifmjcpgmmibfppjpfjbkgbgebl | Hidden Kitty Game | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | glofhphmolanicdaddgkmhfmjidjkaem | Greyhound Racing – Dog Ra | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
-| nkacmelgoeejhjgmmgflbcdhonpaplcg | Red Dog Card Game | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
+| nkacmelgoeejhjgmmgflbcdhonpaplcg | RED DOG CARD GAME | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | kahcolfecjbejjjadhjafmihdnifonjf | Baccarat | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | dcamdpfclondppklabgkfaofjccpioil | ﻿web Client For Game Cric | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | ldmnhdllijbchflpbmnlgndfnlgmkgif | Page Locker | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
@@ -7919,8 +7935,8 @@
 | bdnanfggeppmkfhkgmpojkhanoplkacc | Slot Car Racing | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | hlmdnedepbbihmbddepemmbkenbnoegd | ﻿﻿Car Rush | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | kknakidneabpfgepadgpkibalcnabnnh | ﻿3D Soccer Slot Machine | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
-| cmlbghnlnbjkdgfjlegkbjmadpbmlgjb | Donuts Slot Machine | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
-| nodobilhjanebkafmpihkpoabiggnnfl | Black Ninja Slot Machine | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
+| cmlbghnlnbjkdgfjlegkbjmadpbmlgjb | Donuts - Slot Machine | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
+| nodobilhjanebkafmpihkpoabiggnnfl | Black Ninja - Slot Machine | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | nbgligggjfgkpphhghhjdoiefbimgooc | Pai Gow Poker | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | ndajcmifndknmkckdcdefkpgcodciggk | Farm Slot Machine | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | dlpiookhionidajbiopmaajeckifeehn | Horse Racing | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
@@ -7933,7 +7949,7 @@
 | haochenfmhglpholokliifmlpafilfdc | Hercules Sports Legend | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | mmbkmjmlnhocfcnjmbchmflamalekbnb | ﻿﻿penalty Kicks | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | nmegibgeklckejdlfhoadhhbgcdjnojb | Coin Miner 2 | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
-| pkghgkfjhjghinikeanecbgjehojfhdg | ﻿Interalt | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
+| pkghgkfjhjghinikeanecbgjehojfhdg | InterAlt | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | kbnkkecifeppobnemkielnpagifkobki | Pirat Slot | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | lnajjhohknhgemncbaomjjjpmpdigedg | Page Auto Refresh | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | gfhcdakcnpahfdealajmhcapnhhablbp | Battleship War | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
@@ -7942,38 +7958,38 @@
 | ljbgkfbiifhpgpipepnfefijldolkhlm | Game Crypto Merge | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | heljkmdknlfhiecpknceodpbokeipigo | Web Client For Hockey Sho | Bundling Unwanted Software | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | imjmnghlhiimodfkdkgnfplhlobehnpm | ﻿﻿Blackjack 3D | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
-| hdmppejcahhppjhkncagagopecddokpi | Voodoo Magic Slot Machine | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | Yes | Google Chrome
+| hdmppejcahhppjhkncagagopecddokpi | Voodoo Magic - Slot Machine | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | Yes | Google Chrome
 | ogbaedmbbmmipljceodeimlckohbnfan | 3D Roulette Casino Game | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | fddajeklkkggbnppabbhkdmnkdjindlo | ﻿street Basketball | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | ejlcbfmhjbkgohopdkijfgggbikgbacb | American Roulette Royale | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
-| mmbbjakjlpmndjlbhihlddgcdppblpka | Jokers Bonanza Slot Machi | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
+| mmbbjakjlpmndjlbhihlddgcdppblpka | Jokers Bonanza - Slot Machine | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | bnchgibgpgmlickioneccggfobljmhjc | Galactica Delux Slot Mach | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | Yes | Google Chrome
 | hnpbijogiiaegambgpaenjbcbgaeimlf | ﻿Slot Machine Ultimate So | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | lmgenhmehbcolpikplhkoelmagdhoojn | ﻿web Client For Game Fatb | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
-| cljengcehefhflhoahaambmkknjekjib | Odds Of The Gods Slot Mac | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | Yes | Google Chrome
+| cljengcehefhflhoahaambmkknjekjib | Odds Of The Gods - Slot Machine | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | Yes | Google Chrome
 | cehdkmmfadpplgchnbjgdngdcjmhlfcc | ﻿Hockey Shootout | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | oejhnncfanbaogjlbknmlgjpleachclf | Web Client For French Rou | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
-| cnibdhllkgidlgmaoanhkemjeklneolk | Archer Slot Machine | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | Yes | Google Chrome
+| cnibdhllkgidlgmaoanhkemjeklneolk | Archer - Slot Machine | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | Yes | Google Chrome
 | obifanppcpchlehkjipahhphbcbjekfa | Telegram Multi Account | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | Yes | Google Chrome
 | dljlpildgknddpnahppkihgodokfjbnd | ﻿﻿Slot Machine Zeus Treas | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
-| ihbkmfoadnfjgkpdmgcboiehapkiflme | Columbus Voyage Slot Mach | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | Yes | Google Chrome
+| ihbkmfoadnfjgkpdmgcboiehapkiflme | Columbus Voyage - Slot Machine | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | Yes | Google Chrome
 | dmaibhbbpmdihedidicfeigilkbobcog | Aztec Slot Machine | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | amnaljnjmgajgajelnplfmidgjgbjfhe | ﻿Mahjong Deluxe | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
-| bfoofgelpmalhcmedaaeogahlmbkopfd | ﻿web Client For Youtube S | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | Yes | Google Chrome
-| fjfhejmbhpabkacpoddjbcfandjoacmb | Dragon Slayer Slot Machin | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | Yes | Google Chrome
+| bfoofgelpmalhcmedaaeogahlmbkopfd | Web Client for Youtube™ - SideYou | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | Yes | Google Chrome
+| fjfhejmbhpabkacpoddjbcfandjoacmb | Dragon Slayer - Slot Machine | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | Yes | Google Chrome
 | dpdemambcedffmnkfmkephnhhnclmcio | ﻿﻿slot The Gold Pot | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | aecccajigpipkpioaidignbgbeekglkd | Web Client For Rugby Rush | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | ijccacgjefefdpglhclnbpfjlcbagafm | ﻿﻿high Or Low Casino Game | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
-| ncpdkpcgmdhhnmcjgiiifdhefmekdcnf | ﻿metal Calculator | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
+| ncpdkpcgmdhhnmcjgiiifdhefmekdcnf | Metal Calculator | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | alllblhkgghelnejlggmmgjbkdabidie | Black Beard Slot Machine | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | jnmmbmkmbkcccpihjgnhjmhhkokfdnfe | Classic Backgammon | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | gipmochingljoikdjakkdolfcbphmlom | Gold Miner 2 | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | Yes | Google Chrome
 | amkkjdjjgiiamenbopfpdmjcleecjjgg | Indian Slot Machine | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | Yes | Google Chrome
 | enmmilgindjmffoljaojkcgloakmloen | ﻿Web Client For Game Driv | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
-| gaafhblhbnkekenogcjniofhbicchlke | Snake Slot Machine | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | Yes | Google Chrome
+| gaafhblhbnkekenogcjniofhbicchlke | Snake - Slot Machine | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | Yes | Google Chrome
 | eoklnfefipnjfeknpmigmogeeepddcch | Jurassic Giants Slot Mach | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | Yes | Google Chrome
 | jmopjanoebpdbopigcbpjhiigmjolikk | Raging Zeus Mines | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | Yes | Google Chrome
-| fmajpchoiahphjiligpmghnhmabolhoh | Book Of Magic Slot Machin | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | Yes | Google Chrome
+| fmajpchoiahphjiligpmghnhmabolhoh | Book Of Magic - Slot Machine | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | Yes | Google Chrome
 | ocflhkadmmnlbieoiiekfcdcmjcfeahe | Chrome Client For Downhil | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | bgdkbjcdecedfoejdfgeafdodjgfohno | Clear Cache Plus | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
 | pdgaknahllnfldmclpcllpieafkaibmf | ﻿﻿whack Em All | Malware | [socket.dev](https://socket.dev/blog/108-chrome-ext-linked-to-data-exfil-session-theft-shared-c2) | 14/04/26 | No | Google Chrome
@@ -8277,7 +8293,7 @@
 | jljejbnelnechodgbdnomodaliifgaek | Beyond Tally | Policy Violation | Store Monitoring | 08/03/26 | No | Google Chrome
 | inbiiigaagjmcbibnecadfgeihghhfja | Trоп Lіnҟ | Malware | Store Monitoring | 07/03/26 | No | Google Chrome
 | pabcjffaondlohboccfkekfjogcgceon | Elyndria Sapphire Plains | Policy Violation | Store Monitoring | 07/03/26 | No | Google Chrome
-| ldohbgcnonoffldimgdngkojkejibina | 塔塔网申神器 | In store but not whitelisted | Store Monitoring | 07/03/26 | No | Google Chrome
+| ldohbgcnonoffldimgdngkojkejibina | 塔塔网申神器 - AI一键求职填简历 | In store but not whitelisted | Store Monitoring | 07/03/26 | No | Google Chrome
 | igahhbkcppaollcjeaaoapkijbnphfhb | Social VPN | Malware | Store Monitoring | 06/03/26 | Yes | Google Chrome
 | bbhaganppipihlhjgaaeeeefbaoihcgi | lmΤoken Chromophore | Malware | Store Monitoring | 06/03/26 | No | Google Chrome
 | kihfdgpnhlkopkiadeopobhbpeplffam | All Friends Remover | Malware | Store Monitoring | 06/03/26 | Yes | Google Chrome
@@ -8342,7 +8358,7 @@
 | ebgohjfmjjmaebkoifnkllgmnoiggdfo | Airbnb Review Extractor | Policy Violation | Store Monitoring | 22/02/26 | No | Google Chrome
 | mimplmibgdodhkjnclacjofjbgmhogce | Session Export Tool | Policy Violation | [blog.toborrm.com](https://blog.toborrm.com/findings/boostkey.html) | 22/02/26 | No | Google Chrome
 | ipanmolgobfbmpggfgpjjojjmbndafhn | Google Analytics 4 - Event Monitor | Policy Violation | Store Monitoring | 21/02/26 | No | Google Chrome
-| blnokeghbnokbibmohahmimdfknjcfnf | Private Mv3 90331 | In store but not whitelisted | Store Monitoring | 21/02/26 | No | Google Chrome
+| blnokeghbnokbibmohahmimdfknjcfnf | Private MV3 322.407 | In store but not whitelisted | Store Monitoring | 21/02/26 | No | Google Chrome
 | dkhpgbbhlnmjbkihoeniojpkggkabbbl | AI Compare - Multi-AI one-click compare & copy results | Malware | [raw.githubusercontent.com](https://raw.githubusercontent.com/PaloAltoNetworks/Unit42-timely-threat-intel/refs/heads/main/2026-02-20-%20AI-Accelerated%20Malicious%20Chrome%20Extension%20Campaigns.txt) | 20/02/26 | No | Google Chrome
 | ofjmbjjbkgdkidhfgjpimepabldligbi | Super Mario Bros Original | Policy Violation | Store Monitoring | 20/02/26 | No | Google Chrome
 | obipeailpaepgenggdakhhickjejjbpe | Super Mario Bros Extension | Policy Violation | Store Monitoring | 20/02/26 | No | Google Chrome
@@ -8868,79 +8884,79 @@
 | ljmcneongnlaecabgneiippeacdoimaa | Ezreal LOL Wallpaper HD HomePage | Removal reason Unknown | Store Monitoring | 26/08/25 | No | Microsoft Edge
 | nokknhlkpdfppefncfkdebhgfpfilieo | Genesis G70 Wallpaper HD HomePage | Removal reason Unknown | Store Monitoring | 26/08/25 | No | Microsoft Edge
 | fhababnomjcnhmobbemagohkldaeicad | Eva Green Wallpaper HD HomePage | Removal reason Unknown | Store Monitoring | 26/08/25 | No | Microsoft Edge
-| pjfjconkopcckeanlhklghfogkdhnegk | Pusheen Cursor | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| pgbhmanighehdihhgcfodcecphdakkgn | Naruto Cursor | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| pjfjconkopcckeanlhklghfogkdhnegk | Pusheen Cursor | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| pgbhmanighehdihhgcfodcecphdakkgn | Naruto Cursor | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
 | oiogpbnonmepejhhmhgnmmpofkknomcf | Spy x Family Cursor | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| oalffknmmdipjphppkcnffnfefljelcm | My Hero Academia Cursor | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| oalffknmmdipjphppkcnffnfefljelcm | My Hero Academia Cursor | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
 | nmkpckdpiikfoenhfaognmajhpgpoobg | Animal Crossing Cursor | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| ngiaafjblpmiejfgcnfcolhdccmaafjg | Basketball Cursor | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| ngiaafjblpmiejfgcnfcolhdccmaafjg | Basketball Cursor | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
 | lmjocpjbilfamkogfpbecdhefcjffbhb | Soccer Cursor | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
 | lalcmboamkljbdlgjfockddndpfoiojc | One-Punch Man Cursor - Custom Anime Cursor for Chrome | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| kkchefmfekacdingcjkgiaggdafolhen | Minecraft Cursor for Chrome | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| kdnnogfmhpppncphlnecbdhoggpmbkci | Squid Game Cursor | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| ijccagageaijbfaefkflkepnglppdlnn | Hunter x Hunter Cursor | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| kkchefmfekacdingcjkgiaggdafolhen | Minecraft Cursor for Chrome | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| kdnnogfmhpppncphlnecbdhoggpmbkci | Squid Game Cursor | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| ijccagageaijbfaefkflkepnglppdlnn | Hunter x Hunter Cursor | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
 | emekjhecncemhkpoolndbgmbgfieipdh | Pac-Man Cursor - Custom Retro Cursor for Chrome | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| dnhfbehomlbkmimmmoejcmcondhmebia | Kirby Cursor Cursor for Chrome | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| dnhfbehomlbkmimmmoejcmcondhmebia | Kirby Cursor Cursor for Chrome | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
 | bhcjjbencodlgfoneipfnnpclempbdka | One Piece Cursor | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
 | pgmiigclfodaendfgenfbmcfoefaljda | Attack on Titan Cursor | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| mopjnoodlnbnkocfefcgnmnlbcmgekof | Spiderman Cursor | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| mopjnoodlnbnkocfefcgnmnlbcmgekof | Spiderman Cursor | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
 | lmnmfkhppclolpdbdabpbhladegibpgi | Demon Slayer Cursor | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
 | lmjdeimbphcbnfekpgblhlbhknpmaoij | Hello Kitty Cursor | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
 | kfnphajojmcoapplfnocpegelkfjndom | Country Flags Cursor | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| hdholjicmhinpjcbmigoffjedkiihlen | Death Note Cursor | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| hdholjicmhinpjcbmigoffjedkiihlen | Death Note Cursor | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
 | gmjibldihkpammmelmkiipjcgmhdcdmb | Dogs Cursor | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| gkjbbfabeojdbiabpjapkjnhpnjcckbf | FNaF Cursor | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| fghhbjaoopknmbecbghnhnfapabhjhhg | Dragon Ball Cursor | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| gkjbbfabeojdbiabpjapkjnhpnjcckbf | FNaF Cursor | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| fghhbjaoopknmbecbghnhnfapabhjhhg | Dragon Ball Cursor | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
 | eioefbifkjcfpkdoghnndbceebbohkcd | Genshin Impact Cursor | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
 | dnfjhcohapaoibiekobphekeohdamjbi | Futurama Cursor | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
 | cckgnbinkelflpimkpadlfmlpbbagmka | Bleach Cursor | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
 | bjacehmkdjdpknkoomphgfheehjfiocg | Black Clover Cursor | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
 | anjoapnmcdcndaagonoiindlklkpmnmh | Brawl Stars Cursor | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| ondkeebbobdggpgmdnimdcnopmckcabp | Five Nights at Freddy's Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| knomkjoeecgejmhchcpmpbdpfdphpgpo | Poppy Playtime Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| cbgmidgpbbholpniehflilcaacpfipob | Musicians and Singers Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| mndeiclfmpndlbkklepkbjihkaccfcod | The Simpsons Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| iglgfjffffiknjajejaleginhanmejec | Naruto Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| dbjpighofpljmoogjcbhghlnlnepmmie | Back to School Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| jalaoplogcelljfhlodnagfepednmilm | Dragon Ball Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| mpidnflfogjjkchbllplcpcdoifgnjjj | Spy x Family Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| cfolcjmcamelkgoopjddgbnaobjihmcn | Kirby Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| jddgindpdjdojhenigliipabmmckcofh | Supercars Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| maookbdaoegaepgklgimmakbcfjdmbhf | Peppa Pig Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| mifleipondphdoaampgmkndjjkfldmdb | Super Mario Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| fphiegmeigkjnjcpmdoecllfeanfbbhd | Squid Game Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| gdnhbhfhnjcfhakagfdeeblhnpjcfjnn | Winnie The Pooh Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| boolceociingmfoakiaiikpcnbcbajfm | Blackpink Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| amomkbhjghmegifhopipecfioeelecal | Plants vs. Zombies Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| oodhphlpepgoccemjgpedagbpfelcpdl | Hunter x Hunter Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| ajcnllagebcaahcdfbappndlmhmpdhif | Avengers Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| ofjldebeoclakifeeoidicojpinkllmc | Hollow Knight Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| flpfhaclifodhjecdjjdnefcjfnflcpp | Harry Potter Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| caeneogdipddninidgnoamjaglmmlmoo | Dandadan Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| gkbilebmkjlflcijbecemkmgkhnenakm | Brawl Stars Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| fkbjmjplmceabidmaloaffkmanglpfoe | Soccer Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| pmlcfgndjofkkpimdenhpkmdbmnbfend | Sonic the Hedgehog Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| ahofgjkfjljcliehioeefaanagffnffa | Star Wars Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| elfcaiclmhkioadcpikkonlnanaakmem | Solo Leveling Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| nichemncnkkplpkgpndnnedokokhoeam | Pusheen Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| dobjkkoopofegeinkiepblgidnigchoo | Preppy Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| jfliobjbgdclhcjgpgimckaijlcbkmdk | Haikyuu Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| gpacldldkpfobgbdabaollodfoilfela | Pokemon Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| lcahlhmejfgofgednancmbfmflaoihld | Jujutsu Kaisen Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| ihpaojljekidelbeegeekmkinheehbje | SpongeBob SquarePants Cursor ★ Custom Cursor for Chrome™ | Policy Violation | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| midamgpdhbehjnjchnegghbhnpkcljmd | Chiikawa Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| ldonikoaoafdiccjpkpcgplphedemnma | Pochacco Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| aobjbhiaoljpdpeappmepnhdhklkijjp | Cat Cursor ♥ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| enemknlfbkchplbhdflblafnpfmgdpib | My Hero Academia Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| pahlnbfkogncdbkaeaamcmpmhjecicmh | Capybara Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| nlppklcmgfgaploglaakimdlfgeinajj | Blue Lock Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| domdcfhmjfdchcegjmnjbioejdphmnio | Cinnamoroll Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| jddaakabhmcbgfnbkgcjfeigbnbcdjgn | BTS Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| eljclcigelmfnomncdefdkbgnbbilnel | Hello Kitty Cursor ♥ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| cembgjjgklolpjnbjmemmfmlkfmklood | Lilo & Stitch Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| eenfkghojihnhnninifhndjilpibchki | Peanuts Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| blibecomdmpcndbgkinclhaokmaheild | KPop Demon Hunters Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
-| dgfaekieonkobpaklglncjmjibbbpnod | Anime Cursor ★ Custom Cursor for Chrome™ | In store but Suspicious | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| ondkeebbobdggpgmdnimdcnopmckcabp | Five Nights at Freddy's Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| knomkjoeecgejmhchcpmpbdpfdphpgpo | Poppy Playtime Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| cbgmidgpbbholpniehflilcaacpfipob | Musicians and Singers Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| mndeiclfmpndlbkklepkbjihkaccfcod | The Simpsons Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| iglgfjffffiknjajejaleginhanmejec | Naruto Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| dbjpighofpljmoogjcbhghlnlnepmmie | Back to School Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| jalaoplogcelljfhlodnagfepednmilm | Dragon Ball Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| mpidnflfogjjkchbllplcpcdoifgnjjj | Spy x Family Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| cfolcjmcamelkgoopjddgbnaobjihmcn | Kirby Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| jddgindpdjdojhenigliipabmmckcofh | Supercars Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| maookbdaoegaepgklgimmakbcfjdmbhf | Peppa Pig Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| mifleipondphdoaampgmkndjjkfldmdb | Super Mario Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| fphiegmeigkjnjcpmdoecllfeanfbbhd | Squid Game Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| gdnhbhfhnjcfhakagfdeeblhnpjcfjnn | Winnie The Pooh Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| boolceociingmfoakiaiikpcnbcbajfm | Blackpink Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| amomkbhjghmegifhopipecfioeelecal | Plants vs. Zombies Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| oodhphlpepgoccemjgpedagbpfelcpdl | Hunter x Hunter Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| ajcnllagebcaahcdfbappndlmhmpdhif | Avengers Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| ofjldebeoclakifeeoidicojpinkllmc | Hollow Knight Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| flpfhaclifodhjecdjjdnefcjfnflcpp | Harry Potter Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| caeneogdipddninidgnoamjaglmmlmoo | Dandadan Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| gkbilebmkjlflcijbecemkmgkhnenakm | Brawl Stars Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| fkbjmjplmceabidmaloaffkmanglpfoe | Soccer Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| pmlcfgndjofkkpimdenhpkmdbmnbfend | Sonic the Hedgehog Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| ahofgjkfjljcliehioeefaanagffnffa | Star Wars Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| elfcaiclmhkioadcpikkonlnanaakmem | Solo Leveling Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| nichemncnkkplpkgpndnnedokokhoeam | Pusheen Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| dobjkkoopofegeinkiepblgidnigchoo | Preppy Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| jfliobjbgdclhcjgpgimckaijlcbkmdk | Haikyuu Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| gpacldldkpfobgbdabaollodfoilfela | Pokemon Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| lcahlhmejfgofgednancmbfmflaoihld | Jujutsu Kaisen Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| ihpaojljekidelbeegeekmkinheehbje | SpongeBob SquarePants Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| midamgpdhbehjnjchnegghbhnpkcljmd | Chiikawa Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| ldonikoaoafdiccjpkpcgplphedemnma | Pochacco Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| aobjbhiaoljpdpeappmepnhdhklkijjp | Cat Cursor ♥ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| enemknlfbkchplbhdflblafnpfmgdpib | My Hero Academia Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| pahlnbfkogncdbkaeaamcmpmhjecicmh | Capybara Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| nlppklcmgfgaploglaakimdlfgeinajj | Blue Lock Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| domdcfhmjfdchcegjmnjbioejdphmnio | Cinnamoroll Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| jddaakabhmcbgfnbkgcjfeigbnbcdjgn | BTS Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| eljclcigelmfnomncdefdkbgnbbilnel | Hello Kitty Cursor ♥ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| cembgjjgklolpjnbjmemmfmlkfmklood | Lilo & Stitch Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| eenfkghojihnhnninifhndjilpibchki | Peanuts Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| blibecomdmpcndbgkinclhaokmaheild | KPop Demon Hunters Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
+| dgfaekieonkobpaklglncjmjibbbpnod | Anime Cursor ★ Custom Cursor for Chrome™ | Adware | [github.com](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2025-08-19-IOCs-for-Chrome-extensions-leading-to-adware-or-PUP.txt) | 19/08/25 | No | Google Chrome
 | eoalbaojjblgndkffciljmiddhgjdldh | madgicx-plus-the-superapp | Removal reason Unknown | [www.cybereason.com](https://www.cybereason.com/blog/chrome-extension-campaign-madgicx) | 19/08/25 | No | Google Chrome
 | fahgecbhaoedbchcmhakmjbfbfhgjmbl | WhatsApp Message Summary | Malware | [raw.githubusercontent.com](https://raw.githubusercontent.com/PaloAltoNetworks/Unit42-timely-threat-intel/refs/heads/main/2025-08-11-AI-summary-browser-extensions.txt) | 11/08/25 | No | Google Chrome
 | fnnigcfbmghcefaboigkhfimeolhhbcp | Download Manager Pro | Removal reason Unknown | Store Monitoring | 08/08/25 | No | Microsoft Edge
@@ -9010,61 +9026,61 @@
 | jmpcodajbcpgkebjipbmjdoboehfiddd | DeepSeek AI Chat | Malware | [dti.domaintools.com](https://dti.domaintools.com/research/deceptive-browser-extensions-google-store-ai-slop) | 22/04/25 | No | Google Chrome
 | fojomppheellamdaddnbgommepnlkooh | Secured Connection by Security Browse / Browse Securely for Chrome | Removal reason Unknown | [arstechnica.com](https://arstechnica.com/security/2025/04/researcher-uncovers-dozens-of-sketchy-chrome-extensions-with-4-million-installs/) | 11/04/25 | No | Google Chrome
 | oaljkhbgbedmfoiieocoenglpaeogjmf | Safe Search for Chrome / Fire Shield Extension Protection | Removal reason Unknown | [arstechnica.com](https://arstechnica.com/security/2025/04/researcher-uncovers-dozens-of-sketchy-chrome-extensions-with-4-million-installs/) | 11/04/25 | No | Google Chrome
-| kjincgipkjkimkcmolmajgcfpdjbckgc | Privacy Tools by SecuryBrowse | Malware | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| pmgmbeeafpdjjhmeaalneginpmdhamhe | Unbiased Search by Protecto | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| pmannhofeaiadkcdbcebhnkcnkjjnfpn | Search Safely by SecurySearch | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| pcfapghfanllmbdfiipeiihpkojekckk | Address Checker for Chrome™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| oppeaknhldjjnfnflbcedipjbnbimhhf | Games Search for Chrome™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| omieocempinhilcpbmnfdaamgomapded | Better Browse by SecurySearch | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| okjdbeegldeilceaflghgfdemobmfhbd | Browser Checkup for Chrome by Doctor | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| okggiiagcegdfiajlkodohfkeemnjlnd | Website Safety for Chrome | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| ojlhcbolfcndnojcjhhjgmdblnojgefm | SecuryBrowse for Chrome™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| oghbffaoaooigagpockijkpfpgmnibkh | ChatGPT Search for Chrome™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| odccobbfnngplckpongkahajfjpnbcck | Fire Shield Secure Search | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| njfkgeajknkffkngdmjmjninkbgjedlo | Bing Search by Securify | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| ndcphhjcebhifabfmebineokbfdnbphm | Protected Browsing on Chrome™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| ndajnaaobjaganokllcgbapngenfbgkc | Fire Shield Extension Protection | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| mdenajpfccjjjnbochgkdahmnipfpelc | Privacy Guard for Chrome™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| lnedcnepmplnjmfdiclhbfhneconamoj | Web Privacy Assistant | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| lljnhidbljbfkejjcfogkhgmgdihjmlf | Watch Tower Overview | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| lkbfbidpkbeicafnnhlaockggaknjolf | SecurySearch for Chrome | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| lfmdddfdacgdimongmjclgijepoknmjm | Recipe Search for Chrome™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| ldanhaibkdifncinbpjdjpambmofmpkf | Advanced Search for Chrome™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| koolcjajfdkjjfklmidahmcjhcmmkhma | Securify for Chrome™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| kldgaejigkhpgmfglbamggiglngkifck | News Search for Chrome™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| kiecdaoopedhfgapicmpebbhodepnbbp | Choose Your Chrome Tools | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| jjnfhbcilcppomkcmkbbmcadoihkkgah | Browser WatchDog for Chrome | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| jhigofkbdbndeooldpdhmphldaglejlh | Protecto for Chrome™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| jgajjllfidghjkjfipmjbaegafkdpfha | MultiSearch for Chrome™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| jeahgicmhigopdgilnmclihdjjlhnmop | Total Safety for Chrome™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| ilgbcnkedmncjlhpfconadpjnhlflejf | Check My Permissions for Chrome | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| iiegilogjnagependdonbfcmfmmaamon | Productive Search for Chrome™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| hpdpddnfjaacnbcnoohlcipfafkbmdja | Map Search for Chrome™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| gpibjjfllodpcfhcjpamonnblkbinbie | Global search for Chrome™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| gpghebehjahceknfdcfifeifhdbongld | Web Results for Chrome™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| gmbebpcapalekeaoekfhpbioilghcfmp |  AI Browser Manager™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| gijlkeaijpeaoihdajcgmiajeoonnkoj | Securify Advanced Web Protection | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| kjincgipkjkimkcmolmajgcfpdjbckgc | Privacy Tools by SecuryBrowse | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| pmgmbeeafpdjjhmeaalneginpmdhamhe | Unbiased Search by Protecto | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| pmannhofeaiadkcdbcebhnkcnkjjnfpn | Search Safely by SecurySearch | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| pcfapghfanllmbdfiipeiihpkojekckk | Address Checker for Chrome™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| oppeaknhldjjnfnflbcedipjbnbimhhf | Games Search for Chrome™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| omieocempinhilcpbmnfdaamgomapded | Better Browse by SecurySearch | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| okjdbeegldeilceaflghgfdemobmfhbd | Browser Checkup for Chrome by Doctor | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| okggiiagcegdfiajlkodohfkeemnjlnd | Website Safety for Chrome | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| ojlhcbolfcndnojcjhhjgmdblnojgefm | SecuryBrowse for Chrome™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| oghbffaoaooigagpockijkpfpgmnibkh | ChatGPT Search for Chrome™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| odccobbfnngplckpongkahajfjpnbcck | Fire Shield Secure Search | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| njfkgeajknkffkngdmjmjninkbgjedlo | Bing Search by Securify | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| ndcphhjcebhifabfmebineokbfdnbphm | Protected Browsing on Chrome™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| ndajnaaobjaganokllcgbapngenfbgkc | Fire Shield Extension Protection | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| mdenajpfccjjjnbochgkdahmnipfpelc | Privacy Guard for Chrome™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| lnedcnepmplnjmfdiclhbfhneconamoj | Web Privacy Assistant | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| lljnhidbljbfkejjcfogkhgmgdihjmlf | Watch Tower Overview | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| lkbfbidpkbeicafnnhlaockggaknjolf | SecurySearch for Chrome | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| lfmdddfdacgdimongmjclgijepoknmjm | Recipe Search for Chrome™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| ldanhaibkdifncinbpjdjpambmofmpkf | Advanced Search for Chrome™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| koolcjajfdkjjfklmidahmcjhcmmkhma | Securify for Chrome™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| kldgaejigkhpgmfglbamggiglngkifck | News Search for Chrome™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| kiecdaoopedhfgapicmpebbhodepnbbp | Choose Your Chrome Tools | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| jjnfhbcilcppomkcmkbbmcadoihkkgah | Browser WatchDog for Chrome | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| jhigofkbdbndeooldpdhmphldaglejlh | Protecto for Chrome™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| jgajjllfidghjkjfipmjbaegafkdpfha | MultiSearch for Chrome™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| jeahgicmhigopdgilnmclihdjjlhnmop | Total Safety for Chrome™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| ilgbcnkedmncjlhpfconadpjnhlflejf | Check My Permissions for Chrome | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| iiegilogjnagependdonbfcmfmmaamon | Productive Search for Chrome™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| hpdpddnfjaacnbcnoohlcipfafkbmdja | Map Search for Chrome™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| gpibjjfllodpcfhcjpamonnblkbinbie | Global search for Chrome™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| gpghebehjahceknfdcfifeifhdbongld | Web Results for Chrome™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| gmbebpcapalekeaoekfhpbioilghcfmp |  AI Browser Manager™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| gijlkeaijpeaoihdajcgmiajeoonnkoj | Securify Advanced Web Protection | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
 | gidejehfgombmkfflghejpncblgfkagj | Cuponomia - Cupom e Cashback | In store but Suspicious | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| gclgncjpanihjpbjbecgfmfnipggcckn | Incognito Shield for Chrome™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| gadjnphfolikkffmppnicebdfimlblkj | Securify Kid Protection | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| fchgahponkgfomlgieipannlfanfbfak | ProtectMyInfo for Chrome™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| eoclijfghiglinncpceohgaigfgnlbim | Yahoo Search by Ghost | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| eobcealmgdjeoheieiobkedbgddicaba | Securify Your Browser | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| eldjnmdpkecnjjkmmgndpcibgkfpodfh | Browse Securely for Chrome™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| ejkdgndbgpfcaggpmnijcbddlnmdnpka | Givero Search for Chrome™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| eekblbhfmladafbmpgkdedmolbjkjbnc | Search Images on Chrome™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| edbhdbhgdbanjhdnpjcianjgfmdkgbcf | Data Shield for Chrome | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| ebhcaliljppmelancooakfgcgcceiind | Quick Manuals for Chrome™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| dmnajaiijohbndidolbdbpicdjanombo | Incognito Search for Chrome™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| dmakkciciccnjgmfjflpbdfkdnmpfghp | Securify Viewpoint Search™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| dkcjihabohaldgjkdmenepolojcjdaah | Protecto Whois Search™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| cpehflfpgdgofpocagbdeecjlfhjfjdh | In Site Search for Chrome™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| cghdfcbncfjhleinblpalngjhojokjeo | Private Search for Chrome™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| alogdolelipkojjgggejccalcbdioolg | Yahoo SecurySearch™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| aiaaeimmjjeceodjpficfnjckenedbon | Secure Search for Chrome™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| afefmfbcccnppcaiebpmbpmddhilkkdi | Fire Shield Chrome Safety | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| aehjmdkbfemaefoebbihbfcmhehgimcl | New Tab for Chrome ™ | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
-| adjpoipklnhlapjijccnemdhkcphcegd | Website Orientations | Removal reason Unknown | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| gclgncjpanihjpbjbecgfmfnipggcckn | Incognito Shield for Chrome™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| gadjnphfolikkffmppnicebdfimlblkj | Securify Kid Protection | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| fchgahponkgfomlgieipannlfanfbfak | ProtectMyInfo for Chrome™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| eoclijfghiglinncpceohgaigfgnlbim | Yahoo Search by Ghost | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| eobcealmgdjeoheieiobkedbgddicaba | Securify Your Browser | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| eldjnmdpkecnjjkmmgndpcibgkfpodfh | Browse Securely for Chrome™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| ejkdgndbgpfcaggpmnijcbddlnmdnpka | Givero Search for Chrome™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| eekblbhfmladafbmpgkdedmolbjkjbnc | Search Images on Chrome™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| edbhdbhgdbanjhdnpjcianjgfmdkgbcf | Data Shield for Chrome | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| ebhcaliljppmelancooakfgcgcceiind | Quick Manuals for Chrome™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| dmnajaiijohbndidolbdbpicdjanombo | Incognito Search for Chrome™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| dmakkciciccnjgmfjflpbdfkdnmpfghp | Securify Viewpoint Search™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| dkcjihabohaldgjkdmenepolojcjdaah | Protecto Whois Search™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| cpehflfpgdgofpocagbdeecjlfhjfjdh | In Site Search for Chrome™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| cghdfcbncfjhleinblpalngjhojokjeo | Private Search for Chrome™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| alogdolelipkojjgggejccalcbdioolg | Yahoo SecurySearch™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| aiaaeimmjjeceodjpficfnjckenedbon | Secure Search for Chrome™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| afefmfbcccnppcaiebpmbpmddhilkkdi | Fire Shield Chrome Safety | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| aehjmdkbfemaefoebbihbfcmhehgimcl | New Tab for Chrome ™ | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
+| adjpoipklnhlapjijccnemdhkcphcegd | Website Orientations | Policy Violation | [secureannex.com](https://secureannex.com/blog/searching-for-something-unknow/) | 10/04/25 | No | Google Chrome
 | kekfppnajjchccpkfaogiomfcncbgagc | VPN Professional - Free Unlimited VPN Proxy | Malware | Store Monitoring | 06/04/25 | No | 
 | pajkjnmeojmbapicmbpliphjmcekeaac | Cyberhaven security extension V3 | In store but Suspicious | [blog.pulsedive.com](https://blog.pulsedive.com/compromised-browser-extensions-a-growing-threat-vector/) | 25/02/25 | No | Google Chrome
 | ndlbedplllcgconngcnfmkadhokfaaln | GraphQL Network Inspector | In store but Suspicious | [blog.pulsedive.com](https://blog.pulsedive.com/compromised-browser-extensions-a-growing-threat-vector/) | 25/02/25 | No | Google Chrome
