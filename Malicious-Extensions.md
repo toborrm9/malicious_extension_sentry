@@ -1,5 +1,19 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| hgoacnagoneapppdjmamhbeelgncojfj | Squid Game Cursors | Bundling Unwanted Software | Store Monitoring | 28/12/26 | No | Google Chrome
+| maoplbhnknejaihbpgpjkgmfgdgcakia | gTab Manager | Policy Violation | Store Monitoring | 28/12/26 | No | Google Chrome
+| gaeoekabahfpnfpoplbhjmgdbbekmana | Among Us Squid Game Cursors | Bundling Unwanted Software | Store Monitoring | 28/12/26 | No | Google Chrome
+| aifeefkjjgpligmhmfdckemmmjgeigoa | Sweet Cursors | Bundling Unwanted Software | Store Monitoring | 28/12/26 | No | Google Chrome
+| hlknkadedenlinigkbcjnnlbiolljoal | FreeSign PDF - פשוט לחתום | Policy Violation | Store Monitoring | 28/12/26 | No | Google Chrome
+| millbflbmkmilakdgdjkpjhmicdabohn | LeaderTask | Policy Violation | Store Monitoring | 28/12/26 | No | Google Chrome
+| flmomeafggemhibhgpbdpcahjiefbmac | Chat Power | Policy Violation | Store Monitoring | 28/12/26 | No | Google Chrome
+| dleadkblajendckipaknkpgaofjcjflc | TurfWatch Real Estate Analyzer | Policy Violation | Store Monitoring | 28/12/26 | No | Google Chrome
+| jikcldckhoomjgjahkfeobepchfmppeo | UA Switcher Pro | Bundling Unwanted Software | Store Monitoring | 28/12/26 | No | Google Chrome
+| lagbjnmjhagkbejcjajbhniemnhhdppf | Shoopao Shooping | Policy Violation | Store Monitoring | 28/12/26 | No | Google Chrome
+| mijkgpafjfkdieibmcibecjfadnfieeo | Power Xtension | Policy Violation | Store Monitoring | 28/12/26 | No | Google Chrome
+| ccblopebmmlhpffjfmpngkpdpndobngn | Summaryz Assistant | Policy Violation | Store Monitoring | 28/12/26 | No | Google Chrome
+| cgkfiidnkglcbkkcjmndcpbdablhfncg | AI 智能书签管理 | Policy Violation | Store Monitoring | 28/12/26 | No | Google Chrome
+| hdfahljhmnbkodphlldigcfdmaoelocc | Arena Connector | Policy Violation | Store Monitoring | 28/12/26 | No | Google Chrome
 | cgaghnpgecpbcjclbggfboeplfkbodfk | Wallpapers - New Tab | Policy Violation | Store Monitoring | 27/12/26 | No | Google Chrome
 | camehnmblaepddkpmenfhhgjcfepnljm | Sell Seva Command Center | Policy Violation | Store Monitoring | 27/12/26 | No | Google Chrome
 | nkfogjbcmkopjdkaagfalbkonmglampd | Venci — Mapeamento de Processo | Policy Violation | Store Monitoring | 27/12/26 | No | Google Chrome
