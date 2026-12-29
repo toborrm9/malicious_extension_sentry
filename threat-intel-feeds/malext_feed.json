@@ -1,12 +1,32 @@
 {
   "feed_name": "malext_ - Community & Automated browser Extensions sentry",
   "feed_version": "1.0",
-  "generated": "2026-12-28T20:43:50Z",
+  "generated": "2026-12-29T23:25:37Z",
   "source": "https://github.com/toborrm9/malicious_extension_sentry",
   "dashboard": "https://malext.toborrm.com",
   "license": "TLP:CLEAR",
-  "total_indicators": 9236,
+  "total_indicators": 9238,
   "indicators": [
+    {
+      "extension_id": "bakoikkbdkmaleioaokhbcdcbdknnopn",
+      "name": "Taglo",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-29",
+      "store_url": "https://chromewebstore.google.com/detail/bakoikkbdkmaleioaokhbcdcbdknnopn",
+      "sha256": "187a2339365372b539713e58df93244db23285b159d0c21757e77865b387343a",
+      "version": "1.0.3"
+    },
+    {
+      "extension_id": "bkklfhcgilajhacdbaeaibegiokidado",
+      "name": "Okian \u2014 AI browser assistant",
+      "source": "Store Monitoring",
+      "store": "Google Chrome",
+      "insert_date": "2026-12-29",
+      "store_url": "https://chromewebstore.google.com/detail/bkklfhcgilajhacdbaeaibegiokidado",
+      "sha256": "32122fc9b0a55bc01b7db266ad7c8c2f03d3967882af4853df0450391ec06d31",
+      "version": "0.4.0"
+    },
     {
       "extension_id": "oabhbcfohadbdpobnhmgkdckffimmoma",
       "name": "Ovo (Variant)",
