@@ -1,5 +1,7 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| bakoikkbdkmaleioaokhbcdcbdknnopn | Taglo | Malware | Store Monitoring | 29/12/26 | No | Google Chrome
+| bkklfhcgilajhacdbaeaibegiokidado | Okian — AI browser assistant | Policy Violation | Store Monitoring | 29/12/26 | No | Google Chrome
 | oabhbcfohadbdpobnhmgkdckffimmoma | Ovo (Variant) | Adware | MalExt Analysis | 28/12/26 | No | Google Chrome
 | ndikjkfklighbbbhdgpljhnpkpoecegc | Drift Boss | Adware | MalExt Analysis | 28/12/26 | No | Google Chrome
 | ldljekjgknnaminklaimfkojkjkcjmfd | Ovo | Adware | MalExt Analysis | 28/12/26 | No | Google Chrome
