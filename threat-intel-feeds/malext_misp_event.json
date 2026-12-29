@@ -4,8 +4,8 @@
     "threat_level_id": "2",
     "analysis": "2",
     "distribution": "3",
-    "date": "2026-12-28",
-    "timestamp": "1798490632",
+    "date": "2026-12-29",
+    "timestamp": "1798586739",
     "published": false,
     "uuid": "9e2a5419-1124-5382-a39f-fd4332780413",
     "Orgc": {
@@ -27,6 +27,98 @@
       }
     ],
     "Attribute": [
+      {
+        "uuid": "8bc0e624-a6b7-5dbd-9a14-1b744b019bf2",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "bakoikkbdkmaleioaokhbcdcbdknnopn",
+        "comment": "Taglo | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-29 | Version: 1.0.3",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.3\""
+          }
+        ]
+      },
+      {
+        "uuid": "ea086cc0-8de1-5434-9ed3-0cf03e72934c",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/bakoikkbdkmaleioaokhbcdcbdknnopn",
+        "comment": "Chrome Web Store entry for Taglo (bakoikkbdkmaleioaokhbcdcbdknnopn)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "288371d2-3bb1-5612-83c0-8318134b061d",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "187a2339365372b539713e58df93244db23285b159d0c21757e77865b387343a",
+        "comment": "SHA-256 of extension package for Taglo (bakoikkbdkmaleioaokhbcdcbdknnopn)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
+      {
+        "uuid": "5ff1535b-5328-5617-a909-16e2da5c2a20",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "bkklfhcgilajhacdbaeaibegiokidado",
+        "comment": "Okian \u2014 AI browser assistant | Source: Store Monitoring | Store: Google Chrome | Added: 2026-12-29 | Version: 0.4.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.4.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "383de34a-5a68-529f-8520-a00c59e07eb9",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/bkklfhcgilajhacdbaeaibegiokidado",
+        "comment": "Chrome Web Store entry for Okian \u2014 AI browser assistant (bkklfhcgilajhacdbaeaibegiokidado)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "a6ef8c1a-53ad-58a5-9894-53abac1f5126",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "32122fc9b0a55bc01b7db266ad7c8c2f03d3967882af4853df0450391ec06d31",
+        "comment": "SHA-256 of extension package for Okian \u2014 AI browser assistant (bkklfhcgilajhacdbaeaibegiokidado)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malware:category=\"browser-extension\""
+          }
+        ]
+      },
       {
         "uuid": "183c5c7a-cc23-57c2-94ee-ccfd6de8d499",
         "type": "text",
