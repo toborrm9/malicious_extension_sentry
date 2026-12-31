@@ -5,8 +5,12 @@ Cross-platform tool to check your browser extensions for known threats
 Supports: Windows, macOS, Linux
 """
 
+import csv
+import io
 import json
+import re
 import ssl
+import sys
 import time
 import urllib.request
 import platform
@@ -14,7 +18,10 @@ import os
 from pathlib import Path
 
 # Database URL
-CSV_URL = "https://raw.githubusercontent.com/toborrm9/malicious_extension_sentry/refs/heads/main/Malicious-Extensions.csv"
+CSV_URL = "https://raw.githubusercontent.com/toborrm9/malicious_extension_sentry/refs/heads/main/malicious_extensions_detailed.csv"
+
+# Only these verdicts are reported as malicious. Every other verdict is shown as listed.
+MALICIOUS_VERDICTS = {"Malware", "Spyware"}
 
 # Chrome/Chromium built-in "component" extensions that ship with the browser.
 # These are not user-installed and only add noise to the scan.
@@ -36,16 +43,45 @@ INTERNAL_EXTENSION_IDS = {
 def banner():
     """Display banner"""
     print("\n╔════════════════════════════════════════════════════════════════════╗")
-    print("║        ███╗   ███╗ █████╗ ██╗     ███████╗██╗  ██╗████████╗      ║")
-    print("║        ████╗ ████║██╔══██╗██║     ██╔════╝╚██╗██╔╝╚══██╔══╝      ║")
-    print("║        ██╔████╔██║███████║██║     █████╗   ╚███╔╝    ██║         ║")
-    print("║        ██║╚██╔╝██║██╔══██║██║     ██╔══╝   ██╔██╗    ██║         ║")
-    print("║        ██║ ╚═╝ ██║██║  ██║███████╗███████╗██╔╝ ██╗   ██║         ║")
-    print("║        ╚═╝     ╚═╝╚═╝  ╚═╝╚══════╝╚══════╝╚═╝  ╚═╝   ╚═╝         ║")
-    print("║              🛡️  Malicious Extension Scanner v1.0 🛡️              ║")
-    print("║                    Created by: @toborrm9                          ║")
-    print("║         GitHub: github.com/toborrm9/malicious_extension_sentry    ║")
+    print("║        ███╗   ███╗ █████╗ ██╗     ███████╗██╗  ██╗████████╗        ║")
+    print("║        ████╗ ████║██╔══██╗██║     ██╔════╝╚██╗██╔╝╚══██╔══╝        ║")
+    print("║        ██╔████╔██║███████║██║     █████╗   ╚███╔╝    ██║           ║")
+    print("║        ██║╚██╔╝██║██╔══██║██║     ██╔══╝   ██╔██╗    ██║           ║")
+    print("║        ██║ ╚═╝ ██║██║  ██║███████╗███████╗██╔╝ ██╗   ██║           ║")
+    print("║        ╚═╝     ╚═╝╚═╝  ╚═╝╚══════╝╚══════╝╚═╝  ╚═╝   ╚═╝           ║")
+    print("║                       Extension Scanner v2.0                       ║")
+    print("║                       Created by: @toborrm9                        ║")
+    print("║       GitHub: github.com/toborrm9/malicious_extension_sentry       ║")
     print("╚════════════════════════════════════════════════════════════════════╝\n")
+
+
+def clean(text):
+    """Make untrusted text safe to print.
+
+    Extension names and database fields can contain terminal control codes or
+    text-direction characters that hide or rewrite the output.
+    """
+    return " ".join("".join(c if c.isprintable() else " " for c in text).split())
+
+
+def list_dirs(path, skipped=None):
+    """Return the subdirectories of path, or [] if it is missing or unreadable.
+
+    Unreadable paths are added to skipped, when given, so they can be reported.
+    """
+    try:
+        return [p for p in path.iterdir() if os.path.isdir(p)]
+    except (FileNotFoundError, NotADirectoryError):
+        return []
+    except OSError:
+        if skipped is not None:
+            skipped.append(str(path))
+        return []
+
+
+def is_profile_name(name):
+    """Check if a directory name is a Chromium profile name"""
+    return name == "Default" or name.startswith("Profile")
 
 
 def get_browser_paths():
@@ -106,6 +142,11 @@ def get_browser_paths():
             ("Helium", Path.home() / ".config/helium"),
             ("Comodo Dragon", Path.home() / ".config/comodo-dragon"),
             ("Avast Secure Browser", Path.home() / ".config/avast-browser"),
+            ("Chromium (Snap)", Path.home() / "snap/chromium/common/chromium"),
+            (
+                "Brave (Snap)",
+                Path.home() / "snap/brave/current/.config/BraveSoftware/Brave-Browser",
+            ),
         ]
 
     discovered = discover_browser_paths(os_name, local_app_data, roaming_app_data)
@@ -135,11 +176,7 @@ def discover_browser_paths(os_name, local_app_data, roaming_app_data):
     seen = set()
 
     for root in roots:
-        if not root.exists():
-            continue
         for data_dir in find_data_dirs(root):
-            if not has_extensions_structure(data_dir):
-                continue
             key = str(data_dir).lower()
             if key in seen:
                 continue
@@ -150,40 +187,32 @@ def discover_browser_paths(os_name, local_app_data, roaming_app_data):
 
 
 def find_data_dirs(root):
-    """Return likely Chromium data directories under a root"""
+    """Return Chromium data directories under a root, recognised by their layout"""
     matches = []
     max_depth = 4
     stack = [(root, 0)]
 
     while stack:
         current, depth = stack.pop()
-        if depth > max_depth:
-            continue
-        try:
-            children = [p for p in current.iterdir() if p.is_dir()]
-        except Exception:
-            continue
-
+        children = list_dirs(current)
         name_lower = current.name.lower()
-        if name_lower == "user data" or "opera" in name_lower:
+
+        # Opera can keep Extensions directly in the data directory
+        has_extensions = any(
+            is_profile_name(c.name) and os.path.isdir(c / "Extensions")
+            for c in children
+        ) or (
+            ("opera" in name_lower or name_lower == "user data")
+            and any(c.name == "Extensions" for c in children)
+        )
+        if has_extensions:
             matches.append(current)
             continue
 
-        for child in children:
-            stack.append((child, depth + 1))
+        if name_lower != "user data" and depth < max_depth:
+            stack.extend((child, depth + 1) for child in children)
 
     return matches
-
-
-def has_extensions_structure(data_dir):
-    """Check if directory looks like a Chromium profile root"""
-    if (data_dir / "Extensions").exists():
-        return True
-
-    for name in ("Default", "Profile 1", "Profile 2"):
-        if (data_dir / name / "Extensions").exists():
-            return True
-    return False
 
 
 def infer_browser_name(path):
@@ -195,7 +224,13 @@ def infer_browser_name(path):
         "vivaldi": "Vivaldi",
         "microsoft edge": "Edge",
         "edge": "Edge",
+        "microsoft-edge": "Edge",
+        "microsoft-edge-beta": "Edge Beta",
+        "microsoft-edge-dev": "Edge Dev",
         "chrome": "Chrome",
+        "google-chrome": "Chrome",
+        "google-chrome-beta": "Chrome Beta",
+        "google-chrome-unstable": "Chrome Dev",
         "chromium": "Chromium",
         "arc": "Arc",
         "thorium": "Thorium",
@@ -211,28 +246,62 @@ def infer_browser_name(path):
         "opera": "Opera",
     }
 
+    suffix = " (Flatpak)" if ".var" in parts else ""
     for part in reversed(parts):
         if part in tokens:
-            return tokens[part]
+            return tokens[part] + suffix
 
     if path.name.lower() == "user data":
-        return path.parent.name
-    return path.name
+        return path.parent.name + suffix
+    return path.name + suffix
 
 
 def download_database():
-    """Download malicious extensions list"""
-    print("📥 Downloading latest malicious extensions database...")
+    """Download the extension list. Returns {extension_id: {"verdict", "source"}}"""
+    print("📥 Downloading latest extensions database...")
     try:
-        ctx = ssl._create_unverified_context()
-        with urllib.request.urlopen(CSV_URL, timeout=10, context=ctx) as r:
-            content = r.read().decode("utf-8")
-        ids = {x.strip() for x in content.replace("\n", ",").split(",") if x.strip()}
-        print(f"✅ Loaded {len(ids)} known malicious extension IDs\n")
-        return ids
+        with urllib.request.urlopen(CSV_URL, timeout=10) as r:
+            content = r.read().decode("utf-8-sig")
+        db = {}
+        for row in csv.DictReader(io.StringIO(content)):
+            ext_id = (row.get("extension_id") or "").strip()
+            if is_extension_id(ext_id):
+                db[ext_id] = {
+                    "verdict": clean(row.get("reason") or "") or "Unspecified",
+                    "source": clean(row.get("source") or ""),
+                }
+        if not db:
+            raise ValueError("database is empty or its format has changed")
+        print(f"✅ Loaded {len(db)} listed extension IDs\n")
+        return db
     except Exception as e:
-        print(f"❌ Error: {e}\n")
-        return set()
+        if isinstance(getattr(e, "reason", e), ssl.SSLCertVerificationError):
+            print("❌ Could not verify the database server's certificate.")
+            print("   Scan stopped, because the list could have been tampered with.")
+            if platform.system() == "Darwin":
+                print("   If you installed Python from python.org, open its folder in")
+                print("   Applications and run 'Install Certificates.command'.")
+            print("   On a work network, a proxy may be intercepting the connection.\n")
+        else:
+            print(f"❌ Error: {e}\n")
+        return {}
+
+
+def print_matches(matches, database):
+    """Print each match with its own verdict and source"""
+    for t in matches:
+        entry = database[t["id"]]
+        profiles = ", ".join(dict.fromkeys(t["profiles"]))
+        verdict = entry["verdict"]
+        if entry["source"].startswith("https://malext.io/reports/"):
+            verdict += " (MalExt assessment)"
+        print(f"• {t['name']}")
+        print(f"   Verdict: {verdict}")
+        print(f"   ID: {t['id']}")
+        print(f"   Browser: {t['browser']} ({profiles})")
+        if entry["source"]:
+            print(f"   Source: {entry['source']}")
+        print(f"   URL: https://chromewebstore.google.com/detail/{t['id']}\n")
 
 
 def is_extension_id(name):
@@ -251,20 +320,16 @@ def get_extensions():
     (Default, Profile 1, ...). We collapse those into a single entry per
     (browser, id) and record which profiles it was found in, so the reported
     count reflects distinct extensions rather than profile copies.
+
+    Returns (extensions, skipped), where skipped lists unreadable folders.
     """
     unique = {}
+    skipped = []
     browsers = get_browser_paths()
 
     for browser, path in browsers:
-        if not path.exists():
-            continue
-        for profile in get_profile_dirs(path):
-            ext_path = profile / "Extensions"
-            if not ext_path.exists():
-                continue
-            for ext in ext_path.iterdir():
-                if not ext.is_dir():
-                    continue
+        for profile in get_profile_dirs(path, skipped):
+            for ext in list_dirs(profile / "Extensions", skipped):
                 # Skip non-extension dirs and Chrome's built-in components
                 if not is_extension_id(ext.name):
                     continue
@@ -282,20 +347,15 @@ def get_extensions():
                         "profiles": [profile.name],
                     }
 
-    return list(unique.values())
+    return list(unique.values()), skipped
 
 
-def get_profile_dirs(browser_path):
+def get_profile_dirs(browser_path, skipped):
     """Return profile directories for a browser data path"""
-    if (browser_path / "Extensions").exists():
-        return [browser_path]
-
-    profiles = []
-    for item in browser_path.iterdir():
-        if item.is_dir() and (
-            item.name == "Default" or item.name.startswith("Profile")
-        ):
-            profiles.append(item)
+    children = list_dirs(browser_path, skipped)
+    profiles = [c for c in children if is_profile_name(c.name)]
+    if any(c.name == "Extensions" for c in children):
+        profiles.insert(0, browser_path)
     return profiles
 
 
@@ -324,7 +384,7 @@ def resolve_message(value, version_dir, default_locale):
         if not messages_file.exists():
             continue
         try:
-            with open(messages_file, "r", encoding="utf-8") as f:
+            with open(messages_file, "r", encoding="utf-8-sig") as f:
                 messages = json.load(f)
         except Exception:
             continue
@@ -338,18 +398,23 @@ def resolve_message(value, version_dir, default_locale):
     return None
 
 
+def version_key(version_dir):
+    """Sort key that compares version folders as numbers, so 10.0 beats 9.0"""
+    return [int(n) for n in re.findall(r"[0-9]+", version_dir.name)]
+
+
 def get_name(ext_path):
     """Get extension name from manifest, resolving localized names."""
     try:
         versions = [f for f in ext_path.iterdir() if f.is_dir()]
         if not versions:
             return "Unknown"
-        version_dir = sorted(versions)[-1]
+        version_dir = max(versions, key=version_key)
         manifest = version_dir / "manifest.json"
         if not manifest.exists():
             return "Unknown"
 
-        with open(manifest, "r", encoding="utf-8") as f:
+        with open(manifest, "r", encoding="utf-8-sig") as f:
             data = json.load(f)
 
         default_locale = data.get("default_locale")
@@ -359,14 +424,29 @@ def get_name(ext_path):
                 continue
             resolved = resolve_message(value, version_dir, default_locale)
             if resolved and not resolved.startswith("__MSG_"):
-                return resolved
+                return clean(resolved) or "Unknown"
     except Exception:
         pass
     return "Unknown"
 
 
+def print_skipped(skipped):
+    """Tell the user which folders could not be scanned"""
+    if not skipped:
+        return
+    print(f"⚠️  {len(skipped)} folder(s) could not be read and were NOT scanned:")
+    for path in skipped:
+        print(f"   {clean(path)}")
+    print("   Give your terminal permission to read them, then scan again.\n")
+
+
 def main():
     """Main function"""
+    # Redirected output on Windows may use an encoding without emoji or box characters
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8", errors="replace")
+
     banner()
     time.sleep(1.5)
 
@@ -378,17 +458,21 @@ def main():
     print(f"💻 Detected OS: {os_display}\n")
 
     # Get database
-    malicious = download_database()
-    if not malicious:
+    database = download_database()
+    if not database:
         return
 
     # Scan extensions
     print("🔎 Scanning installed extensions...")
-    extensions = get_extensions()
+    extensions, skipped = get_extensions()
 
     if not extensions:
-        print(f"❌ No extensions found")
-        print(f"   Make sure Chrome or Edge is installed on {os_display}\n")
+        print("❌ No extensions found")
+        if skipped:
+            print()
+            print_skipped(skipped)
+        else:
+            print(f"   Make sure Chrome or Edge is installed on {os_display}\n")
         return
 
     # Count by browser
@@ -400,22 +484,26 @@ def main():
     print(f"✅ Found {len(extensions)} extensions ({count_str})\n")
 
     # Check for matches
-    threats = [e for e in extensions if e["id"] in malicious]
+    threats = [e for e in extensions if e["id"] in database]
+    malicious = [e for e in threats if database[e["id"]]["verdict"] in MALICIOUS_VERDICTS]
+    listed = [e for e in threats if database[e["id"]]["verdict"] not in MALICIOUS_VERDICTS]
 
     print("=" * 70)
     print("📊 SCAN RESULTS")
     print("=" * 70 + "\n")
+    print_skipped(skipped)
 
     if threats:
-        print(f"⚠️  WARNING: {len(threats)} MALICIOUS EXTENSION(S) DETECTED!\n")
-        print("🔴 REMOVE THESE IMMEDIATELY:")
-        print("-" * 70)
-        for t in threats:
-            profiles = ", ".join(dict.fromkeys(t["profiles"]))
-            print(f"❌ {t['name']}")
-            print(f"   ID: {t['id']}")
-            print(f"   Browser: {t['browser']} ({profiles})")
-            print(f"   URL: https://chromewebstore.google.com/detail/{t['id']}\n")
+        if malicious:
+            print(f"⚠️  WARNING: {len(malicious)} MALICIOUS EXTENSION(S) DETECTED!\n")
+            print("🔴 REMOVE THESE IMMEDIATELY:")
+            print("-" * 70)
+            print_matches(malicious, database)
+        if listed:
+            print(f"🟠 {len(listed)} LISTED EXTENSION(S) FOUND")
+            print("Read the verdict and source, then decide whether to keep them:")
+            print("-" * 70)
+            print_matches(listed, database)
 
         # OS-specific removal instructions
         if os_name == "Windows":
@@ -433,17 +521,23 @@ def main():
             print(f"   1. Open {threats[0]['browser']}")
             print("   2. Type: chrome://extensions in address bar")
             print("   3. Find the extension and click 'Remove'\n")
+    elif skipped:
+        print("🟠 No listed extensions found, but the scan is incomplete.\n")
+        print(f"   None of the {len(extensions)} extensions scanned are in the database.\n")
     else:
-        print(f"✅ GOOD NEWS: No malicious extensions detected!\n")
-        print(f"   All {len(extensions)} extensions are clear.\n")
+        print("✅ GOOD NEWS: No listed extensions found!\n")
+        print(f"   None of your {len(extensions)} extensions are in the database.\n")
+
+    print("📌 Not checked: extensions added with 'Load unpacked'.")
+    print("   Look for any you don't recognise on your browser's extensions page.\n")
 
     print("=" * 70)
-    print(f"📊 Database: {len(malicious)} known malicious extensions")
+    print(f"📊 Database: {len(database)} listed extensions")
     print(f"🌐 Source: {CSV_URL}")
     print("=" * 70 + "\n")
     print("🙏 Star the repo: github.com/toborrm9/malicious_extension_sentry \n")
     print("🌐 Check the live dashboard at https://malext.io\n")
-    print("🐛 Report threats: Open an issue on GitHub!\n")
+    print("🐛 Report threats on https://malext.io/report\n")
 
 
 if __name__ == "__main__":
