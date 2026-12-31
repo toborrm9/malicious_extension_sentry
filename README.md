@@ -3,9 +3,9 @@
 [![Last Updated](https://img.shields.io/badge/Total%20Extensions-9307-red)](https://github.com/toborrm9/malicious_extension_sentry/blob/main/Malicious-Extensions.md)
 [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/bpohikihiogjgmebpnbgnloipjaddibe?label=MalExt%20Sentry%20Extension&logo=googlechrome&logoColor=white&color=4fcf6c)](https://chromewebstore.google.com/detail/malext-sentry/bpohikihiogjgmebpnbgnloipjaddibe)
 
-# Malicious Chrome/Edge Extensions Database
+# Chrome/Edge Extensions Database
 
-An automatically updated database of Chrome extensions removed from the Chrome Web Store for containing malware, policy violation, or bundling unwanted software 
+An automatically updated database of Chrome and Edge extensions flagged for malware, policy violations, unwanted software or other risks. Some have been removed from the stores and others are still live. Each entry shows its own reason and source.
 
 ## 🌐 Live Dashboard
 
@@ -15,9 +15,8 @@ An automatically updated database of Chrome extensions removed from the Chrome W
 
 ## 📖 Overview
 
-This repository maintains a current list of Chrome extensions that have been removed for malware, security violations, or malicious behavior. Since no regularly-updated public database exists for this purpose, this project automates the collection and aggregation of extension removals from multiple sources.
-
-I created this project after searching for an updated list of malicious Chrome extensions and finding that most resources were outdated or incomplete. I'm committed to keeping this database alive and current through automated monitoring and community contributions.
+This repository maintains a current list of Chrome and Edge extensions flagged for malware, policy violations or other security concerns. Entries come from store removals, third-party research and MalExt's own reports. 
+A listing does not always mean that an extension is malicious or has been removed: check the reason and source for each entry.
 
 ---
 
