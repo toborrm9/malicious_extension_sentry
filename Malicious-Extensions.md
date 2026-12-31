@@ -1,5 +1,74 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| imfbhagnbgjhcmjjhcemdepgfhkiglbh | Udemy.com Dark Mode & Night Theme | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| cnoibepedkekcmpmdljbbliknoapcahk | Math Companion for Prodigy | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| hnnglabmgkilkmibnpahehjdmcpmjoio | Jira Dark Theme & Night Mode Optimizer | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| hkpcepagpckphhhokciaijaglckmmphb | EyeBreak — 20-20-20 Eye Care | Policy Violation | Store Monitoring | 31/12/26 | No | Google Chrome
+| jpgkiakondmbbleebjfkkgmlmkadgiil | Hordes UI Mod - Enhanced Interface for Hordes.io | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| pllaphdcebjhiipbicnbepbkeajidmic | Neon's Hitbox Mod - In-Game Mod Menu | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| lapmmcomdocaloaehngboaaagliddeak | AURA CLIENT - Universal Wireframe | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| cchmllgjbmdekmphkpolcjmfnbihfacf | Discord Token Login | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| bgcchbjbclmodpdaehpcgnmbhmhkjcmj | Project Blon - Openfront.io Tactical Suite & Cheats | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| kckcjjhoiaigokhkebjeemklnoipbdej | Chess Master Bot & Move Assistant | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| dplafemfpjgiflbhhflmpimabimekamj | PokeLike Mod Menu | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| fghpbjjnkgchllieacpmjpeinkmiblap | 小鸟智播-本地生活 | Policy Violation | Store Monitoring | 31/12/26 | No | Google Chrome
+| hkdjaafpfejappkkidgjngabhcklogje | Overleaf Dark Mode - Eclipse | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| plgdgacadpiolelhaibhbocpeiakmcoj | Zoho Sheet Dark Mode | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| mbklcdcaiclhbccomfdcjmcfjplnjgjj | BYS Convert | Policy Violation | Store Monitoring | 31/12/26 | No | Google Chrome
+| eaakeelkagccocfoealpeejlnlgjeejh | Blooket Hacker - Ultimate Utility & Solver | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| foicknejckjekgpmijhmmcejkapihdjo | BugTrace | Policy Violation | Store Monitoring | 31/12/26 | No | Google Chrome
+| ecjaakflipnelkiiafhkgnfohmdbbeoc | Fullscreen for Bonk.io | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| oabjmjmkkcphlifpdlfcaigiomlhplfp | BetterCanvas - Modern Canvas LMS Suite | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| ccobciadmlnmplhgbceglgfbhccfinoh | YouTube Row Fixer | Policy Violation | Store Monitoring | 31/12/26 | No | Google Chrome
+| opahmkdcchbaillgjphpajohomgifmoj | Flash Player for the Web | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| jiekknhndepojaekbiiflgmlkbipgdhb | Minefun Pro - Shaders & Visuals Mod | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| cenbojoecalclbemffjanjblnkbhcdon | EvoWorld.io Cheats & Vision Helper | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| hjkmennnlldfkbdbhpacjcjcegbchdna | Foil | Policy Violation | Store Monitoring | 31/12/26 | No | Google Chrome
+| fhpgfhllcdfbhalcmfbdlolpgbgpnloi | Page Brawl | Policy Violation | Store Monitoring | 31/12/26 | No | Google Chrome
+| bemmlpihejindhbkapcadajaonilmkhn | Music Identifier - Song Finder & Recognition | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| kockkkijplbljfdledmoneafepoodbcc | Memecoin Scan – Live Risk & Activity Alerts | Malware | Store Monitoring | 31/12/26 | No | Google Chrome
+| ejlhigijjmidfhgnkieldalbloibdglp | Chicken Mod V4 - MooMoo.io Enhancements | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| nidhakiinckbahkagdnniegeccepnleg | G+Search | Malware | Store Monitoring | 31/12/26 | No | Google Chrome
+| iojllmkjjfdbceobddicdpolhipkiklo | Google Maps Dark Mode & Night Theme | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| ejgjgdpkecbmebihojoecobljikpnpdo | Krunker.IO Aimbot & ESP | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| hohaboamllinemhjcpacgcabfjifhcjg | NeatNote | Policy Violation | Store Monitoring | 31/12/26 | No | Google Chrome
+| ppjkjdddlhcjaabnojmiealkifhboico | Nexus Mods - Archive Downloads Enabler | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| ckbbncepddmbkdmlmidgkffbplgmheng | PageGrab | Policy Violation | Store Monitoring | 31/12/26 | No | Google Chrome
+| epckdgjpmcbknolclalnojmibgkckbmh | Nexus Mod Download Enabler | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| eoclknfckmkgmodianenlaeikmghmmeg | SWIRL Wallet | Policy Violation | Store Monitoring | 31/12/26 | No | Google Chrome
+| eheakncgfonnecbmadobnjbekepagnbc | Ambient Light for YouTube™ - Immersive Glow \|ALY | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| lajpoojkchgpmlncofbhjhchklmblmcn | BuckMe | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| ncdcepccfkbgakkokoggkdkifiljbbdf | Doris CRM | Policy Violation | Store Monitoring | 31/12/26 | No | Google Chrome
+| aemhjboefhipflefghdgmpehikmdbijd | Cookie Clicker Ultimate Mod Suite | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| ifeghfjljoadnmcchajjjefaifpapmhd | Reply Sentiment Review | Policy Violation | Store Monitoring | 31/12/26 | No | Google Chrome
+| mieockfalnnhcpbhkfndnepjpiimbmki | Shell Shockers ESP - Visual Enhancer (POC) | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| nbigeegbfjedhlohahagoepimlbidpgk | B3ST M0D MOOMOO.IO (TRASH-MOD 2025) | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| onjjjikholnoaheibhpcnlbglpcmmikn | Exile Trade Companion - Better PoE Trading | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| hopkeelklgolcoifcckmfhchkojldlbb | Price Alert Monitor | Policy Violation | Store Monitoring | 31/12/26 | No | Google Chrome
+| lbmdkhpceldmdlhfcannddfobfnbjjpa | SiteSearch - Search The Current Site | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| odjkephjckgpjidmglobijkgdfeplhkp | YouBooster – Free VPN Proxy | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| fppmpfliknbbkljjanpphgbnhelkjobk | Singfy MP3 Music Downloader | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| onnmbokhmpeheaggdmglfffafmioikfi | Color Finder | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
+| jmjbckjnacadhpgghllokfdfddhcbmfk | Кэньон VPN — широкий канал для любых страниц | Potentially Unwanted Software | MalExt Analysis | 30/12/26 | No | Google Chrome
+| fpjgljfphnahamlokehepkmannejjhgl | Рубеж VPN — надёжный VPN для России и СНГ, доступ к привычным сайтам | Potentially Unwanted Software | MalExt Analysis | 30/12/26 | No | Google Chrome
+| mliapffjoojnimgmbfkdhfigndmaoiei | Пебл VPN — маленькое расширение, большая свобода | Potentially Unwanted Software | MalExt Analysis | 30/12/26 | No | Google Chrome
+| nkhngdnpcnfjponicolalhjfdmlnabfa | Рокет VPN — мгновенный старт, высокая скорость | Potentially Unwanted Software | MalExt Analysis | 30/12/26 | No | Google Chrome
+| mmlfbcfjkjhmilicbolphejgmfeeigaj | Uldra VPN — быстрый VPN для России, СНГ и любимых сайтов | Potentially Unwanted Software | MalExt Analysis | 30/12/26 | No | Google Chrome
+| gngaceelgjmdgibehbefenddhomchlih | Nuvik VPN — простой VPN для браузера, подключение без лишних действий | Potentially Unwanted Software | MalExt Analysis | 30/12/26 | No | Google Chrome
+| ebpkkhglkomiblnnmbfbcnkenkcophkf | Зарево VPN — быстрый VPN для YouTube в Chrome, подключение в один клик | Potentially Unwanted Software | MalExt Analysis | 30/12/26 | No | Google Chrome
+| ofhiemogikbpkldceboblojaffdjnoie | Переправа VPN — VPN для России и стран СНГ с доступом к любимым сайтам | Potentially Unwanted Software | MalExt Analysis | 30/12/26 | No | Google Chrome
+| hpfehpfncjfkfalofhfmeobbicagflch | 1Click Browser Guard | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 30/12/26 | No | Google Chrome
+| afjmgocpkogmgigenpimddobbljafgil | VPN Browser Guard | Malware | [socket.dev](https://socket.dev/blog/chrome-vpn-extension-impersonation) | 30/12/26 | No | Google Chrome
+| heoninbaimcalnkghkaobhoajicbbola | Earth View 360° | Search Hijacking | MalExt Analysis | 30/12/26 | No | Google Chrome
+| fhiiiglcdobdeaenhmdlodmmjghhmeja | Watch TV | Search Hijacking | MalExt Analysis | 30/12/26 | No | Google Chrome
+| nmpipaajfcpnpblnfemfacdgpjmccamn | Download Templates | Search Hijacking | MalExt Analysis | 30/12/26 | No | Google Chrome
+| npjnemfifigbnabdjpilgnclnbienanb | Zapext - CRM e Marketing para WhatsApp | Malware | [malext.io](https://malext.io/reports/WhatsCluster/) | 30/12/26 | No | Google Chrome
+| ihnkigbecoejomnjjpmencdaipdbebca | InfoWa  CRM | Malware | [malext.io](https://malext.io/reports/WhatsCluster/) | 30/12/26 | No | Google Chrome
+| dpnmodiaiehbcmlaikmmcbcoljgbpnnn | Diro CRM INGELIGENTE | Malware | [malext.io](https://malext.io/reports/WhatsCluster/) | 30/12/26 | No | Google Chrome
+| mahimennmegphkecbcnplihngaadappm | FACILITY CRM | Malware | [malext.io](https://malext.io/reports/WhatsCluster/) | 30/12/26 | No | Google Chrome
+| ckmjknfeepopndcgfnapjklagahbjpma | WA CRM | Malware | [malext.io](https://malext.io/reports/WhatsCluster/) | 30/12/26 | No | Google Chrome
+| bdjcndfjdbnimplccjflhdocfmghknnh | ReisZap | Malware | [malext.io](https://malext.io/reports/WhatsCluster/) | 30/12/26 | No | Google Chrome
+| klhenjgomddjpjgpikblchjaenfhllod | Delivery Zap | Malware | [malext.io](https://malext.io/reports/WhatsCluster/) | 30/12/26 | No | Google Chrome
 | bakoikkbdkmaleioaokhbcdcbdknnopn | Taglo | Malware | Store Monitoring | 29/12/26 | No | Google Chrome
 | bkklfhcgilajhacdbaeaibegiokidado | Okian — AI browser assistant | Policy Violation | Store Monitoring | 29/12/26 | No | Google Chrome
 | oabhbcfohadbdpobnhmgkdckffimmoma | Ovo (Variant) | Adware | MalExt Analysis | 28/12/26 | No | Google Chrome
