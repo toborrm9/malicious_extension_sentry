@@ -1,5 +1,25 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| jkbmjolljcmojadghllkbfkjimjdhmja | My Search Easy | Search Hijacking | MalExt Analysis | 01/01/27 | No | Google Chrome
+| gkhgodnkncfdpffpadjheckkoepcafif | My Search Easy | Search Hijacking | MalExt Analysis | 01/01/27 | No | Google Chrome
+| kiamnfdkammcdpjdjihhameifjpjmlja | My Search Easy | Search Hijacking | MalExt Analysis | 01/01/27 | No | Google Chrome
+| ckdochpjdeccmkmdgdjbpcojapephhjc | My Search Easy | Search Hijacking | MalExt Analysis | 01/01/27 | No | Google Chrome
+| gccfgomdgnpniefkdmekgafeipeadmkl | My Search Easy | Search Hijacking | MalExt Analysis | 01/01/27 | No | Google Chrome
+| nnadblfkldnlfoojndefddknlhmibjme | ChatSider:Free ChatGPT Assistant(GPT4) | Policy Violation | Store Monitoring | 01/01/27 | No | Google Chrome
+| odfeelofmimanjidinlcglekdehndjhb | HeyAlfred | Policy Violation | Store Monitoring | 01/01/27 | No | Google Chrome
+| cficonphgddbgpafoikcpemobdljdcle | Advanced Image Viewer and Converter | Policy Violation | Store Monitoring | 01/01/27 | No | Google Chrome
+| ehidehjlkhfdlhcknhjpnbikpeglpami | cnctahub bridge | Policy Violation | Store Monitoring | 01/01/27 | No | Google Chrome
+| ncdfcineajfmmebmbjbkjhhnhkcmfbjl | OneClick Network View | Policy Violation | Store Monitoring | 01/01/27 | No | Google Chrome
+| igmjmanfnhdclgnfpgfpfoofmmlccnjk | Labubu Clothes | Policy Violation | Store Monitoring | 01/01/27 | No | Google Chrome
+| oaoocbhdacoajiglnecieppoejdlibhj | Classroom Economy | Policy Violation | Store Monitoring | 01/01/27 | No | Google Chrome
+| jmlpmkemabkfjdmmjjoolmnpmpgccilj | المُحضِّر الشامل - منصة مدرستي ونظام نور | Policy Violation | Store Monitoring | 01/01/27 | No | Google Chrome
+| cigbnlgndefepobkcehkeecoifeaddol | Convert WebP to JPG | Bundling Unwanted Software | Store Monitoring | 01/01/27 | No | Google Chrome
+| kpconfaifiaadiabjofienlndmjhfeie | My Search Easy | Malware | Store Monitoring | 01/01/27 | No | Google Chrome
+| kmhlmbmmldcpakjidmmjmmhcgkjnhcbn | LinguaCheck — Multilingual Grammar Checker | Policy Violation | Store Monitoring | 01/01/27 | No | Google Chrome
+| laldmkgncpceeejckjdndgglmjbhmmnf | Connect Castle Solution | Policy Violation | Store Monitoring | 01/01/27 | No | Google Chrome
+| jedggkpionlnodojaagijblbpcigjgna | Auto Fill – One Click Form Filler | Policy Violation | Store Monitoring | 01/01/27 | No | Google Chrome
+| ohbaaakomdpnlgddanhhjjihebokhkpm | LexIA | Policy Violation | Store Monitoring | 01/01/27 | No | Google Chrome
+| mgdkcjifhnobklopbbjlgfmnpnndildf | Roblox Follower | Bundling Unwanted Software | Store Monitoring | 01/01/27 | No | Google Chrome
 | imfbhagnbgjhcmjjhcemdepgfhkiglbh | Udemy.com Dark Mode & Night Theme | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
 | cnoibepedkekcmpmdljbbliknoapcahk | Math Companion for Prodigy | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
 | hnnglabmgkilkmibnpahehjdmcpmjoio | Jira Dark Theme & Night Mode Optimizer | Bundling Unwanted Software | Store Monitoring | 31/12/26 | No | Google Chrome
