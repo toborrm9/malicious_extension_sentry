@@ -4,8 +4,8 @@
     "threat_level_id": "4",
     "analysis": "2",
     "distribution": "3",
-    "date": "2026-12-31",
-    "timestamp": "1798734277",
+    "date": "2027-01-01",
+    "timestamp": "1798829683",
     "published": false,
     "uuid": "9e2a5419-1124-5382-a39f-fd4332780413",
     "Orgc": {
@@ -24,6 +24,926 @@
       }
     ],
     "Attribute": [
+      {
+        "uuid": "98b0a10e-5915-56f8-bbc2-4bc1bdda42a0",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "jkbmjolljcmojadghllkbfkjimjdhmja",
+        "comment": "My Search Easy | Reason: Search Hijacking | Source: MalExt Analysis | Store: Google Chrome | Added: 2027-01-01 | Version: 12.0.6",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Search Hijacking\""
+          },
+          {
+            "name": "malext:source=\"MalExt Analysis\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"12.0.6\""
+          }
+        ]
+      },
+      {
+        "uuid": "1aa9841b-4259-5814-9174-d041eb5c37f2",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/jkbmjolljcmojadghllkbfkjimjdhmja",
+        "comment": "Chrome Web Store entry for My Search Easy (jkbmjolljcmojadghllkbfkjimjdhmja)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "3bf0add3-3402-5adb-b920-00f5bde15692",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "46645c403f0129adcf17da05de875843e91441924db218d74d1a213d83756817",
+        "comment": "SHA-256 of extension package for My Search Easy (jkbmjolljcmojadghllkbfkjimjdhmja)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Search Hijacking\""
+          }
+        ]
+      },
+      {
+        "uuid": "b6625317-e26e-5acb-88ba-72f86c83f65c",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "gkhgodnkncfdpffpadjheckkoepcafif",
+        "comment": "My Search Easy | Reason: Search Hijacking | Source: MalExt Analysis | Store: Google Chrome | Added: 2027-01-01 | Version: 32.0.3",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Search Hijacking\""
+          },
+          {
+            "name": "malext:source=\"MalExt Analysis\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"32.0.3\""
+          }
+        ]
+      },
+      {
+        "uuid": "817b34fe-7fac-50a9-a931-cb18d2eb7e91",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/gkhgodnkncfdpffpadjheckkoepcafif",
+        "comment": "Chrome Web Store entry for My Search Easy (gkhgodnkncfdpffpadjheckkoepcafif)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "ad50bb6a-e3f2-562c-98fa-289130b9509a",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "ba5702952bb5e45fa558edd7de4236ff321e572628154f2bbca6a59ae60c1bd8",
+        "comment": "SHA-256 of extension package for My Search Easy (gkhgodnkncfdpffpadjheckkoepcafif)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Search Hijacking\""
+          }
+        ]
+      },
+      {
+        "uuid": "ca28ec00-05e7-52d6-b6e4-10dce781067c",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "kiamnfdkammcdpjdjihhameifjpjmlja",
+        "comment": "My Search Easy | Reason: Search Hijacking | Source: MalExt Analysis | Store: Google Chrome | Added: 2027-01-01 | Version: 34.0.2",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Search Hijacking\""
+          },
+          {
+            "name": "malext:source=\"MalExt Analysis\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"34.0.2\""
+          }
+        ]
+      },
+      {
+        "uuid": "06f5b115-b9bf-5be7-9d9d-ff90bd8bc694",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/kiamnfdkammcdpjdjihhameifjpjmlja",
+        "comment": "Chrome Web Store entry for My Search Easy (kiamnfdkammcdpjdjihhameifjpjmlja)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "4794179a-4d78-50a1-82ef-4300d2e3353f",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "82784f71a8203b379d5a7c9be446f718d7aff4821b140d2d488ef7a378c8e915",
+        "comment": "SHA-256 of extension package for My Search Easy (kiamnfdkammcdpjdjihhameifjpjmlja)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Search Hijacking\""
+          }
+        ]
+      },
+      {
+        "uuid": "d8a1b2c8-da58-5828-87c5-e7d005db9f96",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ckdochpjdeccmkmdgdjbpcojapephhjc",
+        "comment": "My Search Easy | Reason: Search Hijacking | Source: MalExt Analysis | Store: Google Chrome | Added: 2027-01-01 | Version: 11.0.6",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Search Hijacking\""
+          },
+          {
+            "name": "malext:source=\"MalExt Analysis\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"11.0.6\""
+          }
+        ]
+      },
+      {
+        "uuid": "b4da5795-1e04-5105-be40-3f08be9d0260",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ckdochpjdeccmkmdgdjbpcojapephhjc",
+        "comment": "Chrome Web Store entry for My Search Easy (ckdochpjdeccmkmdgdjbpcojapephhjc)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "e1787ddb-889c-5ae6-8e97-6b2e153d79d9",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "bcf79cb90d3c6052c0876d75cf26c646064d5eea4dbed998f16768b9b63da052",
+        "comment": "SHA-256 of extension package for My Search Easy (ckdochpjdeccmkmdgdjbpcojapephhjc)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Search Hijacking\""
+          }
+        ]
+      },
+      {
+        "uuid": "dd5ae3f1-eeb8-534a-b7a6-82e3f82dad63",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "gccfgomdgnpniefkdmekgafeipeadmkl",
+        "comment": "My Search Easy | Reason: Search Hijacking | Source: MalExt Analysis | Store: Google Chrome | Added: 2027-01-01 | Version: 10.0.9",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Search Hijacking\""
+          },
+          {
+            "name": "malext:source=\"MalExt Analysis\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"10.0.9\""
+          }
+        ]
+      },
+      {
+        "uuid": "fac4274f-1ad1-5e08-9b4d-27350ef7e6dd",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/gccfgomdgnpniefkdmekgafeipeadmkl",
+        "comment": "Chrome Web Store entry for My Search Easy (gccfgomdgnpniefkdmekgafeipeadmkl)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "907db25b-a22d-5010-907b-fadcbea30f73",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "d261cfe2f0eb82bbf8c6297fbde7f43f0ca522ae9ff3b7ca1c80f7a2a3ad6701",
+        "comment": "SHA-256 of extension package for My Search Easy (gccfgomdgnpniefkdmekgafeipeadmkl)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Search Hijacking\""
+          }
+        ]
+      },
+      {
+        "uuid": "a8780f48-ec50-5380-8d9d-10c01e958734",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "nnadblfkldnlfoojndefddknlhmibjme",
+        "comment": "ChatSider:Free ChatGPT Assistant(GPT4) | Reason: Policy Violation | Source: Store Monitoring | Store: Google Chrome | Added: 2027-01-01 | Version: 1.0.19",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.19\""
+          }
+        ]
+      },
+      {
+        "uuid": "02e02858-4550-532d-9385-8c5e49b5f8bc",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/nnadblfkldnlfoojndefddknlhmibjme",
+        "comment": "Chrome Web Store entry for ChatSider:Free ChatGPT Assistant(GPT4) (nnadblfkldnlfoojndefddknlhmibjme)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "52db052d-2584-5f62-b08b-2ac2617418b4",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "658e336006078d8bdabe2d6ade07a9cabbd0c213af53ad650f6f3a8b1c8e0242",
+        "comment": "SHA-256 of extension package for ChatSider:Free ChatGPT Assistant(GPT4) (nnadblfkldnlfoojndefddknlhmibjme)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          }
+        ]
+      },
+      {
+        "uuid": "ed233e52-d8a1-574e-9030-27f2da4b360b",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "odfeelofmimanjidinlcglekdehndjhb",
+        "comment": "HeyAlfred | Reason: Policy Violation | Source: Store Monitoring | Store: Google Chrome | Added: 2027-01-01 | Version: 0.0.2",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.0.2\""
+          }
+        ]
+      },
+      {
+        "uuid": "4d67204e-9ad3-5505-833d-0099b36fc054",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/odfeelofmimanjidinlcglekdehndjhb",
+        "comment": "Chrome Web Store entry for HeyAlfred (odfeelofmimanjidinlcglekdehndjhb)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "d5e5fd25-56d0-523d-8878-c767dff80c16",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "5e94e5cb68314b2e9f0af21596c3d31756d5b15c1b0b87655e266273ce5a1db0",
+        "comment": "SHA-256 of extension package for HeyAlfred (odfeelofmimanjidinlcglekdehndjhb)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          }
+        ]
+      },
+      {
+        "uuid": "a081b662-bc2a-576e-956e-4c62e682bf05",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "cficonphgddbgpafoikcpemobdljdcle",
+        "comment": "Advanced Image Viewer and Converter | Reason: Policy Violation | Source: Store Monitoring | Store: Google Chrome | Added: 2027-01-01 | Version: 0.0.9",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.0.9\""
+          }
+        ]
+      },
+      {
+        "uuid": "fb3b1b45-3f33-5906-bfa3-342d86acd8ca",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/cficonphgddbgpafoikcpemobdljdcle",
+        "comment": "Chrome Web Store entry for Advanced Image Viewer and Converter (cficonphgddbgpafoikcpemobdljdcle)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "870e5720-35db-5da4-9906-ad4f2d00be8b",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "6916209aa19d2e9be02d2b1a68584b5a53cc2d71dd5002bd4e54734f9478d1f9",
+        "comment": "SHA-256 of extension package for Advanced Image Viewer and Converter (cficonphgddbgpafoikcpemobdljdcle)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          }
+        ]
+      },
+      {
+        "uuid": "aed1f535-6684-5d3c-9a4a-138af4805540",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ehidehjlkhfdlhcknhjpnbikpeglpami",
+        "comment": "cnctahub bridge | Reason: Policy Violation | Source: Store Monitoring | Store: Google Chrome | Added: 2027-01-01 | Version: 0.1.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"0.1.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "9137d184-6ea1-576a-9ffa-9b7c6459618f",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ehidehjlkhfdlhcknhjpnbikpeglpami",
+        "comment": "Chrome Web Store entry for cnctahub bridge (ehidehjlkhfdlhcknhjpnbikpeglpami)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "f21c51e7-1060-5e7f-8868-ec02bf1689ae",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "6f36990b3556713d254e861aeb195bac88e3581d85c4ff40b6ba18744fe740cb",
+        "comment": "SHA-256 of extension package for cnctahub bridge (ehidehjlkhfdlhcknhjpnbikpeglpami)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          }
+        ]
+      },
+      {
+        "uuid": "1addb134-8f1f-5507-91fa-f2e98eb9f690",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ncdfcineajfmmebmbjbkjhhnhkcmfbjl",
+        "comment": "OneClick Network View | Reason: Policy Violation | Source: Store Monitoring | Store: Google Chrome | Added: 2027-01-01 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "abc268c3-64b6-50f8-a22a-d0285ad314c1",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ncdfcineajfmmebmbjbkjhhnhkcmfbjl",
+        "comment": "Chrome Web Store entry for OneClick Network View (ncdfcineajfmmebmbjbkjhhnhkcmfbjl)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "9b4a4cc6-4a30-5ce1-b400-8cff1d17990a",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "701700421cc930860b99e4fce193af01a3d9de97e51e531814da53b8c9fdffb2",
+        "comment": "SHA-256 of extension package for OneClick Network View (ncdfcineajfmmebmbjbkjhhnhkcmfbjl)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          }
+        ]
+      },
+      {
+        "uuid": "906c1ef0-9ff5-5923-91e3-5910b3788915",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "igmjmanfnhdclgnfpgfpfoofmmlccnjk",
+        "comment": "Labubu Clothes | Reason: Policy Violation | Source: Store Monitoring | Store: Google Chrome | Added: 2027-01-01 | Version: 1.4",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.4\""
+          }
+        ]
+      },
+      {
+        "uuid": "1fe278a8-648f-5cc9-870a-579988e058e2",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/igmjmanfnhdclgnfpgfpfoofmmlccnjk",
+        "comment": "Chrome Web Store entry for Labubu Clothes (igmjmanfnhdclgnfpgfpfoofmmlccnjk)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "30afb939-9cc9-575c-9dc9-a183b3e3b584",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "30745e6f22dc522c74c8f79b69b19bacd063de5ae5f6b2010b210bd2ce38b028",
+        "comment": "SHA-256 of extension package for Labubu Clothes (igmjmanfnhdclgnfpgfpfoofmmlccnjk)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          }
+        ]
+      },
+      {
+        "uuid": "050f3b13-d946-5149-a4b7-e81d7104ccc6",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "oaoocbhdacoajiglnecieppoejdlibhj",
+        "comment": "Classroom Economy | Reason: Policy Violation | Source: Store Monitoring | Store: Google Chrome | Added: 2027-01-01 | Version: 1.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "55ecea8d-2562-5a38-bc12-2a1a88c04bae",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/oaoocbhdacoajiglnecieppoejdlibhj",
+        "comment": "Chrome Web Store entry for Classroom Economy (oaoocbhdacoajiglnecieppoejdlibhj)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "c5d1c4d6-5177-5a78-9817-599088769e70",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "9b0a701c9e28e0eb0ddd535d98f1e7b4db9c2dd1b33a349f0f706d764337d768",
+        "comment": "SHA-256 of extension package for Classroom Economy (oaoocbhdacoajiglnecieppoejdlibhj)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          }
+        ]
+      },
+      {
+        "uuid": "dd83c968-ffc0-5585-bd9e-102e3538e28b",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "jmlpmkemabkfjdmmjjoolmnpmpgccilj",
+        "comment": "\u0627\u0644\u0645\u064f\u062d\u0636\u0651\u0650\u0631 \u0627\u0644\u0634\u0627\u0645\u0644 - \u0645\u0646\u0635\u0629 \u0645\u062f\u0631\u0633\u062a\u064a \u0648\u0646\u0638\u0627\u0645 \u0646\u0648\u0631 | Reason: Policy Violation | Source: Store Monitoring | Store: Google Chrome | Added: 2027-01-01 | Version: 3.0.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"3.0.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "5b9ecec8-b4a6-5e9a-b979-31fa97096514",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/jmlpmkemabkfjdmmjjoolmnpmpgccilj",
+        "comment": "Chrome Web Store entry for \u0627\u0644\u0645\u064f\u062d\u0636\u0651\u0650\u0631 \u0627\u0644\u0634\u0627\u0645\u0644 - \u0645\u0646\u0635\u0629 \u0645\u062f\u0631\u0633\u062a\u064a \u0648\u0646\u0638\u0627\u0645 \u0646\u0648\u0631 (jmlpmkemabkfjdmmjjoolmnpmpgccilj)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "b88f783a-abae-5dc2-8b83-140f6828223c",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "6e04acec49397e104cf66b0cf3f7f34bb56c633c4eb83763e4ac1c2951082ce1",
+        "comment": "SHA-256 of extension package for \u0627\u0644\u0645\u064f\u062d\u0636\u0651\u0650\u0631 \u0627\u0644\u0634\u0627\u0645\u0644 - \u0645\u0646\u0635\u0629 \u0645\u062f\u0631\u0633\u062a\u064a \u0648\u0646\u0638\u0627\u0645 \u0646\u0648\u0631 (jmlpmkemabkfjdmmjjoolmnpmpgccilj)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          }
+        ]
+      },
+      {
+        "uuid": "42dce991-b308-59b9-a193-ed1c67a2ca0a",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "cigbnlgndefepobkcehkeecoifeaddol",
+        "comment": "Convert WebP to JPG | Reason: Bundling Unwanted Software | Source: Store Monitoring | Store: Google Chrome | Added: 2027-01-01 | Version: 1.0.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Bundling Unwanted Software\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "dad5c80c-2b95-5571-8e60-b37b6fd18887",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/cigbnlgndefepobkcehkeecoifeaddol",
+        "comment": "Chrome Web Store entry for Convert WebP to JPG (cigbnlgndefepobkcehkeecoifeaddol)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "aa9d8617-6fc8-5ce2-959e-0e5f0015ad15",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "c7cacc6e4761904db017807811ff99dbe138c671475fd96a293b5719bcc41e4f",
+        "comment": "SHA-256 of extension package for Convert WebP to JPG (cigbnlgndefepobkcehkeecoifeaddol)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Bundling Unwanted Software\""
+          }
+        ]
+      },
+      {
+        "uuid": "5721ca07-3907-55a4-82c8-2836e948e498",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "kpconfaifiaadiabjofienlndmjhfeie",
+        "comment": "My Search Easy | Reason: Malware | Source: Store Monitoring | Store: Google Chrome | Added: 2027-01-01 | Version: 13.0.6",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Malware\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"13.0.6\""
+          }
+        ]
+      },
+      {
+        "uuid": "58b373bb-8f6e-5ff1-91a3-1922fd201525",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/kpconfaifiaadiabjofienlndmjhfeie",
+        "comment": "Chrome Web Store entry for My Search Easy (kpconfaifiaadiabjofienlndmjhfeie)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "078b2bf5-6c06-5716-b996-e55c81578dbd",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "e6a74e01a95f75d542f00425e56efac2901e0c580716163064673e03071c8e7b",
+        "comment": "SHA-256 of extension package for My Search Easy (kpconfaifiaadiabjofienlndmjhfeie)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Malware\""
+          }
+        ]
+      },
+      {
+        "uuid": "f7b4e453-2ecf-5d43-a30c-7efef6506968",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "kmhlmbmmldcpakjidmmjmmhcgkjnhcbn",
+        "comment": "LinguaCheck \u2014 Multilingual Grammar Checker | Reason: Policy Violation | Source: Store Monitoring | Store: Google Chrome | Added: 2027-01-01 | Version: 1.1.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.1.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "888e22db-8f84-58f2-abd5-747903da70ca",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/kmhlmbmmldcpakjidmmjmmhcgkjnhcbn",
+        "comment": "Chrome Web Store entry for LinguaCheck \u2014 Multilingual Grammar Checker (kmhlmbmmldcpakjidmmjmmhcgkjnhcbn)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "63f1b7ea-dcbc-5ee9-a317-bcd25746fbee",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "dc5a49054750dbd8c6addff3b01fdf0337d7815949f1f31870300d686e8c72a8",
+        "comment": "SHA-256 of extension package for LinguaCheck \u2014 Multilingual Grammar Checker (kmhlmbmmldcpakjidmmjmmhcgkjnhcbn)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          }
+        ]
+      },
+      {
+        "uuid": "8ece1a37-3454-55ef-8e88-063bf86c2797",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "laldmkgncpceeejckjdndgglmjbhmmnf",
+        "comment": "Connect Castle Solution | Reason: Policy Violation | Source: Store Monitoring | Store: Google Chrome | Added: 2027-01-01 | Version: 3.2.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"3.2.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "176591f9-fe9d-59c1-bb16-12d708eab3ba",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/laldmkgncpceeejckjdndgglmjbhmmnf",
+        "comment": "Chrome Web Store entry for Connect Castle Solution (laldmkgncpceeejckjdndgglmjbhmmnf)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "57105727-ed53-50e1-9204-dfdc8f8a43f7",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "8376208f36550d2a628697ebca724f86fc1ac72f66a67a99c602450cd6e9288a",
+        "comment": "SHA-256 of extension package for Connect Castle Solution (laldmkgncpceeejckjdndgglmjbhmmnf)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          }
+        ]
+      },
+      {
+        "uuid": "9f53ee01-57ed-5b88-af9a-6ed493576b23",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "jedggkpionlnodojaagijblbpcigjgna",
+        "comment": "Auto Fill \u2013 One Click Form Filler | Reason: Policy Violation | Source: Store Monitoring | Store: Google Chrome | Added: 2027-01-01 | Version: 1.0.6",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.6\""
+          }
+        ]
+      },
+      {
+        "uuid": "0483d00d-ba8b-5be8-b1b8-4192f7c41cfb",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/jedggkpionlnodojaagijblbpcigjgna",
+        "comment": "Chrome Web Store entry for Auto Fill \u2013 One Click Form Filler (jedggkpionlnodojaagijblbpcigjgna)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "c400744d-402a-5ce9-8eb3-6c05aa0be4f6",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "a1899fc47482d6788c66bbe2a5f7f85596e8a29d17ee9f6ad8db5f364aeba58f",
+        "comment": "SHA-256 of extension package for Auto Fill \u2013 One Click Form Filler (jedggkpionlnodojaagijblbpcigjgna)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          }
+        ]
+      },
+      {
+        "uuid": "1c43010c-aaed-5f89-b336-01b85d265105",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ohbaaakomdpnlgddanhhjjihebokhkpm",
+        "comment": "LexIA | Reason: Policy Violation | Source: Store Monitoring | Store: Google Chrome | Added: 2027-01-01 | Version: 2.0.4",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"2.0.4\""
+          }
+        ]
+      },
+      {
+        "uuid": "2048ec9b-be52-5273-846b-cb041da7a50a",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ohbaaakomdpnlgddanhhjjihebokhkpm",
+        "comment": "Chrome Web Store entry for LexIA (ohbaaakomdpnlgddanhhjjihebokhkpm)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "9c39b39c-3603-50d1-a65f-956fdf53d2fe",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "62349e1ce8fa41dc34095b3ef827ecb1d6551c1b7cfc1c9a00f8813ef52e61c1",
+        "comment": "SHA-256 of extension package for LexIA (ohbaaakomdpnlgddanhhjjihebokhkpm)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          }
+        ]
+      },
+      {
+        "uuid": "bc1edb11-7492-5fbc-9674-f226b1d83cde",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "mgdkcjifhnobklopbbjlgfmnpnndildf",
+        "comment": "Roblox Follower | Reason: Bundling Unwanted Software | Source: Store Monitoring | Store: Google Chrome | Added: 2027-01-01 | Version: 1.5.3",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Bundling Unwanted Software\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.5.3\""
+          }
+        ]
+      },
+      {
+        "uuid": "e6f82314-3c01-55d0-b676-7d8137b7d15b",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/mgdkcjifhnobklopbbjlgfmnpnndildf",
+        "comment": "Chrome Web Store entry for Roblox Follower (mgdkcjifhnobklopbbjlgfmnpnndildf)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "d7d9a8cc-bea1-588d-8d72-2a371e74464e",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "a38af91805acd07e8e9ac8b14a904dbc06efcee5a8d54839ea7c5c0eeb48a4a5",
+        "comment": "SHA-256 of extension package for Roblox Follower (mgdkcjifhnobklopbbjlgfmnpnndildf)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Bundling Unwanted Software\""
+          }
+        ]
+      },
       {
         "uuid": "021781d2-ade4-5da0-bbad-dba9d18ae74c",
         "type": "text",
