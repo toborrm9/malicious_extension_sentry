@@ -1,6 +1,6 @@
 <a href="https://www.buymeacoffee.com/toborrm9" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>   
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--31-blue)](https://github.com/toborrm9/malicious_extension_sentry/blob/main/Malicious-Extensions.md)
-[![Last Updated](https://img.shields.io/badge/Total%20Extensions-9307-red)](https://github.com/toborrm9/malicious_extension_sentry/blob/main/Malicious-Extensions.md)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2027--01--01-blue)](https://github.com/toborrm9/malicious_extension_sentry/blob/main/Malicious-Extensions.md)
+[![Last Updated](https://img.shields.io/badge/Total%20Extensions-9327-red)](https://github.com/toborrm9/malicious_extension_sentry/blob/main/Malicious-Extensions.md)
 [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/bpohikihiogjgmebpnbgnloipjaddibe?label=MalExt%20Sentry%20Extension&logo=googlechrome&logoColor=white&color=4fcf6c)](https://chromewebstore.google.com/detail/malext-sentry/bpohikihiogjgmebpnbgnloipjaddibe)
 
 # Chrome/Edge Extensions Database
@@ -15,8 +15,9 @@ An automatically updated database of Chrome and Edge extensions flagged for malw
 
 ## 📖 Overview
 
-This repository maintains a current list of Chrome and Edge extensions flagged for malware, policy violations or other security concerns. Entries come from store removals, third-party research and MalExt's own reports. 
-A listing does not always mean that an extension is malicious or has been removed: check the reason and source for each entry.
+This repository maintains a current list of Chrome and Edge extensions flagged for malware, policy violations or other security concerns. Entries come from store removals, third-party research and MalExt's own reports. A listing does not always mean that an extension is malicious or has been removed: check the reason and source for each entry.
+
+I created this project after searching for an updated list and finding that most resources were outdated or incomplete. I'm committed to keeping this database alive and current through automated monitoring and community contributions.
 
 ---
 
