@@ -1,5 +1,16 @@
 | Extension ID | Name | Reason | Source | Insert Date | Blocklist | Browser |
 | ------------- | ---- | ------ | ------ | ----------- |--------| ----------- | 
+| imnbdkfiifnoefjkcjlbhbhdimmldblp | Anki generator, powered by open ai GPT | Policy Violation | Store Monitoring | 02/01/27 | No | Google Chrome
+| ikipdckcamfledegakkmppmifbigkjll | Highlighter for TrendsCritical.com | Policy Violation | Store Monitoring | 02/01/27 | No | Google Chrome
+| almikcdmmjoakfhkdlekbkhhbhhopfan | Linky.is URL Shortener & QR Generator | Policy Violation | Store Monitoring | 02/01/27 | No | Google Chrome
+| pmodomlofndhikkpikjmobfadniahdid | 蓝没没了谁有 | Policy Violation | Store Monitoring | 02/01/27 | No | Google Chrome
+| ihncgjdhojikhbnmljmhpehjpfigfpdm | Xielir TG Export — экспорт данных Telegram | Policy Violation | Store Monitoring | 02/01/27 | No | Google Chrome
+| ebinplfeaflaanaabcjlgnhcgighacji | IG Downloader - FastDL | Policy Violation | Store Monitoring | 02/01/27 | No | Google Chrome
+| akifjpimecjfpnebhkdjmdoinefibkic | TikTok Ads Checker | Policy Violation | Store Monitoring | 02/01/27 | No | Google Chrome
+| fbhjaehnpccniaiedddkbdhgicmcmgng | Visualping: Website change detection, monitoring and alerts | Policy Violation | Store Monitoring | 02/01/27 | No | Google Chrome
+| npgeebmeebpngadillcjmhhciloechog | PDF Media Suite — PDF Viewer, Editor & 130+ Tools | Policy Violation | Store Monitoring | 02/01/27 | No | Google Chrome
+| fgomehgkmjgfplkiplbccllhljhohibj | Flow Writer - AI Assistant for Any Webpage | Policy Violation | Store Monitoring | 02/01/27 | No | Google Chrome
+| pemhgklkefakciniebenbfclihhmmfcd | Visualping: Website change detection, monitoring and alerts | Policy Violation | Store Monitoring | 02/01/27 | No | Google Chrome
 | jkbmjolljcmojadghllkbfkjimjdhmja | My Search Easy | Search Hijacking | MalExt Analysis | 01/01/27 | No | Google Chrome
 | gkhgodnkncfdpffpadjheckkoepcafif | My Search Easy | Search Hijacking | MalExt Analysis | 01/01/27 | No | Google Chrome
 | kiamnfdkammcdpjdjihhameifjpjmlja | My Search Easy | Search Hijacking | MalExt Analysis | 01/01/27 | No | Google Chrome
