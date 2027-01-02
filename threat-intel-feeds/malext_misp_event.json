@@ -4,8 +4,8 @@
     "threat_level_id": "4",
     "analysis": "2",
     "distribution": "3",
-    "date": "2027-01-01",
-    "timestamp": "1798829683",
+    "date": "2027-01-02",
+    "timestamp": "1798885822",
     "published": false,
     "uuid": "9e2a5419-1124-5382-a39f-fd4332780413",
     "Orgc": {
@@ -24,6 +24,512 @@
       }
     ],
     "Attribute": [
+      {
+        "uuid": "680cb28e-645a-53ab-aa20-cba5fae2595e",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "imnbdkfiifnoefjkcjlbhbhdimmldblp",
+        "comment": "Anki generator, powered by open ai GPT | Reason: Policy Violation | Source: Store Monitoring | Store: Google Chrome | Added: 2027-01-02 | Version: 1.20.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.20.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "63ad2acb-d921-5153-bae8-a16920bc225d",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/imnbdkfiifnoefjkcjlbhbhdimmldblp",
+        "comment": "Chrome Web Store entry for Anki generator, powered by open ai GPT (imnbdkfiifnoefjkcjlbhbhdimmldblp)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "644cdbc0-3b99-5f36-9f41-519fcab24816",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "994f3a1dc1644534018c64a95123af58e9e290a7ea1d1111325fbab219d7b6ca",
+        "comment": "SHA-256 of extension package for Anki generator, powered by open ai GPT (imnbdkfiifnoefjkcjlbhbhdimmldblp)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          }
+        ]
+      },
+      {
+        "uuid": "31eac634-9e27-5c0b-8fd2-bdf5d97f568c",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ikipdckcamfledegakkmppmifbigkjll",
+        "comment": "Highlighter for TrendsCritical.com | Reason: Policy Violation | Source: Store Monitoring | Store: Google Chrome | Added: 2027-01-02 | Version: 4.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"4.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "f9973f87-b980-5e50-98a8-33fadcbd258d",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ikipdckcamfledegakkmppmifbigkjll",
+        "comment": "Chrome Web Store entry for Highlighter for TrendsCritical.com (ikipdckcamfledegakkmppmifbigkjll)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "d6015ca9-0175-5109-9c60-512d33d3602a",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "d02278017019eda9e19fe0632fda7e781f2bf1d45226417a5a1deca602f3db59",
+        "comment": "SHA-256 of extension package for Highlighter for TrendsCritical.com (ikipdckcamfledegakkmppmifbigkjll)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          }
+        ]
+      },
+      {
+        "uuid": "d3272781-0353-5ce8-b6ed-a254029bc910",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "almikcdmmjoakfhkdlekbkhhbhhopfan",
+        "comment": "Linky.is URL Shortener & QR Generator | Reason: Policy Violation | Source: Store Monitoring | Store: Google Chrome | Added: 2027-01-02 | Version: 1.0.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "fb99a8a3-3ac0-5e81-86a9-17987c2a2304",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/almikcdmmjoakfhkdlekbkhhbhhopfan",
+        "comment": "Chrome Web Store entry for Linky.is URL Shortener & QR Generator (almikcdmmjoakfhkdlekbkhhbhhopfan)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "f6a9f7b7-753e-5452-ab23-c2ee16f4bdb4",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "626f8ecc5ff5caec9037904d9225b47076d9aa8de975cb1e0f4600576e749531",
+        "comment": "SHA-256 of extension package for Linky.is URL Shortener & QR Generator (almikcdmmjoakfhkdlekbkhhbhhopfan)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          }
+        ]
+      },
+      {
+        "uuid": "b7d30761-4216-59d1-ac6e-5342c166bba7",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "pmodomlofndhikkpikjmobfadniahdid",
+        "comment": "\u84dd\u6ca1\u6ca1\u4e86\u8c01\u6709 | Reason: Policy Violation | Source: Store Monitoring | Store: Google Chrome | Added: 2027-01-02 | Version: 3.0.1",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"3.0.1\""
+          }
+        ]
+      },
+      {
+        "uuid": "298083df-7171-59b2-8d2e-cdac2de01566",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/pmodomlofndhikkpikjmobfadniahdid",
+        "comment": "Chrome Web Store entry for \u84dd\u6ca1\u6ca1\u4e86\u8c01\u6709 (pmodomlofndhikkpikjmobfadniahdid)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "54d69db1-1fd2-5f04-846c-74dd42991dab",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "70cd27c00dd70407d0faf16662e93ce7d033147ad1eecee395b1a29ae263a042",
+        "comment": "SHA-256 of extension package for \u84dd\u6ca1\u6ca1\u4e86\u8c01\u6709 (pmodomlofndhikkpikjmobfadniahdid)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          }
+        ]
+      },
+      {
+        "uuid": "178fdc74-828b-5a79-993c-2b8a42b971b2",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ihncgjdhojikhbnmljmhpehjpfigfpdm",
+        "comment": "Xielir TG Export \u2014 \u044d\u043a\u0441\u043f\u043e\u0440\u0442 \u0434\u0430\u043d\u043d\u044b\u0445 Telegram | Reason: Policy Violation | Source: Store Monitoring | Store: Google Chrome | Added: 2027-01-02 | Version: 1.6.5",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.6.5\""
+          }
+        ]
+      },
+      {
+        "uuid": "4f3ae21d-ebea-5dc3-a62d-d179451711c1",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ihncgjdhojikhbnmljmhpehjpfigfpdm",
+        "comment": "Chrome Web Store entry for Xielir TG Export \u2014 \u044d\u043a\u0441\u043f\u043e\u0440\u0442 \u0434\u0430\u043d\u043d\u044b\u0445 Telegram (ihncgjdhojikhbnmljmhpehjpfigfpdm)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "7c616232-714a-55cc-8a62-9723278536de",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "9f92024e673ef742796d2a9bdc1fd28bfafba809f1e7cfc6d39d54a82d7438c6",
+        "comment": "SHA-256 of extension package for Xielir TG Export \u2014 \u044d\u043a\u0441\u043f\u043e\u0440\u0442 \u0434\u0430\u043d\u043d\u044b\u0445 Telegram (ihncgjdhojikhbnmljmhpehjpfigfpdm)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          }
+        ]
+      },
+      {
+        "uuid": "1b22a4c0-5971-5d75-89ed-cb30a945caae",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "ebinplfeaflaanaabcjlgnhcgighacji",
+        "comment": "IG Downloader - FastDL | Reason: Policy Violation | Source: Store Monitoring | Store: Google Chrome | Added: 2027-01-02 | Version: 1.3.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.3.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "43f7b133-60f6-5677-b296-024473f51e5f",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/ebinplfeaflaanaabcjlgnhcgighacji",
+        "comment": "Chrome Web Store entry for IG Downloader - FastDL (ebinplfeaflaanaabcjlgnhcgighacji)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "7c47b28b-0870-56d2-a2e9-03ffeb58e58c",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "6a327e579c6bfc9c215dc2382b9bb57a2abfa8e3e887c4e09b10264b92caaf85",
+        "comment": "SHA-256 of extension package for IG Downloader - FastDL (ebinplfeaflaanaabcjlgnhcgighacji)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          }
+        ]
+      },
+      {
+        "uuid": "2a0692d1-5851-578b-a2a0-bdcab68a2885",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "akifjpimecjfpnebhkdjmdoinefibkic",
+        "comment": "TikTok Ads Checker | Reason: Policy Violation | Source: Store Monitoring | Store: Google Chrome | Added: 2027-01-02 | Version: 3.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"3.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "ec2bf7b2-b63d-5a77-b1f3-707d76c53be4",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/akifjpimecjfpnebhkdjmdoinefibkic",
+        "comment": "Chrome Web Store entry for TikTok Ads Checker (akifjpimecjfpnebhkdjmdoinefibkic)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "89d6f4c5-d76c-5698-8f1b-c82c450d051e",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "f13a6fedef92dc2b004e89f768b41b40a79849e4195bd0962259e334ed3489e7",
+        "comment": "SHA-256 of extension package for TikTok Ads Checker (akifjpimecjfpnebhkdjmdoinefibkic)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          }
+        ]
+      },
+      {
+        "uuid": "d949b40b-5fd7-5294-a616-f25ae2410932",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "fbhjaehnpccniaiedddkbdhgicmcmgng",
+        "comment": "Visualping: Website change detection, monitoring and alerts | Reason: Policy Violation | Source: Store Monitoring | Store: Google Chrome | Added: 2027-01-02 | Version: 4.12.6",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"4.12.6\""
+          }
+        ]
+      },
+      {
+        "uuid": "25f7abe8-3371-5265-897f-0c6b9d412c30",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/fbhjaehnpccniaiedddkbdhgicmcmgng",
+        "comment": "Chrome Web Store entry for Visualping: Website change detection, monitoring and alerts (fbhjaehnpccniaiedddkbdhgicmcmgng)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "935978ba-7bcf-53d4-9b72-9fe762fb02d8",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "9684f7e930a3c8ce76671b2f4fb35b0e3f407f6bbbe65e6bbaba5ecdf6d89087",
+        "comment": "SHA-256 of extension package for Visualping: Website change detection, monitoring and alerts (fbhjaehnpccniaiedddkbdhgicmcmgng)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          }
+        ]
+      },
+      {
+        "uuid": "11befc34-56b4-5a8b-9cdd-6d767eaa304c",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "npgeebmeebpngadillcjmhhciloechog",
+        "comment": "PDF Media Suite \u2014 PDF Viewer, Editor & 130+ Tools | Reason: Policy Violation | Source: Store Monitoring | Store: Google Chrome | Added: 2027-01-02 | Version: 3.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"3.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "b17e0d90-6867-5d27-9106-5c513ff6dead",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/npgeebmeebpngadillcjmhhciloechog",
+        "comment": "Chrome Web Store entry for PDF Media Suite \u2014 PDF Viewer, Editor & 130+ Tools (npgeebmeebpngadillcjmhhciloechog)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "05ef5a92-4979-5ad9-8e65-82ec59d7e6de",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "91fbcd8100ca62f2e8206df3158613a807ed7de7951f578a774cf6fb19876ac9",
+        "comment": "SHA-256 of extension package for PDF Media Suite \u2014 PDF Viewer, Editor & 130+ Tools (npgeebmeebpngadillcjmhhciloechog)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          }
+        ]
+      },
+      {
+        "uuid": "68357497-9cd2-5770-b087-78f4c696a197",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "fgomehgkmjgfplkiplbccllhljhohibj",
+        "comment": "Flow Writer - AI Assistant for Any Webpage | Reason: Policy Violation | Source: Store Monitoring | Store: Google Chrome | Added: 2027-01-02 | Version: 1.0.0",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"1.0.0\""
+          }
+        ]
+      },
+      {
+        "uuid": "c6fc8e48-5e46-53d8-a7ea-d64738d50aa6",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/fgomehgkmjgfplkiplbccllhljhohibj",
+        "comment": "Chrome Web Store entry for Flow Writer - AI Assistant for Any Webpage (fgomehgkmjgfplkiplbccllhljhohibj)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "b1c5fd5e-e05c-5f86-9b37-fbb2ec0c5600",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "5f47413ab608ccab840376c7d5794cfdbfc898f070835dbc47c63b7b5ae0f387",
+        "comment": "SHA-256 of extension package for Flow Writer - AI Assistant for Any Webpage (fgomehgkmjgfplkiplbccllhljhohibj)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          }
+        ]
+      },
+      {
+        "uuid": "ff1b4750-1fec-5dc7-b1c0-01236f095381",
+        "type": "text",
+        "category": "Other",
+        "to_ids": false,
+        "value": "pemhgklkefakciniebenbfclihhmmfcd",
+        "comment": "Visualping: Website change detection, monitoring and alerts | Reason: Policy Violation | Source: Store Monitoring | Store: Google Chrome | Added: 2027-01-02 | Version: 4.12.6",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          },
+          {
+            "name": "malext:source=\"Store Monitoring\""
+          },
+          {
+            "name": "malext:store=\"Google Chrome\""
+          },
+          {
+            "name": "malext:version=\"4.12.6\""
+          }
+        ]
+      },
+      {
+        "uuid": "9885aace-4d02-50b5-99c8-4beb9469085c",
+        "type": "url",
+        "category": "External analysis",
+        "to_ids": false,
+        "value": "https://chromewebstore.google.com/detail/pemhgklkefakciniebenbfclihhmmfcd",
+        "comment": "Chrome Web Store entry for Visualping: Website change detection, monitoring and alerts (pemhgklkefakciniebenbfclihhmmfcd)",
+        "distribution": "5"
+      },
+      {
+        "uuid": "83beaa36-6aec-50f2-a8c4-19d78e1465d1",
+        "type": "sha256",
+        "category": "Payload delivery",
+        "to_ids": true,
+        "value": "74a70c25abfa24dcbcaeaad1c507427af196bc047b7e109be19b0d6f0dba82ed",
+        "comment": "SHA-256 of extension package for Visualping: Website change detection, monitoring and alerts (pemhgklkefakciniebenbfclihhmmfcd)",
+        "distribution": "5",
+        "Tag": [
+          {
+            "name": "malext:reason=\"Policy Violation\""
+          }
+        ]
+      },
       {
         "uuid": "98b0a10e-5915-56f8-bbc2-4bc1bdda42a0",
         "type": "text",
