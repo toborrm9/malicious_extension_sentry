@@ -1,11 +1,21 @@
 <a href="https://www.buymeacoffee.com/toborrm9" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>   
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2027--01--01-blue)](https://github.com/toborrm9/malicious_extension_sentry/blob/main/Malicious-Extensions.md)
-[![Last Updated](https://img.shields.io/badge/Total%20Extensions-9327-red)](https://github.com/toborrm9/malicious_extension_sentry/blob/main/Malicious-Extensions.md)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2027--01--02-blue)](https://github.com/toborrm9/malicious_extension_sentry/blob/main/Malicious-Extensions.md)
+[![Last Updated](https://img.shields.io/badge/Total%20Extensions-9338-red)](https://github.com/toborrm9/malicious_extension_sentry/blob/main/Malicious-Extensions.md)
 [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/bpohikihiogjgmebpnbgnloipjaddibe?label=MalExt%20Sentry%20Extension&logo=googlechrome&logoColor=white&color=4fcf6c)](https://chromewebstore.google.com/detail/malext-sentry/bpohikihiogjgmebpnbgnloipjaddibe)
 
 # Chrome/Edge Extensions Database
 
 An automatically updated database of Chrome and Edge extensions flagged for malware, policy violations, unwanted software or other risks. Some have been removed from the stores and others are still live. Each entry shows its own reason and source.
+
+
+
+> [!IMPORTANT]
+> **Notice (2 January 2027):** `Malicious-Extensions.csv` has been retired. A listing in this database does not, by itself, mean that an extension is malicious. Entries cover different categories of security and policy issues, including malware, policy violations, adware, search hijacking, unwanted software and other concerns. A policy violation does not necessarily mean that an extension contains malware.
+>
+> The legacy file contained extension IDs only and did not distinguish between these categories. Please use [`malicious_extensions_detailed.csv`](malicious_extensions_detailed.csv), which includes the reason and source associated with each entry.
+>
+> If you use `malext.py`, download the latest version. Scripts and queries relying on the legacy file should be updated to use the detailed CSV and its `extension_id` column.
+
 
 ## 🌐 Live Dashboard
 
